@@ -1461,7 +1461,7 @@
   // Adelaide. Bounty photos live in the challenge, not on the post wall: the
   // first one of the week wins BOUNTY_POINTS on the leaderboard. The Cloud
   // Function weeklyBounty makes the same pick to send Monday's push.
-  const BOUNTY_FIRST_MONDAY = keyToDay("2026-12-07");
+  const BOUNTY_FIRST_MONDAY = keyToDay("2026-12-14");
   const BOUNTY_POINTS = 10;
   // The "very common" species in species-au.json that iNaturalist users have
   // recorded at least 300 times within 30 km of Adelaide.
@@ -1523,11 +1523,11 @@
     const last = w[w.length - 1];
     return last && last.monday === mondayOf(today()) ? last : null;
   }
-  // Leaderboard bonus: name -> number of bounties won.
-  function bountyWins() {
+  // Leaderboard bonus: name -> number of bounties won (optionally in one year).
+  function bountyWins(year) {
     const wins = new Map();
     for (const w of bountyWeeks()) {
-      if (!w.claim) continue;
+      if (!w.claim || (year && !w.week.startsWith(`${year}-`))) continue;
       const who = (w.claim.data.uploadedBy || "").trim() || "Unknown";
       wins.set(who, (wins.get(who) || 0) + 1);
     }
@@ -1551,6 +1551,7 @@
     }
     bountyEntriesLoaded = true;
     claimMyOldEntries();
+    if (rankingsModalBackdrop.classList.contains("show")) renderRankings(buildRankings(latestDocsForRankings));
     if (initialSnapshotHandled) renderGallery();
   }, (err) => console.warn("Couldn't load the bounty photos:", err?.code || err));
 
@@ -2236,7 +2237,7 @@
     };
     const topSpot = tally(mine, (p) => (p.data.location || "").trim());
     const topMonth = tally(mine, (p) => MONTHS[monthOf(p.t)]);
-    const ranks = buildRankings(inYear.map((p) => ({ id: p.id, data: p.data })));
+    const ranks = buildRankings(inYear.map((p) => ({ id: p.id, data: p.data })), { year });
     const myName = storedUploader ? normalizeName(storedUploader) : "";
     const myRankIdx = myName ? ranks.findIndex((r) => normalizeName(r.name) === myName) : -1;
     const flockFirsts = inYear.filter((p) => isFirstOfSpecies(idx, p.id, p.data.birdName));
@@ -4599,7 +4600,7 @@
 
   // Points use the whole flock's history (who posted each species first, and
   // which posts claimed a weekly bounty), even when ranking a subset of posts.
-  function buildRankings(docs){
+  function buildRankings(docs, { year } = {}){
     const map = new Map();
     const idx = flockIndex();
     for (const { id, data } of docs){
@@ -4617,7 +4618,7 @@
       map.set(uploader, curr);
     }
     // Winning a weekly bounty is worth a flat bonus.
-    for (const [name, wins] of bountyWins()) {
+    for (const [name, wins] of bountyWins(year)) {
       const curr = map.get(name) || { uploads: 0, points: 0 };
       curr.points += wins * BOUNTY_POINTS;
       map.set(name, curr);

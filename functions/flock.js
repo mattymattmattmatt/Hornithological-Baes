@@ -42,7 +42,7 @@ function tzOffsetMs(ms) {
 const dayNumberOf = (ms) => Math.floor((ms + tzOffsetMs(ms)) / 864e5);
 const dayKey = (dayNum) => new Date(dayNum * 864e5).toISOString().slice(0, 10);
 const keyToDay = (key) => Math.round(Date.parse(`${key}T00:00:00Z`) / 864e5);
-const BOUNTY_FIRST_MONDAY = keyToDay("2026-12-07");
+const BOUNTY_FIRST_MONDAY = keyToDay("2026-12-14");
 const mondayOf = (dayNum) => dayNum - ((dayNum + 3) % 7);
 function dayStartMs(dayNum) {
   const guess = dayNum * 864e5;
