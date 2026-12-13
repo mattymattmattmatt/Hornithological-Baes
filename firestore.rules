@@ -196,10 +196,37 @@ service cloud.firestore {
       }
     }
 
-    // Written by the Cloud Functions only (e.g. this week's bounty bird).
-    match /meta/{docId} {
+    // Weekly bounty photos. They're kept apart from the post wall; the first
+    // one of the week wins the bounty.
+    match /bountyEntries/{entryId} {
       allow read: if true;
-      allow write: if false;
+      allow create: if signedIn() && validEntry(request.resource.data);
+      allow delete: if signedIn() && resource.data.get('ownerUid', '') == request.auth.uid;
+      // Linking an entry from before sign-in, as for posts (same deadline).
+      allow update: if signedIn()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['ownerUid'])
+        && !('ownerUid' in resource.data)
+        && request.resource.data.ownerUid == request.auth.uid
+        && request.time < timestamp.date(2027, 3, 1);
+
+      function validEntry(d) {
+        return d.keys().hasAll(['week', 'species', 'uploadedBy', 'imageUrl', 'storagePath', 'createdAt', 'ownerUid'])
+          && d.keys().hasOnly(['week', 'species', 'uploadedBy', 'imageUrl', 'storagePath', 'thumbUrl',
+                               'thumbPath', 'createdAt', 'ownerDeviceId', 'ownerUid'])
+          && d.ownerUid == request.auth.uid
+          && d.week is string && d.week.matches('[0-9]{4}-[0-9]{2}-[0-9]{2}')
+          && isString(d.species, 120) && d.species.size() > 0
+          && isString(d.uploadedBy, 60) && d.uploadedBy.size() > 0
+          && entryFile(d.imageUrl, d.storagePath)
+          && (!('thumbUrl' in d) || entryFile(d.thumbUrl, d.thumbPath))
+          && (!('ownerDeviceId' in d) || isString(d.ownerDeviceId, 80))
+          && d.createdAt == request.time;
+      }
+
+      function entryFile(url, path) {
+        return isString(url, 600) && url.matches('https://firebasestorage[.]googleapis[.]com/.*')
+          && isString(path, 200) && path.matches('birdPhotos/bounty/(thumbs/)?[A-Za-z0-9_.-]+');
+      }
     }
 
     // Daily Birdle scores: one per person per puzzle, no changing it after.

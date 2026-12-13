@@ -7,7 +7,20 @@
  */
 
 const FLOCK_TZ = "Australia/Adelaide";
-const BOUNTY_LOOKBACK_DAYS = 21;
+
+// The bounty is always a very common bird around Adelaide: the "very common"
+// species in species-au.json that iNaturalist users have recorded at least
+// 300 times within 30 km of the city. Keep in step with BOUNTY_BIRDS in index.html.
+const BOUNTY_BIRDS = [
+  "Australasian Grebe", "Australian Magpie", "Australian Magpie-Lark", "Australian Pelican",
+  "Australian Wood Duck", "Black Swan", "Common Starling", "Crested Pigeon", "Crimson Rosella",
+  "Dusky Moorhen", "Eastern Rosella", "Eurasian Blackbird", "Eurasian Coot", "Galah",
+  "Grey Currawong", "Grey Teal", "House Sparrow", "Laughing Kookaburra", "Little Corella",
+  "Little Wattlebird", "Masked Lapwing", "New Holland Honeyeater", "Noisy Miner",
+  "Pacific Black Duck", "Rainbow Lorikeet", "Red Wattlebird", "Rock Pigeon", "Silver Gull",
+  "Silvereye", "Sulphur-crested Cockatoo", "Superb Fairywren", "Welcome Swallow",
+  "White-faced Heron", "White-plumed Honeyeater", "Willie Wagtail", "Yellow-faced Honeyeater"
+];
 
 // Mirrors normalizeName() in index.html.
 function nameKey(s) {
@@ -28,6 +41,8 @@ function tzOffsetMs(ms) {
 // Day numbers count whole days since 1 Jan 1970 on the Adelaide calendar.
 const dayNumberOf = (ms) => Math.floor((ms + tzOffsetMs(ms)) / 864e5);
 const dayKey = (dayNum) => new Date(dayNum * 864e5).toISOString().slice(0, 10);
+const keyToDay = (key) => Math.round(Date.parse(`${key}T00:00:00Z`) / 864e5);
+const BOUNTY_FIRST_MONDAY = keyToDay("2026-12-14");
 const mondayOf = (dayNum) => dayNum - ((dayNum + 3) % 7);
 function dayStartMs(dayNum) {
   const guess = dayNum * 864e5;
@@ -49,21 +64,23 @@ const rankBySeed = (keys, seed) => keys
   .sort((a, b) => b.h - a.h || (a.k < b.k ? -1 : 1))
   .map((x) => x.k);
 
-// timeline: every post, oldest first, as { id, t (ms), key, name }.
-function pickBounty(monday, timeline) {
-  const start = dayStartMs(monday);
-  const recentFrom = dayStartMs(monday - BOUNTY_LOOKBACK_DAYS);
-  const names = new Map();
-  const recent = new Set();
-  for (const p of timeline) {
-    if (p.t >= start) continue;
-    if (!names.has(p.key)) names.set(p.key, p.name);
-    if (p.t >= recentFrom) recent.add(p.key);
+// Works through the list in a shuffled order, with a fresh shuffle each lap,
+// so a bird doesn't come round again until every other one has had a turn.
+function bountyLap(lap) {
+  const order = rankBySeed(BOUNTY_BIRDS, `bounty-lap:${lap}`);
+  if (lap > 0) {
+    const prev = rankBySeed(BOUNTY_BIRDS, `bounty-lap:${lap - 1}`);
+    if (order[0] === prev[prev.length - 1]) [order[0], order[1]] = [order[1], order[0]];
   }
-  const pool = [...names.keys()].filter((k) => !recent.has(k));
-  if (!pool.length) return null;
-  const key = rankBySeed(pool, `bounty:${dayKey(monday)}`)[0];
-  return { key, name: names.get(key) };
+  return order;
+}
+// monday: the week's Monday as an Adelaide day number.
+function pickBounty(monday) {
+  const week = Math.round((monday - BOUNTY_FIRST_MONDAY) / 7);
+  if (week < 0) return null;
+  const n = BOUNTY_BIRDS.length;
+  const name = bountyLap(Math.floor(week / n))[week % n];
+  return { key: nameKey(name), name };
 }
 
 // Every post's species and time, oldest first (the same order the app uses).
@@ -84,5 +101,5 @@ async function flockTimeline(db) {
 }
 
 module.exports = {
-  FLOCK_TZ, nameKey, dayNumberOf, dayKey, mondayOf, dayStartMs, pickBounty, flockTimeline
+  FLOCK_TZ, BOUNTY_BIRDS, nameKey, dayNumberOf, dayKey, mondayOf, dayStartMs, pickBounty, flockTimeline
 };

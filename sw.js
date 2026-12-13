@@ -70,10 +70,11 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  // Species list and the bird-call list: network-first too, so edits reach
-  // installed apps without needing a CACHE_VERSION bump. (The call clips
-  // themselves fall through to cache-first below, so they work offline once heard.)
-  if (url.pathname.endsWith("/species-au.json") || url.pathname.endsWith("/sounds/sounds.json")) {
+  // Species list, bird-call list and silhouette list: network-first too, so
+  // edits reach installed apps without needing a CACHE_VERSION bump. (The call
+  // clips and silhouettes themselves fall through to cache-first below.)
+  if (url.pathname.endsWith("/species-au.json") || url.pathname.endsWith("/sounds/sounds.json")
+      || url.pathname.endsWith("/silhouettes/silhouettes.json")) {
     event.respondWith(
       fetch(req)
         .then((res) => {
