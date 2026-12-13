@@ -70,9 +70,10 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  // Species list: network-first too, so checklist edits reach installed apps
-  // without needing a CACHE_VERSION bump.
-  if (url.pathname.endsWith("/species-au.json")) {
+  // Species list and the bird-call list: network-first too, so edits reach
+  // installed apps without needing a CACHE_VERSION bump. (The call clips
+  // themselves fall through to cache-first below, so they work offline once heard.)
+  if (url.pathname.endsWith("/species-au.json") || url.pathname.endsWith("/sounds/sounds.json")) {
     event.respondWith(
       fetch(req)
         .then((res) => {
