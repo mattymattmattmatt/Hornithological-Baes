@@ -116,9 +116,6 @@ Scheduler. Say yes; it's free at this size.)
 
 ### Step 4 — Allow friends' devices to register (Firestore rule)
 
-> ✅ **Already covered if you've done Part D below.** The rules file in the
-> repo includes this. The manual rule here is only for before you lock down.
-
 The app saves each friend's notification token to a new `fcmTokens` collection.
 Add a rule so the browser is allowed to write there.
 
@@ -161,44 +158,7 @@ deployed and that your name in the app matches the name on your posts.
 
 ---
 
-## Part D — Lock down the database (do this once)
-
-Until now, anyone with the site's address could delete or edit any post. The
-repo now has proper security rules (`firestore.rules` and `storage.rules`).
-With them on:
-
-- only the person who posted a sighting can delete it (or the chirps on it);
-- each person counts once per photo when rating (they can still change it);
-- rating and chirp counts can't be bumped by hand;
-- push tokens can be saved but never read back.
-
-The app signs everyone in **anonymously and invisibly** to make this work.
-Nobody sees a login screen; each phone just gets a private ID. Do these in
-order:
-
-1. **Turn on anonymous sign-in.** Firebase console → **Authentication** →
-   **Get started** (if asked) → **Sign-in method** → **Anonymous** → Enable →
-   Save.
-2. **Deploy the website** (push to GitHub as usual).
-3. **Ask everyone to open the app once.** Each phone quietly links the posts it
-   made before this update to its new ID, so people can still delete their own
-   older posts. (Posts are linked by the phone, and the browser or installed
-   app on it, they were posted from. Any not
-   linked by **1 March 2027** can only be deleted from the Firebase console.)
-4. **Deploy the rules and functions:**
-
-   ```bash
-   firebase deploy --only firestore:rules,storage,functions
-   ```
-
-That's it. If step 1 is skipped the app keeps working as before, just without
-the protection, so there's no rush between steps 1–3.
-
-> 📝 Ratings given **before** this update can't be changed afterwards (the app
-> can't tell them apart from a new rating, so changing one would count you
-> twice). New ratings can be changed as often as you like.
-
-### Optional: gallery thumbnails for older posts
+## Optional: gallery thumbnails for older posts
 
 New posts upload a small thumbnail alongside the full photo, so the gallery
 loads much faster. To make thumbnails for posts from before this update, each
@@ -234,6 +194,65 @@ These live in the **The flock** card under "Add a sighting". Nothing to set up.
 - **✨ New to the flock**: the first post of a species gets a tag for a week,
   confetti for the poster, and a special push for everyone else.
 
+> If your Firestore rules only list certain collections (rather than allowing
+> everything), friends' Birdle scores and the Monday bounty won't load. The
+> app copes without them, but to fix it add these next to your other rules:
+>
+> ```
+> match /meta/{id} { allow read: if true; }
+> match /birdle/{puzzle}/results/{player} { allow read, create: if true; }
+> ```
+
+---
+
+## Part D — Lock down the database (later, if the app grows)
+
+**Not needed for a few friends, and switched off for now.** At the moment,
+anyone who digs the Firebase settings out of the website's code could edit or
+delete posts. If the app ever spreads beyond friends, the repo has proper
+rules ready (`firestore.rules` and `storage.rules`). With them on:
+
+- only the person who posted a sighting can delete it (or the chirps on it);
+- each person counts once per photo when rating (they can still change it);
+- rating and chirp counts can't be bumped by hand;
+- push tokens can be saved but never read back.
+
+The app would sign everyone in **anonymously and invisibly** to make this
+work. Nobody sees a login screen; each phone just gets a private ID. Do these
+in order:
+
+1. **Turn on anonymous sign-in.** Firebase console → **Authentication** →
+   **Get started** (if asked) → **Sign-in method** → **Anonymous** → Enable →
+   Save.
+2. **Switch it on in the app.** In `index.html`, change
+   `const SIGN_IN_ENABLED = false;` to `true`, then push to GitHub.
+3. **Ask everyone to open the app once.** Each phone quietly links the posts it
+   made before to its new ID, so people can still delete their own older
+   posts.
+4. **Set the linking deadline.** In both `firestore.rules` and
+   `storage.rules`, find `timestamp.date(2027, 3, 1)` and change it to a
+   couple of months from when you do this. Posts not linked by then can only
+   be deleted from the Firebase console.
+5. **Point the deploy at the rules.** Replace `firebase.json` with:
+
+   ```json
+   {
+     "firestore": { "rules": "firestore.rules" },
+     "storage": { "rules": "storage.rules" },
+     "functions": { "source": "functions" }
+   }
+   ```
+
+6. **Deploy the rules and functions:**
+
+   ```bash
+   firebase deploy --only firestore:rules,storage,functions
+   ```
+
+> 📝 Ratings given **before** the switch can't be changed afterwards (the app
+> can't tell them apart from a new rating, so changing one would count you
+> twice). New ratings can be changed as often as you like.
+
 ---
 
 ## How it all fits together
@@ -242,8 +261,8 @@ These live in the **The flock** card under "Add a sighting". Nothing to set up.
 - **`sw.js`** — the app-shell service worker: offline support + faster loads.
 - **`firebase-messaging-sw.js`** — receives push messages when the app is
   closed and shows the notification.
-- **`firestore.rules`** / **`storage.rules`** — who can read and write what
-  (see Part D).
+- **`firestore.rules`** / **`storage.rules`** — locked-down rules, ready for
+  later but not switched on (see Part D).
 - **`functions/index.js`** — three Cloud Functions:
   - `notifyNewBirb`: on every new birb, sends a push to all saved tokens
     except the uploader's (and prunes dead ones).

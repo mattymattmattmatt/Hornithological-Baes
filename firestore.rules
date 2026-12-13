@@ -2,15 +2,19 @@ rules_version = '2';
 
 // Hornithological Baes: Firestore security rules.
 //
-// Everyone using the app is signed in anonymously and invisibly, which gives each
-// phone a private ID (request.auth.uid). These rules use it so that:
+// NOT SWITCHED ON YET. These are ready for if the app ever grows beyond a few
+// friends. They only work once SIGN_IN_ENABLED is true in index.html, so follow
+// "Part D" in SETUP-NOTIFICATIONS.md rather than deploying this file on its own.
+//
+// With sign-in on, everyone is signed in anonymously and invisibly, which gives
+// each phone a private ID (request.auth.uid). These rules use it so that:
 //   - only the person who posted a sighting can delete it;
 //   - each person counts once per photo when rating (changing your score is fine);
 //   - comment and rating counts can't be bumped by hand;
 //   - push tokens can be saved but never read back by other people.
 //
 // Deploy with:  firebase deploy --only firestore:rules
-// (See SETUP-NOTIFICATIONS.md, "Lock down the database".)
+// (See SETUP-NOTIFICATIONS.md, "Part D — Lock down the database".)
 
 service cloud.firestore {
   match /databases/{database}/documents {
@@ -95,8 +99,10 @@ service cloud.firestore {
       }
 
       // Posts from before sign-in existed only carry a device ID. The app links
-      // them to the poster's signed-in ID the first time they open it. This is
-      // open until 1 March 2027 to give everyone time to open the app.
+      // them to the poster's signed-in ID the first time they open it. This
+      // stays open until the date below to give everyone time to open the app:
+      // set it to a couple of months after you switch sign-in on (and use the
+      // same date in storage.rules).
       function claimOldPost() {
         return changed().hasOnly(['ownerUid'])
           && !('ownerUid' in resource.data)

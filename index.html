@@ -183,9 +183,7 @@
     .call-bars i{display:block;width:2px;height:45%;border-radius:1px;background:currentColor}
     .call-bars i:nth-child(2){height:100%}
     .call-bars i:nth-child(3){height:70%}
-    .call-credit{display:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
     .photo-thumb.is-calling .call-chip{opacity:1;background:rgba(15,23,42,.72)}
-    .photo-thumb.is-calling .call-credit{display:block}
     .is-calling .call-bars i{animation:call-bar .7s ease-in-out infinite alternate}
     .is-calling .call-bars i:nth-child(2){animation-delay:-.25s}
     .is-calling .call-bars i:nth-child(3){animation-delay:-.5s}
@@ -196,11 +194,6 @@
     .species-call{flex:none;width:32px;height:32px;border-radius:50%;border:1px solid var(--border-subtle);background:var(--bg-elevated);color:var(--text-main);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:0}
     .species-call:hover{border-color:var(--accent-strong);background:var(--accent-soft)}
     .species-call.is-calling{border-color:var(--accent);color:var(--accent)}
-    .footer-link{appearance:none;border:none;background:none;padding:0;font:inherit;color:inherit;text-decoration:underline;text-underline-offset:2px;cursor:pointer}
-    .credits-list{margin-top:10px;max-height:min(55vh,480px);overflow-y:auto;font-size:.8rem;color:var(--text-muted);line-height:1.4}
-    .credits-row{padding:7px 2px;border-bottom:1px solid var(--border-subtle)}
-    .credits-row strong{color:var(--text-main);font-weight:600}
-    .credits-row a,.credits-intro a{color:var(--accent)}
     @media (prefers-reduced-motion: reduce){.is-calling .call-bars i{animation:none}}
     .image-fullscreen-overlay{position:fixed;inset:0;background:rgba(3,7,18,0.96);display:none;align-items:center;justify-content:center;z-index:120}
     .image-fullscreen-overlay.show{display:flex}
@@ -692,7 +685,7 @@
       </div>
     </section>
   </div>
-  <footer>Hornithological Baes · Firebase · GitHub Pages · <button type="button" id="creditsBtn" class="footer-link">Bird call credits</button></footer>
+  <footer>Hornithological Baes · Firebase · GitHub Pages</footer>
 </div>
 
 <div id="dexModalBackdrop" class="modal-backdrop">
@@ -880,22 +873,6 @@
   </div>
 </div>
 
-<div id="creditsModalBackdrop" class="modal-backdrop">
-  <div class="modal">
-    <div class="modal-header">
-      <div>
-        <h3>Bird call credits</h3>
-        <p class="credits-intro">Tap a photo to hear its bird. Each call is a few seconds trimmed, filtered and level-adjusted from a recording shared on <a href="https://xeno-canto.org" target="_blank" rel="noopener">xeno-canto</a> or <a href="https://www.inaturalist.org" target="_blank" rel="noopener">iNaturalist</a>, under the licence shown. Thank you, recordists!</p>
-      </div>
-      <button id="creditsClose" class="modal-cancel" type="button">Close</button>
-    </div>
-    <div class="species-search-row">
-      <input id="creditsSearch" type="text" placeholder="Search species or recordist…" autocomplete="off" />
-    </div>
-    <div id="creditsList" class="credits-list">Loading…</div>
-  </div>
-</div>
-
 <div id="collageModalBackdrop" class="modal-backdrop">
   <div class="modal modal-wide">
     <div class="modal-header">
@@ -1009,49 +986,59 @@
     connectFirestoreEmulator
   } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js";
   import {
-    getStorage, ref as storageRef, uploadBytes, getDownloadURL, deleteObject, connectStorageEmulator
+    getStorage, ref as storageRef, uploadBytes, getDownloadURL, deleteObject, updateMetadata, connectStorageEmulator
   } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-storage.js";
   import {
     getMessaging, getToken, onMessage, isSupported as isMessagingSupported
   } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-messaging.js";
-  import {
-    getAuth, signInAnonymously, onAuthStateChanged, connectAuthEmulator
-  } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js";
 
   const app = initializeApp(firebaseConfig);
   const db = getFirestore(app);
   const storage = getStorage(app);
-  const auth = getAuth(app);
   // Local testing only: a test page can point the app at the Firebase emulators.
   const EMULATORS = window.__HB_EMULATORS || null;
   if (EMULATORS) {
     connectFirestoreEmulator(db, "127.0.0.1", EMULATORS.firestore);
     connectStorageEmulator(storage, "127.0.0.1", EMULATORS.storage);
-    connectAuthEmulator(auth, `http://127.0.0.1:${EMULATORS.auth}`, { disableWarnings: true });
   }
 
-  // ---------- Sign-in ----------
-  // Everyone is signed in anonymously and invisibly. That gives each phone a
-  // private ID the database rules can check: only the poster can delete a post,
-  // and each person gets one rating per photo. If anonymous sign-in isn't
-  // switched on in the Firebase console yet, the app carries on as before.
+  // ---------- Sign-in (switched off for now) ----------
+  // Off: posts, chirps and ratings belong to the phone that made them, like
+  // they always have. On: everyone is signed in anonymously and invisibly, so
+  // the locked-down database rules in firestore.rules and storage.rules can
+  // check who's who. Before switching it on, follow "Part D" in
+  // SETUP-NOTIFICATIONS.md (it needs a setting in the Firebase console first).
+  const SIGN_IN_ENABLED = false;
   let currentUid = null;
   let resolveAuth = () => {};
   const authReady = new Promise((resolve) => { resolveAuth = resolve; });
-  let signInStarted = false;
-  onAuthStateChanged(auth, (user) => {
-    currentUid = user ? user.uid : null;
-    if (user) {
-      resolveAuth(user.uid);
-      onSignedIn();
-    } else if (!signInStarted) {
-      signInStarted = true;
-      signInAnonymously(auth).catch((err) => {
-        console.warn("Anonymous sign-in isn't available; carrying on without it.", err?.code || err);
-        resolveAuth(null);
-      });
-    }
-  });
+  if (SIGN_IN_ENABLED) {
+    import("https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js").then(
+      ({ getAuth, signInAnonymously, onAuthStateChanged, connectAuthEmulator }) => {
+        const auth = getAuth(app);
+        if (EMULATORS) connectAuthEmulator(auth, `http://127.0.0.1:${EMULATORS.auth}`, { disableWarnings: true });
+        let signInStarted = false;
+        onAuthStateChanged(auth, (user) => {
+          currentUid = user ? user.uid : null;
+          if (user) {
+            resolveAuth(user.uid);
+            onSignedIn();
+          } else if (!signInStarted) {
+            signInStarted = true;
+            signInAnonymously(auth).catch((err) => {
+              console.warn("Anonymous sign-in isn't available; carrying on without it.", err?.code || err);
+              resolveAuth(null);
+            });
+          }
+        });
+      }
+    ).catch((err) => {
+      console.warn("Couldn't load sign-in; carrying on without it.", err?.message || err);
+      resolveAuth(null);
+    });
+  } else {
+    resolveAuth(null);
+  }
   // The signed-in ID, or null when sign-in is off or slow (e.g. offline).
   function signedInUid(timeoutMs = 6000) {
     if (currentUid) return Promise.resolve(currentUid);
@@ -1258,9 +1245,17 @@
       !data.ownerUid && data.ownerDeviceId === deviceId && !claimAttempted.has(id));
     // Mark them all first: each write sets off a new snapshot, which calls this again.
     mine.forEach(({ id }) => claimAttempted.add(id));
-    await Promise.all(mine.map(({ id }) =>
+    await Promise.all(mine.map(({ id, data }) =>
       updateDoc(doc(db, "birdPhotos", id), { ownerUid: currentUid })
+        .then(() => tagOldPhotoFiles(data))
         .catch((err) => console.warn(`Couldn't link older post ${id} to this phone:`, err?.code || err))));
+  }
+  // Tag the post's photo files too, so the storage rules let you delete them.
+  function tagOldPhotoFiles(data) {
+    const paths = [data.storagePath, data.thumbPath].filter(Boolean);
+    return Promise.all(paths.map((p) =>
+      updateMetadata(storageRef(storage, p), { customMetadata: { ownerUid: currentUid } })
+        .catch((err) => { if (err?.code !== "storage/object-not-found") throw err; })));
   }
 
   function setLiveIndicator(hasNew) {
@@ -1926,10 +1921,11 @@
     if (g.guesses === 1) launchConfetti();
     renderBirdle();
     renderFlockCard();
-    const uid = await signedInUid();
-    if (!uid) return;
+    // One result per person: by signed-in ID, or by phone while sign-in is off.
+    const playerId = (await signedInUid()) || (SIGN_IN_ENABLED ? null : deviceId);
+    if (!playerId) return;
     try {
-      await setDoc(doc(db, "birdle", String(g.puzzle.n), "results", uid), {
+      await setDoc(doc(db, "birdle", String(g.puzzle.n), "results", playerId), {
         guesses: g.guesses,
         name: (storedUploader || "A birder").slice(0, 60),
         createdAt: serverTimestamp()
@@ -2515,15 +2511,17 @@
   }
 
   // Older posts were saved before thumbnails existed. When you open the app, your
-  // phone quietly makes thumbnails for a few of your own older posts. Reading the
+  // phone quietly makes thumbnails for a few of the older posts it made. Reading the
   // full photo back needs the storage bucket to allow it (see the setup guide);
   // if it doesn't, this stops for the session and the gallery uses full photos.
   let thumbBackfillDone = false;
   async function backfillMyThumbnails() {
-    if (thumbBackfillDone || !currentUid || !navigator.onLine) return;
+    if (thumbBackfillDone || (SIGN_IN_ENABLED && !currentUid) || !navigator.onLine) return;
     thumbBackfillDone = true;
+    // With sign-in on, the rules only accept thumbnails for posts already linked to you.
+    const isMine = (data) => SIGN_IN_ENABLED ? data.ownerUid === currentUid : ownsPost(data);
     const todo = currentPhotos
-      .filter(({ data }) => data.ownerUid === currentUid && !data.thumbUrl && data.imageUrl && data.storagePath)
+      .filter(({ data }) => isMine(data) && !data.thumbUrl && data.imageUrl && data.storagePath)
       .slice(0, 6);
     for (const { id, data } of todo) {
       try {
@@ -2534,7 +2532,7 @@
         const thumbPath = `birdPhotos/thumbs/${data.storagePath.split("/").pop()}`;
         const thumbRef = storageRef(storage, thumbPath);
         // A thumbnail left over from an interrupted earlier try can't be replaced; reuse it.
-        await uploadBytes(thumbRef, thumb, { contentType: "image/jpeg", customMetadata: { ownerUid: currentUid } })
+        await uploadBytes(thumbRef, thumb, { contentType: "image/jpeg", ...(currentUid ? { customMetadata: { ownerUid: currentUid } } : {}) })
           .catch((err) => getDownloadURL(thumbRef).catch(() => { throw err; }));
         await updateDoc(doc(db, "birdPhotos", id), { thumbUrl: await getDownloadURL(thumbRef), thumbPath });
       } catch (err) {
@@ -2544,7 +2542,7 @@
     }
   }
   function scheduleThumbBackfill() {
-    if (thumbBackfillDone || !currentUid || !initialSnapshotHandled) return;
+    if (thumbBackfillDone || (SIGN_IN_ENABLED && !currentUid) || !initialSnapshotHandled) return;
     const run = () => backfillMyThumbnails();
     if ("requestIdleCallback" in window) requestIdleCallback(run, { timeout: 8000 });
     else setTimeout(run, 4000);
@@ -3650,7 +3648,7 @@
   // ---------- Bird calls ----------
   // Tap a photo to hear its species. The clips live in sounds/ (built by
   // tools/bird-sounds/build.mjs from xeno-canto recordings) and sounds.json
-  // lists each one with its recordist and licence.
+  // maps each species to its clip.
   const callsKey = "hb_calls_v1";
   const birdCalls = (() => {
     const VOLUME = 0.55;
@@ -3788,11 +3786,6 @@
   })();
 
   const callsToggleBtn = document.getElementById("callsToggleBtn");
-  const creditsBtn = document.getElementById("creditsBtn");
-  const creditsModalBackdrop = document.getElementById("creditsModalBackdrop");
-  const creditsClose = document.getElementById("creditsClose");
-  const creditsSearch = document.getElementById("creditsSearch");
-  const creditsList = document.getElementById("creditsList");
   let callingPhotoId = null;
   let callingSpecies = null;
   let callsLoadScheduled = false;
@@ -3818,11 +3811,10 @@
         chip = document.createElement("button");
         chip.type = "button";
         chip.className = "call-chip";
-        chip.innerHTML = `<span class="call-bars" aria-hidden="true"><i></i><i></i><i></i></span><span class="call-credit"></span>`;
+        chip.innerHTML = `<span class="call-bars" aria-hidden="true"><i></i><i></i><i></i></span>`;
         thumb.appendChild(chip);
       }
       chip.setAttribute("aria-label", `Play the ${clip.name} call`);
-      chip.querySelector(".call-credit").textContent = `${clip.by} · ${clip.inat ? "iNaturalist" : `XC${clip.xc}`}`;
       thumb.classList.add("has-call");
       thumb.classList.toggle("is-calling", card.dataset.photoId === callingPhotoId);
     });
@@ -3899,40 +3891,6 @@
   });
   updateCallsToggle();
   document.addEventListener("visibilitychange", () => { if (document.hidden) birdCalls.stop(); });
-
-  function licenceInfo(code) {
-    if (code === "cc0") return { label: "CC0 1.0", url: "https://creativecommons.org/publicdomain/zero/1.0/" };
-    const [kind, ver] = String(code || "").split("/");
-    if (!kind || !ver) return { label: String(code || "licence unknown"), url: "" };
-    return { label: `CC ${kind.toUpperCase()} ${ver}`, url: `https://creativecommons.org/licenses/${kind}/${ver}/` };
-  }
-  function renderCredits() {
-    if (!birdCalls.ready) { creditsList.textContent = "Couldn't load the credits. Check your connection and try again."; return; }
-    const term = (creditsSearch.value || "").trim().toLowerCase();
-    const rows = birdCalls.all
-      .filter((c) => !term || c.name.toLowerCase().includes(term) || String(c.by).toLowerCase().includes(term))
-      .sort((a, b) => a.name.localeCompare(b.name));
-    if (!rows.length) { creditsList.innerHTML = `<div class="species-empty">No matches.</div>`; return; }
-    creditsList.innerHTML = rows.map((c) => {
-      const lic = licenceInfo(c.lic);
-      const licHtml = lic.url ? `<a href="${lic.url}" target="_blank" rel="noopener">${escapeHtml(lic.label)}</a>` : escapeHtml(lic.label);
-      const inat = Number(c.inat) || 0, xc = Number(c.xc) || 0;
-      const recHtml = inat
-        ? `<a href="https://www.inaturalist.org/observations/${inat}" target="_blank" rel="noopener">iNaturalist</a>`
-        : `<a href="https://xeno-canto.org/${xc}" target="_blank" rel="noopener">XC${xc}</a>`;
-      return `<div class="credits-row"><strong>${escapeHtml(c.name)}</strong> · ${escapeHtml(c.by)} · ${recHtml} · ${licHtml}</div>`;
-    }).join("");
-  }
-  function openCredits() {
-    creditsModalBackdrop.classList.add("show");
-    creditsList.textContent = "Loading…";
-    birdCalls.load().then(renderCredits);
-  }
-  function closeCredits() { creditsModalBackdrop.classList.remove("show"); }
-  creditsBtn.addEventListener("click", openCredits);
-  creditsClose.addEventListener("click", closeCredits);
-  creditsModalBackdrop.addEventListener("click", (e) => { if (e.target === creditsModalBackdrop) closeCredits(); });
-  creditsSearch.addEventListener("input", renderCredits);
 
   const NEW_TO_FLOCK_MS = 7 * 864e5;
 

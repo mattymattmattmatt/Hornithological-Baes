@@ -2,6 +2,9 @@ rules_version = '2';
 
 // Hornithological Baes: Cloud Storage security rules.
 //
+// NOT SWITCHED ON YET. Like firestore.rules, these need SIGN_IN_ENABLED to be
+// true in index.html first; see "Part D" in SETUP-NOTIFICATIONS.md.
+//
 // Photos are public to view. Uploads must come from a signed-in phone, be an
 // image under 15 MB, and be tagged with the uploader's ID, so only they can
 // delete it later.
@@ -20,7 +23,16 @@ service firebase.storage {
         && request.resource.contentType.matches('image/.*')
         && request.resource.metadata.ownerUid == request.auth.uid;
 
-      allow update: if false;
+      // Photos from before sign-in have no owner tag. The poster's phone adds it
+      // when it links its older posts, so they can still delete them. Like in
+      // firestore.rules, this is only open until the date below, and the
+      // photo itself can't change.
+      allow update: if request.auth != null
+        && (resource.metadata == null || !('ownerUid' in resource.metadata))
+        && request.resource.metadata.ownerUid == request.auth.uid
+        && request.resource.md5Hash == resource.md5Hash
+        && request.resource.contentType == resource.contentType
+        && request.time < timestamp.date(2027, 3, 1);
 
       allow delete: if request.auth != null
         && resource.metadata.ownerUid == request.auth.uid;

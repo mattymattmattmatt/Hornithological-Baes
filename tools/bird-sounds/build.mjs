@@ -5,9 +5,9 @@
 // which mirrors xeno-canto with each recording's own Creative Commons licence,
 // with iNaturalist as a backup. Recordings marked "No Derivatives" are skipped,
 // because trimming a clip is a derivative. Every clip keeps its recordist and
-// licence in sounds/sounds.json and sounds/CREDITS.md, and the app shows the
-// credit whenever a call plays. The script picks the loudest few seconds of
-// each recording and skips species whose recordings are mostly background noise.
+// licence in sounds/sounds.json and sounds/CREDITS.md. The script picks the
+// loudest few seconds of each recording and skips species whose recordings are
+// mostly background noise.
 //
 // Needs Node 18+ and ffmpeg on your PATH. No API key needed.
 //
