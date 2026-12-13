@@ -1,0 +1,18 @@
+{
+  "_how": "skip: PhyloPic image ids (the first 8 characters are enough) whose silhouette doesn't read well as a bird; those species fall back to the next one in their group. generic: the image id used when nothing closer is found. Rebuild with: node tools/bird-silhouettes/build.mjs",
+  "skip": [
+    "0e3fe6b1 swiftlet nest, not a bird",
+    "4a27d2a9 two terns on a rock",
+    "d44f0bbb unreadable sliver",
+    "4a3f8115 unreadable blob",
+    "414555e3 unreadable blob",
+    "c12456cb round blob",
+    "2928641d peacock lying flat",
+    "8f0af471 kingfisher from behind",
+    "c001637a odd generic bird",
+    "b7ef1f85 fuzzy swiftlet blob",
+    "73c13846 gannet hidden in foliage",
+    "60e733af gannet colony blob"
+  ],
+  "generic": "d42be981"
+}

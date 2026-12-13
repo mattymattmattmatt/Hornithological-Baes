@@ -5,8 +5,10 @@
  *    alert to every device token saved in `fcmTokens` (except the uploader's).
  *  - notifyRating: when someone gives a photo a new rating, push the uploader
  *    the score they were given plus the new average.
- *  - weeklyBounty: every Monday 8am (Adelaide), pick the week's bounty birb,
- *    save it to meta/bounty-<monday> and tell everyone.
+ *  - weeklyBounty: every Monday 8am (Adelaide), tell everyone the week's
+ *    bounty birb.
+ *  - notifyBountyClaim: when someone is first to add a bounty photo, tell
+ *    everyone else.
  *
  * Dead tokens are pruned automatically.
  *
@@ -16,7 +18,7 @@
 const { onDocumentCreated, onDocumentUpdated } = require("firebase-functions/v2/firestore");
 const { onSchedule } = require("firebase-functions/v2/scheduler");
 const { initializeApp } = require("firebase-admin/app");
-const { getFirestore, FieldValue } = require("firebase-admin/firestore");
+const { getFirestore } = require("firebase-admin/firestore");
 const { getMessaging } = require("firebase-admin/messaging");
 const flock = require("./flock");
 
@@ -31,6 +33,9 @@ const DEAD_TOKEN_CODES = new Set([
 ]);
 
 const { nameKey } = flock;
+
+// Must match BOUNTY_POINTS in index.html.
+const BOUNTY_POINTS = 10;
 
 // Flatten one or more fcmTokens query snapshots into a de-duped token → docRef map.
 function collectTokens(snaps, skip = () => false) {
@@ -196,26 +201,15 @@ exports.notifyRating = onDocumentUpdated("birdPhotos/{photoId}", async (event) =
   console.log(`Rating on ${photoId}: score=${score}, avg=${average}, delivered ${sent}/${total}, pruned ${pruned}.`);
 });
 
-// Every Monday at 8am Adelaide time: lock in this week's bounty birb and let
-// everyone know. The app works out the same pick on its own (see pickBounty in
-// index.html), so this mainly saves it for good and sends the ping.
+// Every Monday at 8am Adelaide time: tell everyone this week's bounty birb.
+// The app works out the same pick on its own (see pickBounty in flock.js).
 exports.weeklyBounty = onSchedule({ schedule: "0 8 * * 1", timeZone: flock.FLOCK_TZ }, async () => {
   const db = getFirestore();
   const monday = flock.mondayOf(flock.dayNumberOf(Date.now()));
   const week = flock.dayKey(monday);
-  const ref = db.collection("meta").doc(`bounty-${week}`);
-
-  const existing = await ref.get();
-  let species = existing.exists ? existing.get("species") : null;
-  if (!species) {
-    const pick = flock.pickBounty(monday, await flock.flockTimeline(db));
-    if (!pick) {
-      console.log(`Week of ${week}: no species eligible for a bounty yet.`);
-      return;
-    }
-    species = pick.name;
-    await ref.set({ species, week, pickedAt: FieldValue.serverTimestamp() });
-  }
+  const pick = flock.pickBounty(monday);
+  if (!pick) return;
+  const species = pick.name;
 
   const tokensSnap = await db.collection("fcmTokens").get();
   const refByToken = collectTokens([tokensSnap]);
@@ -223,7 +217,7 @@ exports.weeklyBounty = onSchedule({ schedule: "0 8 * * 1", timeZone: flock.FLOCK
   const { sent, total, pruned } = await sendToTokens(refByToken, {
     data: {
       title: "🎯 This week's bounty",
-      body: `First to post ${/^[aeiou]/i.test(species) ? "an" : "a"} ${species} by Sunday night scores double points.`,
+      body: `First to snap ${/^[aeiou]/i.test(species) ? "an" : "a"} ${species} by Sunday night wins ${BOUNTY_POINTS} points.`,
       tag: `bounty-${week}`,
       url: "./?open=bounty",
       open: "bounty"
@@ -231,4 +225,51 @@ exports.weeklyBounty = onSchedule({ schedule: "0 8 * * 1", timeZone: flock.FLOCK
     webpush: { headers: { Urgency: "normal", TTL: "86400" } }
   });
   console.log(`Bounty for ${week}: ${species}. Delivered ${sent}/${total}, pruned ${pruned}.`);
+});
+
+// When someone is first to add a photo to this week's bounty, tell everyone else.
+exports.notifyBountyClaim = onDocumentCreated("bountyEntries/{entryId}", async (event) => {
+  const snap = event.data;
+  if (!snap) return;
+  const entry = snap.data() || {};
+  const week = (entry.week || "").toString();
+  if (!week) return;
+  const db = getFirestore();
+
+  // Only the first photo of the week claims it.
+  const created = entry.createdAt && typeof entry.createdAt.toMillis === "function" ? entry.createdAt.toMillis() : Date.now();
+  const sameWeek = await db.collection("bountyEntries").where("week", "==", week).get();
+  const earlier = sameWeek.docs.some((d) => {
+    if (d.id === event.params.entryId) return false;
+    const t = d.get("createdAt");
+    const ms = t && typeof t.toMillis === "function" ? t.toMillis() : Infinity;
+    return ms < created || (ms === created && d.id < event.params.entryId);
+  });
+  if (earlier) return;
+
+  const tokensSnap = await db.collection("fcmTokens").get();
+  const ownerDeviceId = entry.ownerDeviceId || "";
+  const ownerUid = entry.ownerUid || "";
+  const ownerKey = nameKey(entry.uploadedBy);
+  const refByToken = collectTokens([tokensSnap], (d) =>
+    (ownerDeviceId && d.get("deviceId") === ownerDeviceId) ||
+    (ownerUid && d.get("uid") === ownerUid) ||
+    (ownerKey && d.get("uploaderKey") === ownerKey)
+  );
+  if (!refByToken.size) return;
+
+  const who = (entry.uploadedBy || "Someone").toString().trim();
+  const what = (entry.species || "bounty birb").toString().trim();
+  const { sent, total, pruned } = await sendToTokens(refByToken, {
+    data: {
+      title: "🎯 Bounty claimed!",
+      body: `${who} snapped this week's ${what} first.`,
+      tag: `bounty-claim-${week}`,
+      url: "./?open=bounty",
+      open: "bounty",
+      image: (entry.thumbUrl || entry.imageUrl || "").toString()
+    },
+    webpush: { headers: { Urgency: "normal", TTL: "86400" } }
+  });
+  console.log(`Bounty ${week} claimed by ${who}. Delivered ${sent}/${total}, pruned ${pruned}.`);
 });

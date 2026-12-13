@@ -101,13 +101,14 @@ cd path/to/Hornithological-Baes
 firebase deploy --only functions
 ```
 
-When it finishes you'll see **`notifyNewBirb`**, **`notifyRating`** and
-**`weeklyBounty`** listed as deployed. `notifyNewBirb` watches for new birbs
-and pushes to everyone who opted in (with a bigger "✨ New to the flock!" ping
-when it's a species nobody has posted before); `notifyRating` pings the
-uploader whenever someone gives their birb a new rating; `weeklyBounty` runs
-every Monday at 8am Adelaide time, locks in the week's bounty birb and tells
-everyone. (The first deploy of `weeklyBounty` may ask to enable Cloud
+When it finishes you'll see **`notifyNewBirb`**, **`notifyRating`**,
+**`weeklyBounty`** and **`notifyBountyClaim`** listed as deployed.
+`notifyNewBirb` watches for new birbs and pushes to everyone who opted in
+(with a bigger "✨ New to the flock!" ping when it's a species nobody has
+posted before); `notifyRating` pings the uploader whenever someone gives their
+birb a new rating; `weeklyBounty` runs every Monday at 8am Adelaide time and
+tells everyone the week's bounty birb; `notifyBountyClaim` tells everyone when
+someone claims it. (The first deploy of `weeklyBounty` may ask to enable Cloud
 Scheduler. Say yes; it's free at this size.)
 
 > 🔁 **Re-run `firebase deploy --only functions` whenever `functions/index.js`
@@ -181,11 +182,12 @@ first.) Skip this and older posts simply keep using the full photo.
 These live in the **The flock** card under "Add a sighting". Nothing to set up.
 
 - **📖 Birbdex**: every Australian species, with the flock's best photo of
-  each one you've snapped. Switch to **Mine** for your own collection. Tap a
-  missing one to hear its call.
-- **🎯 Weekly bounty**: each Monday a species the flock has posted before (but
-  not in the last three weeks) becomes the bounty. The first post of it that
-  week scores **double points** with no repeat penalty.
+  each one you've snapped. Switch to **Mine** for your own collection. Birds
+  nobody has snapped yet show as a mystery silhouette (their rarity is a
+  surprise until someone posts one); tap one to hear its call.
+- **🎯 Weekly bounty**: each Monday a very common Adelaide bird becomes the
+  bounty. Add your photo of it in the bounty pop-up (it stays there, not on
+  the post wall); the first one of the week wins **+10 points**.
 - **🎧 Daily Birdle**: one bird call a day, the same for everyone. Pick the
   bird from four of the flock's photos; fewer guesses is better. Scores show
   up for the whole flock and there's a share button for the group chat.
@@ -195,11 +197,11 @@ These live in the **The flock** card under "Add a sighting". Nothing to set up.
   confetti for the poster, and a special push for everyone else.
 
 > If your Firestore rules only list certain collections (rather than allowing
-> everything), friends' Birdle scores and the Monday bounty won't load. The
-> app copes without them, but to fix it add these next to your other rules:
+> everything), bounty photos and friends' Birdle scores won't save. To fix it,
+> add these next to your other rules:
 >
 > ```
-> match /meta/{id} { allow read: if true; }
+> match /bountyEntries/{id} { allow read, create, delete: if true; }
 > match /birdle/{puzzle}/results/{player} { allow read, create: if true; }
 > ```
 
@@ -229,9 +231,9 @@ in order:
 3. **Ask everyone to open the app once.** Each phone quietly links the posts it
    made before to its new ID, so people can still delete their own older
    posts.
-4. **Set the linking deadline.** In both `firestore.rules` and
-   `storage.rules`, find `timestamp.date(2027, 3, 1)` and change it to a
-   couple of months from when you do this. Posts not linked by then can only
+4. **Set the linking deadline.** In `firestore.rules` and `storage.rules`,
+   find every `timestamp.date(2027, 3, 1)` and change it to a couple of
+   months from when you do this. Posts not linked by then can only
    be deleted from the Firebase console.
 5. **Point the deploy at the rules.** Replace `firebase.json` with:
 
@@ -263,16 +265,18 @@ in order:
   closed and shows the notification.
 - **`firestore.rules`** / **`storage.rules`** — locked-down rules, ready for
   later but not switched on (see Part D).
-- **`functions/index.js`** — three Cloud Functions:
+- **`functions/index.js`** — four Cloud Functions:
   - `notifyNewBirb`: on every new birb, sends a push to all saved tokens
     except the uploader's (and prunes dead ones).
   - `notifyRating`: when a birb's rating count goes up, finds the uploader's
     devices (by the device they posted from, or by their name) and pushes the
     score they were given plus the new average. Changing an existing rating
     doesn't send an alert.
-  - `weeklyBounty`: Monday 8am, saves the week's bounty to `meta/` and pings
-    everyone. `functions/flock.js` holds the pick, which must match the copy in
-    `index.html`.
+  - `weeklyBounty`: Monday 8am, pings everyone with the week's bounty birb.
+    `functions/flock.js` holds the list of birds and the pick, which must match
+    the copy in `index.html`.
+  - `notifyBountyClaim`: when the first bounty photo of the week comes in,
+    pings everyone else.
 - **`index.html`** — registers the service workers, shows the **🔔** button,
   saves each device's token (plus your name) to `fcmTokens`, and fires the
   instant *lite* alerts and the in-app rating toast.

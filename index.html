@@ -410,9 +410,8 @@
     .flock-end{flex:none;display:flex;align-items:center;gap:8px;color:var(--text-muted);font-size:.8rem}
     .flock-dot{width:7px;height:7px;border-radius:50%;background:#34d399;box-shadow:0 0 0 3px rgba(52,211,153,.18)}
     .flock-dot[hidden]{display:none}
-    .new-species-tag,.bounty-tag{font-size:.75rem;color:var(--text-main);border-radius:999px;padding:2px 8px;white-space:nowrap}
+    .new-species-tag{font-size:.75rem;color:var(--text-main);border-radius:999px;padding:2px 8px;white-space:nowrap}
     .new-species-tag{background:var(--accent-soft);border:1px solid var(--accent-strong)}
-    .bounty-tag{background:rgba(245,158,11,.16);border:1px solid rgba(245,158,11,.5)}
 
     .seg{display:inline-flex;border:1px solid var(--border-subtle);border-radius:999px;padding:2px;background:var(--bg-panel);flex:none}
     .seg button{appearance:none;border:none;background:none;color:var(--text-muted);font:inherit;font-size:.78rem;padding:5px 12px;border-radius:999px;cursor:pointer}
@@ -443,20 +442,40 @@
     .dex-tile.is-missing:disabled{cursor:default}
     .dex-tile.is-missing:disabled:hover{border-color:var(--border-subtle)}
     .dex-tile.is-missing .dex-art{background:transparent}
-    .dex-tile.is-missing .dex-art .badge{left:50%;top:50%;bottom:auto;width:34px;height:34px;transform:translate(-50%,-50%);background:none;backdrop-filter:none;opacity:.3;filter:grayscale(1)}
+    .mystery{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none}
+    .mystery-sil{position:absolute;inset:12% 14%;background:var(--text-main);opacity:.2;-webkit-mask:var(--sil) center/contain no-repeat;mask:var(--sil) center/contain no-repeat}
+    .mystery-q{position:relative;font-size:1.9rem;font-weight:800;line-height:1;color:var(--accent);text-shadow:0 1px 0 var(--bg-panel),0 0 12px var(--bg-panel)}
     .dex-tile.is-missing .dex-name{color:var(--text-muted);font-weight:500}
     .dex-tile.is-calling{border-color:var(--accent)}
     .dex-empty{font-size:.84rem;color:var(--text-muted);padding:10px 2px}
 
     .bounty-hero{display:flex;gap:12px;align-items:center;margin-top:8px}
-    .bounty-photo{width:84px;height:84px;border-radius:14px;object-fit:cover;border:1px solid var(--border-subtle);flex:none;background:var(--bg-panel)}
+    .bounty-photo{appearance:none;padding:0;position:relative;width:84px;height:84px;border-radius:14px;overflow:hidden;border:1px solid var(--border-subtle);flex:none;background:var(--bg-panel);cursor:pointer}
+    .bounty-photo img{width:100%;height:100%;object-fit:cover;display:block}
+    .bounty-photo.is-mystery{cursor:default;border-style:dashed;background:transparent}
+    .bounty-photo.is-mystery .mystery-sil{opacity:.3}
+    .bounty-in{font-size:.8rem;color:var(--text-muted);align-self:center}
+    .bounty-draft{display:flex;gap:12px;align-items:flex-start;margin-top:12px;padding:10px;border-radius:14px;border:1px solid var(--border-subtle);background:var(--bg-panel)}
+    .bounty-draft img{width:96px;height:96px;border-radius:10px;object-fit:cover;flex:none}
+    .bounty-draft-side{display:flex;flex-direction:column;gap:8px;min-width:0;flex:1}
+    .bounty-draft-side .bounty-actions{margin-top:0}
+    .bounty-note{margin:0;font-size:.74rem;color:var(--text-muted)}
+    .bounty-entries{display:grid;grid-template-columns:repeat(auto-fill,minmax(88px,1fr));gap:8px}
+    .bounty-entry{display:flex;flex-direction:column;gap:3px;min-width:0}
+    .bounty-entry-img{appearance:none;padding:0;position:relative;aspect-ratio:1;border-radius:12px;overflow:hidden;border:1px solid var(--border-subtle);background:var(--bg-panel);cursor:pointer}
+    .bounty-entry-img img{width:100%;height:100%;object-fit:cover;display:block}
+    .bounty-first{position:absolute;left:5px;bottom:5px;font-size:.66rem;font-weight:600;padding:1px 7px;border-radius:999px;background:rgba(15,23,42,.65);color:#fff}
+    .bounty-entry-name{font-size:.76rem;color:var(--text-main);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .bounty-entry .link-btn{align-self:flex-start;font-size:.72rem}
     .bounty-name{font-size:1.05rem;font-weight:700;color:var(--text-main)}
     .bounty-status{font-size:.8rem;color:var(--text-muted);margin-top:3px}
     .bounty-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
     .bounty-rule{font-size:.8rem;color:var(--text-muted);margin:12px 0 0;line-height:1.5}
     .bounty-history{margin-top:12px;display:flex;flex-direction:column;gap:6px}
     .bounty-history h4{margin:0 0 2px;font-size:.72rem;text-transform:uppercase;letter-spacing:.14em;color:var(--text-muted);font-weight:600}
-    .bounty-past{display:flex;justify-content:space-between;gap:10px;font-size:.8rem;padding:7px 11px;border-radius:12px;border:1px solid var(--border-subtle);background:var(--bg-panel);color:var(--text-main)}
+    .bounty-past{appearance:none;font:inherit;text-align:left;width:100%;display:flex;justify-content:space-between;gap:10px;font-size:.8rem;padding:7px 11px;border-radius:12px;border:1px solid var(--border-subtle);background:var(--bg-panel);color:var(--text-main)}
+    button.bounty-past{cursor:pointer}
+    button.bounty-past:hover{border-color:var(--accent-strong)}
     .bounty-past span:last-child{color:var(--text-muted);text-align:right}
 
     .birdle-play{appearance:none;width:100%;display:flex;align-items:center;justify-content:center;gap:10px;padding:11px;border-radius:999px;border:1px solid rgba(129,140,248,.7);background:rgba(79,70,229,.16);color:var(--text-main);font:inherit;font-weight:600;font-size:.88rem;cursor:pointer;margin-top:10px}
@@ -612,7 +631,7 @@
         <button type="button" class="flock-row" id="bountyRow" hidden>
           <span class="flock-icon" aria-hidden="true">🎯</span>
           <span class="flock-text">
-            <span class="flock-label">Weekly bounty <span class="flock-chip" id="bountyRowChip">2× points</span></span>
+            <span class="flock-label">Weekly bounty <span class="flock-chip" id="bountyRowChip">+10 pts</span></span>
             <span class="flock-sub" id="bountyRowSub"></span>
           </span>
           <span class="flock-end"><span class="flock-dot" id="bountyRowDot" hidden></span><span id="bountyRowValue"></span></span>
@@ -730,6 +749,7 @@
       <button id="bountyClose" class="modal-cancel" type="button">Close</button>
     </div>
     <div id="bountyBody"></div>
+    <input type="file" id="bountyFile" accept="image/*" hidden />
   </div>
 </div>
 
@@ -865,7 +885,7 @@
         <li>Common multiplier: <strong>4</strong></li>
         <li>Very common multiplier: <strong>1</strong></li>
         <li>If your post is a species already posted before → <strong>50%</strong> points (repeat penalty = 0.5)</li>
-        <li>Weekly bounty: the first post of that week's bounty birb → <strong>double</strong> points, and no repeat penalty</li>
+        <li>Weekly bounty: first to add a photo of that week's bounty birb → <strong>+10</strong> points (bounty photos stay in the bounty, not the post wall)</li>
         <li>No ratings yet → that post contributes <strong>0</strong> points</li>
         <li>Total points = sum of all your post points</li>
       </ul>
@@ -1230,6 +1250,7 @@
 
   function onSignedIn() {
     claimMyOldPosts();
+    claimMyOldEntries();
     scheduleThumbBackfill();
     syncPushTokenProfile().catch(() => {});
     if (initialSnapshotHandled) renderGallery();
@@ -1239,17 +1260,19 @@
   // Link them to the signed-in ID so the database rules recognise you as the
   // owner (and you can still delete them once the rules are switched on).
   const claimAttempted = new Set();
-  async function claimMyOldPosts() {
+  async function claimMine(collectionName, items) {
     if (!currentUid) return;
-    const mine = currentPhotos.filter(({ id, data }) =>
-      !data.ownerUid && data.ownerDeviceId === deviceId && !claimAttempted.has(id));
+    const mine = items.filter(({ id, data }) =>
+      !data.ownerUid && data.ownerDeviceId === deviceId && !claimAttempted.has(`${collectionName}/${id}`));
     // Mark them all first: each write sets off a new snapshot, which calls this again.
-    mine.forEach(({ id }) => claimAttempted.add(id));
+    mine.forEach(({ id }) => claimAttempted.add(`${collectionName}/${id}`));
     await Promise.all(mine.map(({ id, data }) =>
-      updateDoc(doc(db, "birdPhotos", id), { ownerUid: currentUid })
+      updateDoc(doc(db, collectionName, id), { ownerUid: currentUid })
         .then(() => tagOldPhotoFiles(data))
-        .catch((err) => console.warn(`Couldn't link older post ${id} to this phone:`, err?.code || err))));
+        .catch((err) => console.warn(`Couldn't link older ${collectionName}/${id} to this phone:`, err?.code || err))));
   }
+  const claimMyOldPosts = () => claimMine("birdPhotos", currentPhotos);
+  const claimMyOldEntries = () => claimMine("bountyEntries", bountyEntries);
   // Tag the post's photo files too, so the storage rules let you delete them.
   function tagOldPhotoFiles(data) {
     const paths = [data.storagePath, data.thumbPath].filter(Boolean);
@@ -1434,72 +1457,102 @@
   const isFirstOfSpecies = (idx, id, birdName) => idx.species.get(normalizeName(birdName))?.first.id === id;
 
   // ---------- Weekly bounty ----------
-  // Each Monday the flock gets a bounty birb: a species someone has posted
-  // before, but not in the last three weeks. The first post of it that week
-  // scores double (with no repeat penalty). The Cloud Function weeklyBounty
-  // makes the same pick at 8am Monday, saves it to meta/bounty-<monday> and
-  // pings everyone; until then, every phone works it out the same way.
+  // Each Monday the flock gets a bounty birb: always a very common bird around
+  // Adelaide. Bounty photos live in the challenge, not on the post wall: the
+  // first one of the week wins BOUNTY_POINTS on the leaderboard. The Cloud
+  // Function weeklyBounty makes the same pick to send Monday's push.
   const BOUNTY_FIRST_MONDAY = keyToDay("2026-12-07");
-  const BOUNTY_LOOKBACK_DAYS = 21;
-  const metaDocs = new Map();
-  let metaVersion = 0;
+  const BOUNTY_POINTS = 10;
+  // The "very common" species in species-au.json that iNaturalist users have
+  // recorded at least 300 times within 30 km of Adelaide.
+  // Keep in step with BOUNTY_BIRDS in functions/flock.js.
+  const BOUNTY_BIRDS = [
+    "Australasian Grebe", "Australian Magpie", "Australian Magpie-Lark", "Australian Pelican",
+    "Australian Wood Duck", "Black Swan", "Common Starling", "Crested Pigeon", "Crimson Rosella",
+    "Dusky Moorhen", "Eastern Rosella", "Eurasian Blackbird", "Eurasian Coot", "Galah",
+    "Grey Currawong", "Grey Teal", "House Sparrow", "Laughing Kookaburra", "Little Corella",
+    "Little Wattlebird", "Masked Lapwing", "New Holland Honeyeater", "Noisy Miner",
+    "Pacific Black Duck", "Rainbow Lorikeet", "Red Wattlebird", "Rock Pigeon", "Silver Gull",
+    "Silvereye", "Sulphur-crested Cockatoo", "Superb Fairywren", "Welcome Swallow",
+    "White-faced Heron", "White-plumed Honeyeater", "Willie Wagtail", "Yellow-faced Honeyeater"
+  ];
 
-  // Keep in step with pickBounty() in functions/index.js.
-  function pickBounty(monday, timeline) {
-    const start = dayStartMs(monday);
-    const recentFrom = dayStartMs(monday - BOUNTY_LOOKBACK_DAYS);
-    const names = new Map();
-    const recent = new Set();
-    for (const p of timeline) {
-      if (p.t >= start) continue;
-      if (!names.has(p.key)) names.set(p.key, (p.data.birdName || "").trim());
-      if (p.t >= recentFrom) recent.add(p.key);
+  // Works through the list in a shuffled order, with a fresh shuffle each lap,
+  // so a bird doesn't come round again until every other one has had a turn.
+  // Keep in step with pickBounty() in functions/flock.js.
+  function bountyLap(lap) {
+    const order = rankBySeed(BOUNTY_BIRDS, `bounty-lap:${lap}`);
+    if (lap > 0) {
+      const prev = rankBySeed(BOUNTY_BIRDS, `bounty-lap:${lap - 1}`);
+      if (order[0] === prev[prev.length - 1]) [order[0], order[1]] = [order[1], order[0]];
     }
-    const pool = [...names.keys()].filter((k) => !recent.has(k));
-    if (!pool.length) return null;
-    const key = rankBySeed(pool, `bounty:${dayKey(monday)}`)[0];
-    return { key, name: names.get(key) };
+    return order;
+  }
+  function pickBounty(monday) {
+    const week = Math.round((monday - BOUNTY_FIRST_MONDAY) / 7);
+    if (week < 0) return null;
+    const n = BOUNTY_BIRDS.length;
+    const name = bountyLap(Math.floor(week / n))[week % n];
+    return { key: normalizeName(name), name };
   }
 
-  function bountyForWeek(monday, idx) {
-    const saved = metaDocs.get(`bounty-${dayKey(monday)}`);
-    if (saved && typeof saved.species === "string" && saved.species.trim()) {
-      return { key: normalizeName(saved.species), name: saved.species.trim() };
-    }
-    return pickBounty(monday, idx.timeline);
-  }
+  // Bounty photos, oldest first.
+  let bountyEntries = [];
+  let bountyVersion = 0;
+  let bountyEntriesLoaded = false;
+  const entryTimeMs = (data) => (data.createdAt?.toMillis ? data.createdAt.toMillis() : Date.now());
 
-  // Every bounty week so far, with the post that claimed it (if any).
-  function bountyWeeks(idx = flockIndex()) {
+  // Every bounty week so far, with its photos and who got there first.
+  let bountyMemo = null;
+  function bountyWeeks() {
     const thisMonday = mondayOf(today());
-    const memoKey = `${metaVersion}:${thisMonday}`;
-    if (idx.bountyMemo === memoKey) return idx.bounties;
+    const memoKey = `${bountyVersion}:${thisMonday}`;
+    if (bountyMemo?.key === memoKey) return bountyMemo.weeks;
     const weeks = [];
     for (let m = BOUNTY_FIRST_MONDAY; m <= thisMonday; m += 7) {
-      const b = bountyForWeek(m, idx);
-      if (!b) continue;
-      const start = dayStartMs(m), end = dayStartMs(m + 7);
-      const claim = idx.species.get(b.key)?.posts.find((p) => p.t >= start && p.t < end) || null;
-      weeks.push({ monday: m, start, end, ...b, claim });
+      const b = pickBounty(m);
+      const week = dayKey(m);
+      const entries = bountyEntries.filter((e) => e.data.week === week);
+      weeks.push({ monday: m, week, start: dayStartMs(m), end: dayStartMs(m + 7), ...b, entries, claim: entries[0] || null });
     }
-    idx.bounties = weeks;
-    idx.bountyClaims = new Set(weeks.filter((w) => w.claim).map((w) => w.claim.id));
-    idx.bountyMemo = memoKey;
+    bountyMemo = { key: memoKey, weeks };
     return weeks;
   }
-  const bountyClaimIds = (idx = flockIndex()) => { bountyWeeks(idx); return idx.bountyClaims; };
-  function currentBounty(idx = flockIndex()) {
-    const w = bountyWeeks(idx);
+  function currentBounty() {
+    const w = bountyWeeks();
     const last = w[w.length - 1];
     return last && last.monday === mondayOf(today()) ? last : null;
   }
+  // Leaderboard bonus: name -> number of bounties won.
+  function bountyWins() {
+    const wins = new Map();
+    for (const w of bountyWeeks()) {
+      if (!w.claim) continue;
+      const who = (w.claim.data.uploadedBy || "").trim() || "Unknown";
+      wins.set(who, (wins.get(who) || 0) + 1);
+    }
+    return wins;
+  }
+  const isMyEntry = (data) => ownsPost(data);
 
-  onSnapshot(collection(db, "meta"), (snap) => {
-    metaDocs.clear();
-    snap.forEach((d) => metaDocs.set(d.id, d.data()));
-    metaVersion++;
+  onSnapshot(collection(db, "bountyEntries"), (snap) => {
+    const before = currentBounty();
+    const hadClaim = Boolean(before?.claim);
+    bountyEntries = snap.docs
+      .map((d) => ({ id: d.id, data: d.data() }))
+      .map((e) => ({ ...e, t: entryTimeMs(e.data) }))
+      .sort((a, b) => a.t - b.t || (a.id < b.id ? -1 : 1));
+    bountyVersion++;
+    const now = currentBounty();
+    // Someone else just claimed this week's bounty while the app was open.
+    if (bountyEntriesLoaded && !hadClaim && now?.claim && !isMyEntry(now.claim.data)) {
+      const who = (now.claim.data.uploadedBy || "Someone").trim();
+      showToast(`🎯 ${who} claimed this week's bounty: ${now.name}!`, { duration: 6000, onClick: openBounty });
+    }
+    bountyEntriesLoaded = true;
+    claimMyOldEntries();
     if (initialSnapshotHandled) renderGallery();
-  }, (err) => console.warn("Couldn't load this week's bounty:", err?.code || err));
+  }, (err) => console.warn("Couldn't load the bounty photos:", err?.code || err));
 
   // ---------- Daily Birdle ----------
   // One call a day for the whole flock: a species with a recording and a photo
@@ -1572,7 +1625,7 @@
     el("dexRowValue").textContent = total ? `${Math.round((seen / total) * 100)}%` : "";
     el("dexRowMeter").style.width = total ? `${Math.max(2, (seen / total) * 100)}%` : "0";
 
-    const bounty = currentBounty(idx);
+    const bounty = currentBounty();
     el("bountyRow").hidden = !bounty;
     if (bounty) {
       const weekKey = dayKey(bounty.monday);
@@ -1644,6 +1697,40 @@
     return close;
   }
 
+  // ---------- Mystery silhouettes ----------
+  // Birds nobody has snapped yet show as a silhouette, so their rarity stays a
+  // surprise until someone posts one. silhouettes/silhouettes.json maps each
+  // species to the closest silhouette (built by tools/bird-silhouettes/build.mjs).
+  const silhouettes = (() => {
+    let files = null, generic = null, loading = null;
+    return {
+      load() {
+        if (files) return Promise.resolve(true);
+        if (!loading) {
+          loading = fetch("silhouettes/silhouettes.json")
+            .then((r) => (r.ok ? r.json() : null))
+            .then((j) => {
+              if (!j) return false;
+              files = new Map(Object.entries(j.files || {}).map(([name, f]) => [normalizeName(name), f]));
+              generic = j.generic || null;
+              return true;
+            })
+            .catch(() => false)
+            .then((ok) => { if (!ok) loading = null; return ok; });
+        }
+        return loading;
+      },
+      urlFor(name) {
+        const f = files?.get(normalizeName(name)) || generic;
+        return f && /^[\w.-]+$/.test(f) ? `silhouettes/${f}` : null;
+      }
+    };
+  })();
+  function mysteryArt(name, { question = true } = {}) {
+    const url = silhouettes.urlFor(name);
+    return `<span class="mystery" aria-hidden="true">${url ? `<span class="mystery-sil" style="--sil:url('${url}')"></span>` : ""}${question ? `<span class="mystery-q">?</span>` : ""}</span>`;
+  }
+
   // ---------- Birbdex ----------
   const dexModalBackdrop = el("dexModalBackdrop");
   const dexGrid = el("dexGrid");
@@ -1702,8 +1789,9 @@
       const badge = rarity ? `<img class="badge" src="${rarity}.png" alt="${escapeHtml(rarityLabel(rarity))}" loading="lazy" />` : "";
       const hasCall = birdCalls.ready && birdCalls.clipFor(e.name);
       if (!e.seen) {
+        // No rarity badge: finding out how rare it is comes with the first post.
         return `<button type="button" class="dex-tile is-missing${dexCallingKey === e.key ? " is-calling" : ""}" data-key="${escapeHtml(e.key)}" data-name="${escapeHtml(e.name)}"${hasCall ? ` title="Tap to hear its call"` : " disabled"}>
-          <div class="dex-art">${badge}${hasCall ? `<span class="dex-call">♪</span>` : ""}</div>
+          <div class="dex-art">${mysteryArt(e.name)}${hasCall ? `<span class="dex-call">♪</span>` : ""}</div>
           <div class="dex-info"><span class="dex-name">${escapeHtml(e.name)}</span><span class="dex-meta">Not snapped yet</span></div>
         </button>`;
       }
@@ -1723,6 +1811,7 @@
   function openDex() {
     dexModalBackdrop.classList.add("show");
     renderDex();
+    silhouettes.load().then((ok) => { if (ok && dexModalBackdrop.classList.contains("show")) renderDex(); });
     el("dexScroll").scrollTop = 0;
     if (!birdCalls.ready) birdCalls.load().then((ok) => { if (ok && dexModalBackdrop.classList.contains("show")) renderDex(); });
   }
@@ -1766,47 +1855,169 @@
   // ---------- Bounty pop-up ----------
   const bountyModalBackdrop = el("bountyModalBackdrop");
   const bountyBody = el("bountyBody");
+  const bountyFile = el("bountyFile");
+  let bountyDraft = null;      // { file, url } while choosing a photo to add
+  let bountyPosting = false;
+  const entryName = (e) => (e.data.uploadedBy || "Someone").trim();
+
   function renderBounty() {
-    const idx = flockIndex();
-    const weeks = bountyWeeks(idx);
-    const b = currentBounty(idx);
+    const weeks = bountyWeeks();
+    const b = currentBounty();
     if (!b) { bountyBody.innerHTML = `<p class="bounty-rule">No bounty this week.</p>`; return; }
     el("bountyWeek").textContent = `Week of ${shortDate(b.start)}`;
-    const species = idx.species.get(b.key);
-    const photo = species ? bestPost(species.posts) : null;
-    const rarity = getRarityForSpecies(b.name);
+    const mine = b.entries.find((e) => isMyEntry(e.data));
     const status = b.claim
-      ? `Claimed by ${escapeHtml((b.claim.data.uploadedBy || "someone").trim())} ${escapeHtml(formatTimeAgo(new Date(b.claim.t)).toLowerCase())} 🎉`
+      ? `Claimed by ${escapeHtml(entryName(b.claim))} ${escapeHtml(formatTimeAgo(new Date(b.claim.t)).toLowerCase())} 🎉`
       : `Open · ${escapeHtml(timeLeft(b.end))}`;
     const hasCall = birdCalls.ready && birdCalls.clipFor(b.name);
+    const art = b.claim
+      ? `<button type="button" class="bounty-photo" data-full="${escapeHtml(b.claim.data.imageUrl || "")}" aria-label="View the winning photo"><img src="${escapeHtml(photoSrc(b.claim.data))}" alt="" /></button>`
+      : `<span class="bounty-photo is-mystery">${mysteryArt(b.name, { question: false })}</span>`;
+    const canAdd = !mine && !bountyDraft;
+    const draft = bountyDraft ? `
+      <div class="bounty-draft">
+        <img src="${escapeHtml(bountyDraft.url)}" alt="Your photo" />
+        <div class="bounty-draft-side">
+          ${storedUploader ? "" : `<input id="bountyName" class="dex-search" type="text" maxlength="60" placeholder="Your name" autocomplete="name" />`}
+          <div class="bounty-actions">
+            <button type="button" class="modal-accent" id="bountyPost"${bountyPosting ? " disabled" : ""}>${bountyPosting ? "Posting…" : "Post to the bounty"}</button>
+            <button type="button" class="modal-cancel" id="bountyCancel"${bountyPosting ? " disabled" : ""}>Cancel</button>
+          </div>
+          <p class="bounty-note">Goes in the bounty only, not on the post wall.</p>
+        </div>
+      </div>` : "";
+    const entries = b.entries.length ? `
+      <div class="bounty-history"><h4>This week's finds</h4>
+        <div class="bounty-entries">${b.entries.map((e, i) => `
+          <div class="bounty-entry">
+            <button type="button" class="bounty-entry-img" data-full="${escapeHtml(e.data.imageUrl || "")}" aria-label="View ${escapeHtml(entryName(e))}'s photo"><img src="${escapeHtml(photoSrc(e.data))}" alt="" loading="lazy" />${i === 0 ? `<span class="bounty-first">🎯 First</span>` : ""}</button>
+            <span class="bounty-entry-name">${escapeHtml(entryName(e))}</span>
+            ${isMyEntry(e.data) ? `<button type="button" class="link-btn" data-remove-entry="${escapeHtml(e.id)}">Remove</button>` : ""}
+          </div>`).join("")}
+        </div>
+      </div>` : "";
     const past = weeks.filter((w) => w.monday !== b.monday).slice(-5).reverse();
     bountyBody.innerHTML = `
       <div class="bounty-hero">
-        ${photo ? `<img class="bounty-photo" src="${escapeHtml(photoSrc(photo.data))}" alt="" />` : ""}
+        ${art}
         <div>
           <div class="bounty-name">${escapeHtml(b.name)}</div>
-          <div class="bounty-status">${rarity ? `${escapeHtml(rarityLabel(rarity))} · ` : ""}${status}</div>
+          <div class="bounty-status">${status}</div>
           <div class="bounty-actions">
-            ${hasCall ? `<button type="button" class="modal-accent" id="bountyCallBtn">♪ Hear its call</button>` : ""}
-            ${b.claim ? `<button type="button" class="modal-cancel" data-photo-id="${escapeHtml(b.claim.id)}">View the post</button>` : ""}
+            ${canAdd ? `<button type="button" class="modal-accent" id="bountyAddBtn">📷 Add your photo</button>` : ""}
+            ${mine && !bountyDraft ? `<span class="bounty-in">You're in ✓</span>` : ""}
+            ${hasCall ? `<button type="button" class="${canAdd ? "modal-cancel" : "modal-accent"}" id="bountyCallBtn">♪ Hear its call</button>` : ""}
           </div>
         </div>
       </div>
-      <p class="bounty-rule">The first post of this week's bounty birb scores <strong>double points</strong>, with no repeat penalty. A new bounty drops every Monday, picked from species the flock hasn't posted in three weeks.</p>
-      ${past.length ? `<div class="bounty-history"><h4>Past bounties</h4>${past.map((w) => `
-        <div class="bounty-past"><span>${escapeHtml(w.name)}</span><span>${w.claim ? `${escapeHtml((w.claim.data.uploadedBy || "someone").trim())} ✓` : "Unclaimed"} · ${escapeHtml(shortDate(w.start))}</span></div>`).join("")}</div>` : ""}`;
+      ${draft}
+      ${entries}
+      <p class="bounty-rule">First to add a photo of this week's bounty birb wins <strong>+${BOUNTY_POINTS} points</strong>. Bounty photos stay here, not on the post wall. A new bounty drops every Monday, always a very common bird around Adelaide.</p>
+      ${past.length ? `<div class="bounty-history"><h4>Past bounties</h4>${past.map((w) => w.claim ? `
+        <button type="button" class="bounty-past" data-full="${escapeHtml(w.claim.data.imageUrl || "")}"><span>${escapeHtml(w.name)}</span><span>${escapeHtml(entryName(w.claim))} ✓ · ${escapeHtml(shortDate(w.start))}</span></button>` : `
+        <div class="bounty-past"><span>${escapeHtml(w.name)}</span><span>Unclaimed · ${escapeHtml(shortDate(w.start))}</span></div>`).join("")}</div>` : ""}`;
+  }
+  function clearBountyDraft() {
+    if (bountyDraft) URL.revokeObjectURL(bountyDraft.url);
+    bountyDraft = null;
   }
   function openBounty() {
     bountyModalBackdrop.classList.add("show");
     renderBounty();
+    silhouettes.load().then((ok) => { if (ok && bountyModalBackdrop.classList.contains("show")) renderBounty(); });
     const b = currentBounty();
     if (b) markSeen("bounty", dayKey(b.monday));
   }
-  const closeBounty = wireModal(bountyModalBackdrop, el("bountyClose"), () => birdCalls.stop());
+  const closeBounty = wireModal(bountyModalBackdrop, el("bountyClose"), () => {
+    birdCalls.stop();
+    if (!bountyPosting) clearBountyDraft();
+  });
+  void closeBounty;
   el("bountyRow").addEventListener("click", openBounty);
+
+  bountyFile.addEventListener("change", () => {
+    const file = bountyFile.files?.[0];
+    bountyFile.value = "";
+    if (!file) return;
+    clearBountyDraft();
+    bountyDraft = { file, url: URL.createObjectURL(file) };
+    renderBounty();
+  });
+
+  async function postBountyPhoto() {
+    const b = currentBounty();
+    if (!b || !bountyDraft || bountyPosting) return;
+    const nameInput = el("bountyName");
+    const uploadedBy = (storedUploader || nameInput?.value || "").trim().slice(0, 60);
+    if (!uploadedBy) { nameInput?.focus(); showToast("Add your name first.", { error: true }); return; }
+    bountyPosting = true;
+    renderBounty();
+    try {
+      const uid = await signedInUid();
+      const down = await downscaleImageFile(bountyDraft.file, 2048, 0.82);
+      const thumb = await makeThumbnail(down.blob);
+      const fileId = `${Date.now()}_${Math.random().toString(16).slice(2)}.jpg`;
+      const storagePath = `birdPhotos/bounty/${fileId}`;
+      const thumbPath = `birdPhotos/bounty/thumbs/${fileId}`;
+      const fileMeta = { contentType: down.mime, ...(uid ? { customMetadata: { ownerUid: uid } } : {}) };
+      const [imageUrl, thumbUrl] = await Promise.all([
+        uploadBytes(storageRef(storage, storagePath), down.blob, fileMeta).then(() => getDownloadURL(storageRef(storage, storagePath))),
+        thumb
+          ? uploadBytes(storageRef(storage, thumbPath), thumb, fileMeta).then(() => getDownloadURL(storageRef(storage, thumbPath))).catch(() => null)
+          : null
+      ]);
+      await addDoc(collection(db, "bountyEntries"), {
+        week: b.week,
+        species: b.name,
+        uploadedBy,
+        imageUrl,
+        storagePath,
+        ...(thumbUrl ? { thumbUrl, thumbPath } : {}),
+        createdAt: serverTimestamp(),
+        ownerDeviceId: deviceId,
+        ...(uid ? { ownerUid: uid } : {})
+      });
+      if (!storedUploader) setStoredUploader(uploadedBy);
+      clearBountyDraft();
+      const claim = currentBounty()?.claim;
+      if (claim && isMyEntry(claim.data)) {
+        launchConfetti();
+        showToast(`🎯 Bounty claimed! +${BOUNTY_POINTS} points.`, { duration: 6000 });
+      } else {
+        showToast("📸 Added to this week's bounty.", { duration: 3500 });
+      }
+    } catch (err) {
+      console.error(err);
+      showToast("Couldn't add your photo. Check your connection and try again.", { error: true });
+    } finally {
+      bountyPosting = false;
+      if (bountyModalBackdrop.classList.contains("show")) renderBounty();
+    }
+  }
+
+  async function removeBountyEntry(id) {
+    const e = bountyEntries.find((x) => x.id === id);
+    if (!e || !isMyEntry(e.data)) return;
+    if (!confirm("Remove your bounty photo?")) return;
+    try {
+      await deleteDoc(doc(db, "bountyEntries", id));
+      for (const p of [e.data.storagePath, e.data.thumbPath]) {
+        if (p) deleteObject(storageRef(storage, p)).catch((err) => console.warn("Couldn't delete bounty photo file:", err?.code || err));
+      }
+    } catch (err) {
+      console.error(err);
+      showToast("Couldn't remove it. Try again.", { error: true });
+    }
+  }
+
   bountyBody.addEventListener("click", (e) => {
-    const view = e.target.closest("[data-photo-id]");
-    if (view) { closeBounty(); focusPhoto(view.dataset.photoId); return; }
+    if (e.target.closest("#bountyAddBtn")) { bountyFile.click(); return; }
+    if (e.target.closest("#bountyPost")) { postBountyPhoto(); return; }
+    if (e.target.closest("#bountyCancel")) { clearBountyDraft(); renderBounty(); return; }
+    const remove = e.target.closest("[data-remove-entry]");
+    if (remove) { removeBountyEntry(remove.dataset.removeEntry); return; }
+    const full = e.target.closest("[data-full]");
+    if (full) { openImageFullscreen(full.dataset.full); return; }
     const call = e.target.closest("#bountyCallBtn");
     if (call) {
       const b = currentBounty();
@@ -3394,8 +3605,6 @@
       const before = flockIndex();
       const isNewSpecies = !before.species.has(normalizeName(birdName));
       const speciesNumber = before.species.size + 1;
-      const bountyBefore = currentBounty(before);
-      const claimsBounty = Boolean(bountyBefore && !bountyBefore.claim && bountyBefore.key === normalizeName(birdName));
       const fileId = `${Date.now()}_${Math.random().toString(16).slice(2)}.jpg`;
       const storagePath = `birdPhotos/${fileId}`;
       const imgRef = storageRef(storage, storagePath);
@@ -3433,9 +3642,6 @@
       if (isNewSpecies) {
         launchConfetti();
         showToast(`✨ New to the flock! ${birdName} is species #${speciesNumber}.`, { duration: 6000 });
-      } else if (claimsBounty) {
-        launchConfetti();
-        showToast(`🎯 Bounty claimed! Your ${birdName} scores double points.`, { duration: 6000 });
       }
       resetForm();
     } catch (err) {
@@ -3918,7 +4124,6 @@
     currentSeenSpecies = new Set(Object.keys(speciesCounts));
     updateSpeciesTally();
     const flock = flockIndex();
-    const bountyIds = bountyClaimIds(flock);
     const rankingRows = buildRankings(currentPhotos);
     const leadingUploader = rankingRows.length ? rankingRows[0].name : null;
     const docs = sortPhotos(currentPhotos);
@@ -3946,9 +4151,7 @@
       const flockSpecies = flock.species.get(normalizeName(birdName));
       const isFirstPost = flockSpecies?.first.id === id;
       let repeatTagHtml = "";
-      if (bountyIds.has(id)) {
-        repeatTagHtml = `<div class="bounty-tag" title="First post of that week's bounty birb: double points">🎯 Bounty</div>`;
-      } else if (isFirstPost && createdAt && Date.now() - createdAt.getTime() < NEW_TO_FLOCK_MS) {
+      if (isFirstPost && createdAt && Date.now() - createdAt.getTime() < NEW_TO_FLOCK_MS) {
         repeatTagHtml = `<div class="new-species-tag" title="Species #${flockSpecies.ordinal} for the flock">✨ New to the flock</div>`;
       } else if (flockSpecies && !isFirstPost) {
         repeatTagHtml = `<div class="repeat-species-tag">Repeat species</div>`;
@@ -4399,7 +4602,6 @@
   function buildRankings(docs){
     const map = new Map();
     const idx = flockIndex();
-    const bountyIds = bountyClaimIds(idx);
     for (const { id, data } of docs){
       const uploader = (data.uploadedBy || "").trim() || "Unknown";
       const species = (data.birdName || "").trim();
@@ -4407,14 +4609,18 @@
       const ratingCount = Number(data.ratingCount || 0);
       const avgRating = ratingCount > 0 ? (ratingTotal / ratingCount) : 0;
       const mult = multiplierForSpecies(species);
-      let repeatPenalty = 1;
-      if (bountyIds.has(id)) repeatPenalty = 2;
-      else if (!isFirstOfSpecies(idx, id, species)) repeatPenalty = 0.5;
+      const repeatPenalty = isFirstOfSpecies(idx, id, species) ? 1 : 0.5;
       const postPoints = avgRating * mult * repeatPenalty;
       const curr = map.get(uploader) || { uploads: 0, points: 0 };
       curr.uploads += 1;
       curr.points += postPoints;
       map.set(uploader, curr);
+    }
+    // Winning a weekly bounty is worth a flat bonus.
+    for (const [name, wins] of bountyWins()) {
+      const curr = map.get(name) || { uploads: 0, points: 0 };
+      curr.points += wins * BOUNTY_POINTS;
+      map.set(name, curr);
     }
     const rows = Array.from(map.entries()).map(([name, v]) => ({ name, ...v }));
     rows.sort((a,b) => (b.points - a.points) || (b.uploads - a.uploads) || a.name.localeCompare(b.name));
