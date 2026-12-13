@@ -443,7 +443,8 @@
     .dex-tile.is-missing:disabled:hover{border-color:var(--border-subtle)}
     .dex-tile.is-missing .dex-art{background:transparent}
     .mystery{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none}
-    .mystery-sil{position:absolute;inset:12% 14%;background:var(--text-main);opacity:.2;-webkit-mask:var(--sil) center/contain no-repeat;mask:var(--sil) center/contain no-repeat}
+    .mystery-sil{position:absolute;top:12%;left:14%;width:72%;height:76%;object-fit:contain;filter:brightness(0) invert(1);opacity:.2}
+    html[data-theme="morning"] .mystery-sil,html[data-theme="day"] .mystery-sil,html[data-theme="afternoon"] .mystery-sil{filter:brightness(0);opacity:.16}
     .mystery-q{position:relative;font-size:1.9rem;font-weight:800;line-height:1;color:var(--accent);text-shadow:0 1px 0 var(--bg-panel),0 0 12px var(--bg-panel)}
     .dex-tile.is-missing .dex-name{color:var(--text-muted);font-weight:500}
     .dex-tile.is-calling{border-color:var(--accent)}
@@ -1703,7 +1704,8 @@
   // surprise until someone posts one. silhouettes/silhouettes.json maps each
   // species to the closest silhouette (built by tools/bird-silhouettes/build.mjs).
   const silhouettes = (() => {
-    let files = null, generic = null, loading = null;
+    const FALLBACK = "d42be981.png"; // a generic perched bird, if the list can't load
+    let files = null, generic = null, loading = null, failed = false;
     return {
       load() {
         if (files) return Promise.resolve(true);
@@ -1717,19 +1719,19 @@
               return true;
             })
             .catch(() => false)
-            .then((ok) => { if (!ok) loading = null; return ok; });
+            .then((ok) => { if (!ok) { loading = null; failed = true; } return true; });
         }
         return loading;
       },
       urlFor(name) {
-        const f = files?.get(normalizeName(name)) || generic;
+        const f = files?.get(normalizeName(name)) || generic || (failed ? FALLBACK : null);
         return f && /^[\w.-]+$/.test(f) ? `silhouettes/${f}` : null;
       }
     };
   })();
   function mysteryArt(name, { question = true } = {}) {
     const url = silhouettes.urlFor(name);
-    return `<span class="mystery" aria-hidden="true">${url ? `<span class="mystery-sil" style="--sil:url('${url}')"></span>` : ""}${question ? `<span class="mystery-q">?</span>` : ""}</span>`;
+    return `<span class="mystery" aria-hidden="true">${url ? `<img class="mystery-sil" src="${escapeHtml(url)}" alt="" loading="lazy" decoding="async" />` : ""}${question ? `<span class="mystery-q">?</span>` : ""}</span>`;
   }
 
   // ---------- Birbdex ----------

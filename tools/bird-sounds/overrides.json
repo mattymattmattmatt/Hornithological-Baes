@@ -1,7 +1,62 @@
 {
-  "_how": "Per-species tweaks for build.mjs. { \"xc\": 123456, \"start\": 2.5 } pins a xeno-canto recording (start in seconds is optional); { \"as\": \"Other name\" } searches under another name; { \"skip\": true } leaves the species without a call. Rebuild with: node tools/bird-sounds/build.mjs --only \"Species name\"",
-  "Australian Magpie-Lark": { "as": "Magpie-lark" },
-  "Australian Koel": { "as": "Pacific Koel" },
-  "Osprey": { "as": "Eastern Osprey" },
-  "Hooded Plover": { "as": "Hooded Dotterel" }
+  "_how": "Per-species tweaks for build.mjs. { \"xc\": 123456, \"start\": 2.5 } pins a xeno-canto recording (start in seconds is optional); { \"as\": \"Other name\" } searches under another name; { \"skip\": true } leaves the species without a call; { \"avoid\": [\"XC123456 why\"] } never uses those recordings (e.g. a voice saying the bird's name). Rebuild with: node tools/bird-sounds/build.mjs --only \"Species name\"",
+  "Australian Magpie-Lark": {
+    "as": "Magpie-lark"
+  },
+  "Australian Koel": {
+    "as": "Pacific Koel"
+  },
+  "Osprey": {
+    "as": "Eastern Osprey"
+  },
+  "Hooded Plover": {
+    "as": "Hooded Dotterel"
+  },
+  "House Sparrow": {
+    "avoid": [
+      "XC508461 voice says the name"
+    ]
+  },
+  "Norfolk Island Parakeet": {
+    "avoid": [
+      "XC120902 voice note",
+      "XC120903 voice note"
+    ]
+  },
+  "Regent Parrot": {
+    "avoid": [
+      "XC400605 voice note"
+    ]
+  },
+  "Red-throated Pipit": {
+    "avoid": [
+      "XC1184395 voice"
+    ]
+  },
+  "White-headed Pigeon": {
+    "avoid": [
+      "XC1169801 voice"
+    ]
+  },
+  "Common Bronzewing": {
+    "avoid": [
+      "XC406033 voice"
+    ]
+  },
+  "Helmeted Friarbird": {
+    "avoid": [
+      "XC140181 voice"
+    ]
+  },
+  "Australian Pelican": {
+    "avoid": [
+      "XC185637 voice"
+    ]
+  },
+  "Dusky Honeyeater": {
+    "avoid": [
+      "XC1096192 voice",
+      "XC1072778 voice"
+    ]
+  }
 }

@@ -20,6 +20,8 @@
 //                                                              ("start" in seconds is optional)
 //   "Australian Magpie-Lark": { "as": "Magpie-lark" }          search under another name
 //   "Some Bird":              { "skip": true }                 no call for this species
+//   "House Sparrow":          { "avoid": ["XC508461 voice"] }   never use these recordings
+//                                                              (e.g. ones with someone talking)
 // then run the script with --only "Galah".
 
 import { spawn } from "node:child_process";
@@ -561,8 +563,10 @@ async function main() {
       await mkdir(dlDir, { recursive: true });
       const cleanup = async () => { if (!args.keep) await rm(dlDir, { recursive: true, force: true }); };
       // Downloads and scores each candidate; returns the clearest one.
+      const avoid = new Set((ov.avoid || []).map((x) => String(x).split(" ")[0].toUpperCase()));
       const tryAll = async (candidates, forcedStart, best = null) => {
         for (const rec of candidates) {
+          if (avoid.has(recId(rec))) continue;
           // Each species downloads into its own folder: two checklist names can
           // share a recording, and one mustn't delete the other's file mid-use.
           const file = path.join(dlDir, `${recId(rec)}.${/mpeg|mp3/.test(rec.format) ? "mp3" : "audio"}`);
