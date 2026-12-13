@@ -1,5 +1,5 @@
 {
-  "_how": "Per-species tweaks for build.mjs. { \"xc\": 123456, \"start\": 2.5 } pins a xeno-canto recording (start in seconds is optional); { \"as\": \"Other name\" } searches under another name; { \"skip\": true } leaves the species without a call. Rebuild with: node tools/bird-sounds/build.mjs --only \"Species name\"",
+  "_how": "Per-species tweaks for build.mjs. { \"xc\": 123456, \"start\": 2.5 } pins a xeno-canto recording (start in seconds is optional); { \"as\": \"Other name\" } searches under another name; { \"skip\": true } leaves the species without a call; { \"avoid\": [\"XC123456 why\"] } never uses those recordings (e.g. a voice saying the bird's name). Rebuild with: node tools/bird-sounds/build.mjs --only \"Species name\"",
   "Australian Magpie-Lark": { "as": "Magpie-lark" },
   "Australian Koel": { "as": "Pacific Koel" },
   "Osprey": { "as": "Eastern Osprey" },
