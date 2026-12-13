@@ -41,7 +41,7 @@ Thank you to the recordists below. Each clip is shared under the same licence as
 | Australian Magpie-Lark | [XC572289](https://xeno-canto.org/572289) | James Lambert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Australian Masked Owl | [XC691928](https://xeno-canto.org/691928) | Ken Tay | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Australian Owlet-nightjar | [XC855078](https://xeno-canto.org/855078) | Raoul Beunen | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Australian Pelican | [XC185637](https://xeno-canto.org/185637) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Australian Pelican | [XC1073374](https://xeno-canto.org/1073374) | Rob Nicholson | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Australian Pipit | [XC1170152](https://xeno-canto.org/1170152) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Australian Pratincole | [XC426333](https://xeno-canto.org/426333) | Nigel Jackett | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Australian Raven | [XC368544](https://xeno-canto.org/368544) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
@@ -156,7 +156,7 @@ Thank you to the recordists below. Each clip is shared under the same licence as
 | Cockatiel | [XC502108](https://xeno-canto.org/502108) | Barry Edmonston | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Collared Sparrowhawk | [XC608516](https://xeno-canto.org/608516) | Martin Cake | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Comb-crested Jacana | [XC434097](https://xeno-canto.org/434097) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Common Bronzewing | [XC406033](https://xeno-canto.org/406033) | Stephen Bushell | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Common Bronzewing | [XC1085650](https://xeno-canto.org/1085650) | Marcin Przymencki | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Common Chaffinch | [XC1091731](https://xeno-canto.org/1091731) | Bird Voices Collection (BVC) | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Common Cuckoo | [XC1151608](https://xeno-canto.org/1151608) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Common Diving Petrel | [XC927070](https://xeno-canto.org/927070) | David Boyle | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
@@ -185,7 +185,7 @@ Thank you to the recordists below. Each clip is shared under the same licence as
 | Double-barred Finch | [XC140151](https://xeno-canto.org/140151) | Phil Gregory | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
 | Dunlin | [iNaturalist 413006015](https://www.inaturalist.org/observations/413006015) | Егор Тихоновский | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
 | Dusky Grasswren | [XC326379](https://xeno-canto.org/326379) | Pieter de Groot Boersma | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Dusky Honeyeater | [XC1096192](https://xeno-canto.org/1096192) | Étienne Leroy | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Dusky Honeyeater | [XC1091681](https://xeno-canto.org/1091681) | Étienne Leroy | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Dusky Moorhen | [XC183774](https://xeno-canto.org/183774) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Eastern Barn Owl | [XC712746](https://xeno-canto.org/712746) | Leigh Pieterse | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Eastern Bristlebird | [XC326383](https://xeno-canto.org/326383) | Pieter de Groot Boersma | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
@@ -270,7 +270,7 @@ Thank you to the recordists below. Each clip is shared under the same licence as
 | Grey-headed Honeyeater | [XC496422](https://xeno-canto.org/496422) | Peter Russell | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | Grey-tailed Tattler | [XC403673](https://xeno-canto.org/403673) | Somkiat Pakapinyo (Chai) | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Ground Parrot | [XC140203](https://xeno-canto.org/140203) | Marc Anderson | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
-| Helmeted Friarbird | [XC140181](https://xeno-canto.org/140181) | Marc Anderson | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
+| Helmeted Friarbird | [XC640530](https://xeno-canto.org/640530) | James Lambert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Helmeted Guineafowl | [XC574813](https://xeno-canto.org/574813) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Hooded Parrot | [XC818286](https://xeno-canto.org/818286) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Hooded Pitta | [XC807417](https://xeno-canto.org/807417) | Bram Piot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
@@ -278,7 +278,7 @@ Thank you to the recordists below. Each clip is shared under the same licence as
 | Hoopoe | [XC904236](https://xeno-canto.org/904236) | Thierry THOMAS | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Horsfield's Bronze-Cuckoo | [XC1172216](https://xeno-canto.org/1172216) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | House Crow | [XC552422](https://xeno-canto.org/552422) | Jayakrishnan U | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| House Sparrow | [XC508461](https://xeno-canto.org/508461) | James Ray | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| House Sparrow | [XC352024](https://xeno-canto.org/352024) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | House Swift | [XC295233](https://xeno-canto.org/295233) | Ross Gallardy | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Hudsonian Godwit | [XC738704](https://xeno-canto.org/738704) | Seth Beaudreault (Toolik Field Station) | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Indian Cuckoo | [XC716524](https://xeno-canto.org/716524) | lchunfai | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
@@ -361,7 +361,7 @@ Thank you to the recordists below. Each clip is shared under the same licence as
 | Noisy Miner | [XC1069593](https://xeno-canto.org/1069593) | Étienne Leroy | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Noisy Pitta | [XC1070869](https://xeno-canto.org/1070869) | Étienne Leroy | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Noisy Scrub-bird | [XC924865](https://xeno-canto.org/924865) | Louis Masarei | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Norfolk Island Parakeet | [XC120902](https://xeno-canto.org/120902) | Phil Gregory | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
+| Norfolk Island Parakeet | [XC466789](https://xeno-canto.org/466789) | William Goulding | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Northern Fantail | [XC818735](https://xeno-canto.org/818735) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Northern Giant Petrel | [XC254064](https://xeno-canto.org/254064) | Andrew Spencer | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Northern Pintail | [iNaturalist 19476685](https://www.inaturalist.org/observations/19476685) | sea-kangaroo | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
@@ -464,14 +464,14 @@ Thank you to the recordists below. Each clip is shared under the same licence as
 | Red-rumped Parrot | [XC400595](https://xeno-canto.org/400595) | Niels Poul Dreyer | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Red-tailed Black-Cockatoo | [XC329179](https://xeno-canto.org/329179) | Martin Cake | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Red-tailed Tropicbird | [XC558994](https://xeno-canto.org/558994) | Ron Overholtz | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Red-throated Pipit | [XC1184395](https://xeno-canto.org/1184395) | Evan van Wezel | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Red-throated Pipit | [XC1038536](https://xeno-canto.org/1038536) | Lars Edenius | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Red-vented Bulbul | [XC790394](https://xeno-canto.org/790394) | Greg Irving | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Red-whiskered Bulbul | [XC1176850](https://xeno-canto.org/1176850) | Faustino Hollmann | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Red-winged Fairywren | [XC365173](https://xeno-canto.org/365173) | Martin Cake | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Red-winged Parrot | [XC239866](https://xeno-canto.org/239866) | Nigel Jackett | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Regent Bowerbird | [XC522795](https://xeno-canto.org/522795) | Mike FitzGerald | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Regent Honeyeater | [XC659921](https://xeno-canto.org/659921) | Liam Murphy | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Regent Parrot | [XC400605](https://xeno-canto.org/400605) | Niels Poul Dreyer | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Regent Parrot | [XC638864](https://xeno-canto.org/638864) | Drew Davison | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Restless Flycatcher | [XC415092](https://xeno-canto.org/415092) | Tom Tarrant | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Ring-necked Pheasant | [XC1029545](https://xeno-canto.org/1029545) | Esperanza Poveda | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Rock Parrot | [XC943939](https://xeno-canto.org/943939) | JACOB Hervé | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
@@ -614,7 +614,7 @@ Thank you to the recordists below. Each clip is shared under the same licence as
 | White-fronted Honeyeater | [XC1058881](https://xeno-canto.org/1058881) | Richard Boon | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | White-gaped Honeyeater | [XC327378](https://xeno-canto.org/327378) | Pieter de Groot Boersma | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | White-headed Petrel | [XC555371](https://xeno-canto.org/555371) | Émile Brisson-Curadeau | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| White-headed Pigeon | [XC1169801](https://xeno-canto.org/1169801) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| White-headed Pigeon | [XC351946](https://xeno-canto.org/351946) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | White-lined Honeyeater | [XC327379](https://xeno-canto.org/327379) | Pieter de Groot Boersma | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | White-naped Honeyeater | [XC1173644](https://xeno-canto.org/1173644) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | White-necked Heron | [XC511022](https://xeno-canto.org/511022) | Mike FitzGerald | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
