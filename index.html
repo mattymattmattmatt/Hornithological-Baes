@@ -171,6 +171,33 @@
     .rarity-badge{width:32px;height:32px;object-fit:contain;display:block}
     .fullscreen-btn{position:absolute;right:6px;bottom:6px;border:none;background:none;color:var(--text-main);font-size:16px;cursor:pointer;padding:0;line-height:1;text-shadow:0 1px 3px rgba(0,0,0,0.9)}
     .fullscreen-btn:hover{transform:scale(1.05)}
+    /* BIRD CALLS: tap a photo to hear its species */
+    .photo-thumb.has-call{cursor:pointer}
+    .call-chip{appearance:none;margin:0;font-family:inherit;cursor:pointer;position:absolute;top:8px;right:8px;display:flex;align-items:center;gap:6px;height:24px;max-width:calc(100% - 16px);padding:0 8px;border-radius:999px;background:rgba(15,23,42,.45);border:1px solid rgba(255,255,255,.18);color:#f8fafc;font-size:.68rem;line-height:1;pointer-events:none;opacity:.75;transition:opacity .2s ease,background-color .2s ease;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+    .call-chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px;opacity:1}
+    .call-bars{display:inline-flex;align-items:flex-end;gap:2px;height:10px;flex:none}
+    .call-bars i{display:block;width:2px;height:45%;border-radius:1px;background:currentColor}
+    .call-bars i:nth-child(2){height:100%}
+    .call-bars i:nth-child(3){height:70%}
+    .call-credit{display:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+    .photo-thumb.is-calling .call-chip{opacity:1;background:rgba(15,23,42,.72)}
+    .photo-thumb.is-calling .call-credit{display:block}
+    .is-calling .call-bars i{animation:call-bar .7s ease-in-out infinite alternate}
+    .is-calling .call-bars i:nth-child(2){animation-delay:-.25s}
+    .is-calling .call-bars i:nth-child(3){animation-delay:-.5s}
+    @keyframes call-bar{from{height:25%}to{height:100%}}
+    .calls-toggle[aria-pressed="false"]{opacity:.75;border-style:dashed}
+    .species-row{display:flex;gap:6px;align-items:center;margin-bottom:6px}
+    .species-row .species-item{margin-bottom:0;flex:1;min-width:0}
+    .species-call{flex:none;width:32px;height:32px;border-radius:50%;border:1px solid var(--border-subtle);background:var(--bg-elevated);color:var(--text-main);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:0}
+    .species-call:hover{border-color:var(--accent-strong);background:var(--accent-soft)}
+    .species-call.is-calling{border-color:var(--accent);color:var(--accent)}
+    .footer-link{appearance:none;border:none;background:none;padding:0;font:inherit;color:inherit;text-decoration:underline;text-underline-offset:2px;cursor:pointer}
+    .credits-list{margin-top:10px;max-height:min(55vh,480px);overflow-y:auto;font-size:.8rem;color:var(--text-muted);line-height:1.4}
+    .credits-row{padding:7px 2px;border-bottom:1px solid var(--border-subtle)}
+    .credits-row strong{color:var(--text-main);font-weight:600}
+    .credits-row a,.credits-intro a{color:var(--accent)}
+    @media (prefers-reduced-motion: reduce){.is-calling .call-bars i{animation:none}}
     .image-fullscreen-overlay{position:fixed;inset:0;background:rgba(3,7,18,0.96);display:none;align-items:center;justify-content:center;z-index:120}
     .image-fullscreen-overlay.show{display:flex}
     .image-fullscreen-overlay img{max-width:100vw;max-height:100vh;object-fit:contain}
@@ -453,6 +480,7 @@
             <span id="sortModeLabel">Newest first</span> ▾
           </button>
           <span class="filter-badge">Ratings use 🦜 out of 10</span>
+          <button id="callsToggleBtn" class="filter-badge sort-btn calls-toggle" type="button" aria-pressed="true" title="Tap a photo to hear its bird call">🔊 Calls on</button>
         </div>
         <div id="sortMenu" class="sort-menu">
           <button class="sort-option" data-mode="newest">
@@ -490,7 +518,7 @@
       </div>
     </section>
   </div>
-  <footer>Hornithological Baes · Firebase · GitHub Pages</footer>
+  <footer>Hornithological Baes · Firebase · GitHub Pages · <button type="button" id="creditsBtn" class="footer-link">Bird call credits</button></footer>
 </div>
 
 <!-- ALL ORIGINAL MODALS -->
@@ -603,6 +631,22 @@
         <li>Total points = sum of all your post points</li>
       </ul>
     </div>
+  </div>
+</div>
+
+<div id="creditsModalBackdrop" class="modal-backdrop">
+  <div class="modal">
+    <div class="modal-header">
+      <div>
+        <h3>Bird call credits</h3>
+        <p class="credits-intro">Tap a photo to hear its bird. Each call is a few seconds trimmed, filtered and level-adjusted from a recording shared on <a href="https://xeno-canto.org" target="_blank" rel="noopener">xeno-canto</a> or <a href="https://www.inaturalist.org" target="_blank" rel="noopener">iNaturalist</a>, under the licence shown. Thank you, recordists!</p>
+      </div>
+      <button id="creditsClose" class="modal-cancel" type="button">Close</button>
+    </div>
+    <div class="species-search-row">
+      <input id="creditsSearch" type="text" placeholder="Search species or recordist…" autocomplete="off" />
+    </div>
+    <div id="creditsList" class="credits-list">Loading…</div>
   </div>
 </div>
 
@@ -2188,6 +2232,293 @@
     });
   }
 
+  // ---------- Bird calls ----------
+  // Tap a photo to hear its species. The clips live in sounds/ (built by
+  // tools/bird-sounds/build.mjs from xeno-canto recordings) and sounds.json
+  // lists each one with its recordist and licence.
+  const callsKey = "hb_calls_v1";
+  const birdCalls = (() => {
+    const VOLUME = 0.55;
+    let enabled = true;
+    try { enabled = localStorage.getItem(callsKey) !== "off"; } catch {}
+    let clips = null;           // normalized species name -> clip
+    let loading = null;
+    let ctx = null;
+    const buffers = new Map();  // file -> Promise<AudioBuffer>
+    let current = null;
+    let token = 0;
+
+    function load() {
+      if (clips) return Promise.resolve(clips);
+      if (!loading) {
+        loading = fetch("sounds/sounds.json")
+          .then((r) => (r.ok ? r.json() : Promise.reject(new Error(`HTTP ${r.status}`))))
+          .then((j) => {
+            const map = new Map();
+            for (const [name, c] of Object.entries(j?.clips || {})) {
+              if (c && typeof c.f === "string") map.set(normalizeName(name), { ...c, name });
+            }
+            clips = map;
+            return clips;
+          })
+          .catch((err) => { console.warn("Bird calls unavailable", err); loading = null; return null; });
+      }
+      return loading;
+    }
+    const clipFor = (species) => (clips && species ? clips.get(normalizeName(species)) || null : null);
+
+    // Has to run inside the tap handler: browsers (iOS especially) only let
+    // audio start from a user gesture.
+    function unlock() {
+      try {
+        // "ambient" mixes with any music that's playing and respects the
+        // iPhone silent switch, so a call is a subtle extra, never an interruption.
+        if (navigator.audioSession && navigator.audioSession.type !== "ambient") navigator.audioSession.type = "ambient";
+      } catch {}
+      if (!ctx) {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (!AC) return null;
+        try { ctx = new AC(); } catch { return null; }
+      }
+      if (ctx.state !== "running") ctx.resume().catch(() => {});
+      return ctx;
+    }
+
+    function getBuffer(file) {
+      let p = buffers.get(file);
+      if (!p) {
+        p = fetch(`sounds/${encodeURIComponent(file)}`)
+          .then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.arrayBuffer(); })
+          .then((buf) => new Promise((resolve, reject) => ctx.decodeAudioData(buf, resolve, reject)));
+        p.catch(() => buffers.delete(file));
+        buffers.set(file, p);
+        if (buffers.size > 40) buffers.delete(buffers.keys().next().value);
+      }
+      return p;
+    }
+
+    function stop() {
+      token++;
+      if (current) { const c = current; current = null; c.stop(); }
+    }
+
+    // Plays a species' call. Returns false when there's no clip for it.
+    // onStart(clip) runs straight away; onEnd() runs once it finishes, fails,
+    // or is stopped or replaced by another call.
+    function play(species, { onStart, onEnd } = {}) {
+      const clip = clipFor(species);
+      if (!clip) return false;
+      stop();
+      const my = ++token;
+      const audio = unlock();
+      let ended = false;
+      const finish = () => {
+        if (ended) return;
+        ended = true;
+        if (current && current.token === my) current = null;
+        if (onEnd) onEnd();
+      };
+      current = { token: my, stop: finish };
+      if (onStart) onStart(clip);
+      if (!audio) {
+        const el = new Audio(`sounds/${encodeURIComponent(clip.f)}`);
+        el.volume = VOLUME;
+        el.addEventListener("ended", finish);
+        el.addEventListener("error", finish);
+        current = { token: my, stop: () => { el.pause(); finish(); } };
+        el.play().catch(finish);
+        return true;
+      }
+      getBuffer(clip.f).then((buffer) => {
+        if (my !== token) return;  // stopped or replaced while loading
+        const src = audio.createBufferSource();
+        src.buffer = buffer;
+        const gain = audio.createGain();
+        const t0 = audio.currentTime;
+        gain.gain.setValueAtTime(0, t0);
+        gain.gain.linearRampToValueAtTime(VOLUME, t0 + 0.03);
+        src.connect(gain);
+        gain.connect(audio.destination);
+        src.onended = finish;
+        current = {
+          token: my,
+          stop: () => {
+            try {
+              const t = audio.currentTime;
+              gain.gain.cancelScheduledValues(t);
+              gain.gain.setValueAtTime(gain.gain.value, t);
+              gain.gain.linearRampToValueAtTime(0, t + 0.12);
+              src.stop(t + 0.13);
+            } catch {}
+            finish();
+          },
+        };
+        src.start(t0);
+      }).catch((err) => { console.warn("Bird call failed to play", err); finish(); });
+      return true;
+    }
+
+    function setEnabled(on) {
+      enabled = Boolean(on);
+      try { localStorage.setItem(callsKey, enabled ? "on" : "off"); } catch {}
+      if (!enabled) stop();
+    }
+
+    return {
+      load, clipFor, play, stop, setEnabled,
+      get enabled() { return enabled; },
+      get ready() { return Boolean(clips); },
+      get all() { return clips ? Array.from(clips.values()) : []; },
+    };
+  })();
+
+  const callsToggleBtn = document.getElementById("callsToggleBtn");
+  const creditsBtn = document.getElementById("creditsBtn");
+  const creditsModalBackdrop = document.getElementById("creditsModalBackdrop");
+  const creditsClose = document.getElementById("creditsClose");
+  const creditsSearch = document.getElementById("creditsSearch");
+  const creditsList = document.getElementById("creditsList");
+  let callingPhotoId = null;
+  let callingSpecies = null;
+  let callsLoadScheduled = false;
+
+  function thumbForPhoto(photoId) {
+    return photoId ? galleryGrid.querySelector(`.photo-card[data-photo-id="${CSS.escape(photoId)}"] .photo-thumb`) : null;
+  }
+
+  // Adds the little ♪ marker to cards whose species has a call (and removes
+  // it when calls are switched off). Safe to run after every render.
+  function decorateCallChips() {
+    galleryGrid.querySelectorAll(".photo-card").forEach((card) => {
+      const thumb = card.querySelector(".photo-thumb");
+      if (!thumb) return;
+      const clip = birdCalls.enabled ? birdCalls.clipFor(card.dataset.species) : null;
+      let chip = thumb.querySelector(".call-chip");
+      if (!clip) {
+        if (chip) chip.remove();
+        thumb.classList.remove("has-call", "is-calling");
+        return;
+      }
+      if (!chip) {
+        chip = document.createElement("button");
+        chip.type = "button";
+        chip.className = "call-chip";
+        chip.innerHTML = `<span class="call-bars" aria-hidden="true"><i></i><i></i><i></i></span><span class="call-credit"></span>`;
+        thumb.appendChild(chip);
+      }
+      chip.setAttribute("aria-label", `Play the ${clip.name} call`);
+      chip.querySelector(".call-credit").textContent = `${clip.by} · ${clip.inat ? "iNaturalist" : `XC${clip.xc}`}`;
+      thumb.classList.add("has-call");
+      thumb.classList.toggle("is-calling", card.dataset.photoId === callingPhotoId);
+    });
+  }
+
+  function scheduleCallsLoad() {
+    if (birdCalls.ready) { decorateCallChips(); return; }
+    if (callsLoadScheduled || !birdCalls.enabled) return;
+    callsLoadScheduled = true;
+    const go = () => birdCalls.load().then((ok) => {
+      callsLoadScheduled = false;
+      if (ok) {
+        decorateCallChips();
+        if (speciesOverlay.classList.contains("show")) renderSpeciesList(speciesSearch.value);
+      }
+    });
+    if ("requestIdleCallback" in window) requestIdleCallback(go, { timeout: 3000 });
+    else setTimeout(go, 800);
+  }
+
+  function togglePhotoCall(card) {
+    const photoId = card?.dataset.photoId;
+    if (!photoId) return;
+    if (callingPhotoId === photoId) { birdCalls.stop(); return; }
+    birdCalls.play(card.dataset.species, {
+      onStart: () => {
+        callingPhotoId = photoId;
+        callingSpecies = null;
+        galleryGrid.querySelectorAll(".photo-thumb.is-calling").forEach((t) => t.classList.remove("is-calling"));
+        thumbForPhoto(photoId)?.classList.add("is-calling");
+      },
+      onEnd: () => {
+        if (callingPhotoId !== photoId) return;
+        callingPhotoId = null;
+        thumbForPhoto(photoId)?.classList.remove("is-calling");
+      },
+    });
+  }
+
+  function toggleSpeciesCall(name, btn) {
+    if (callingSpecies === name) { birdCalls.stop(); return; }
+    birdCalls.play(name, {
+      onStart: () => {
+        callingSpecies = name;
+        callingPhotoId = null;
+        galleryGrid.querySelectorAll(".photo-thumb.is-calling").forEach((t) => t.classList.remove("is-calling"));
+        speciesListEl.querySelectorAll(".species-call.is-calling").forEach((b) => b.classList.remove("is-calling"));
+        btn.classList.add("is-calling");
+      },
+      onEnd: () => {
+        if (callingSpecies !== name) return;
+        callingSpecies = null;
+        speciesListEl.querySelectorAll(".species-call.is-calling").forEach((b) => b.classList.remove("is-calling"));
+      },
+    });
+  }
+
+  function updateCallsToggle() {
+    const on = birdCalls.enabled;
+    callsToggleBtn.setAttribute("aria-pressed", String(on));
+    callsToggleBtn.textContent = on ? "🔊 Calls on" : "🔇 Calls off";
+    callsToggleBtn.title = on ? "Tap a photo to hear its bird call. Tap here to mute." : "Bird calls are muted. Tap to turn them on.";
+  }
+  callsToggleBtn.addEventListener("click", () => {
+    birdCalls.setEnabled(!birdCalls.enabled);
+    updateCallsToggle();
+    if (birdCalls.enabled) {
+      scheduleCallsLoad();
+      showToast("🔊 Bird calls on — tap a photo to hear its birb", { duration: 2600 });
+    } else {
+      decorateCallChips();
+    }
+    if (speciesOverlay.classList.contains("show")) renderSpeciesList(speciesSearch.value);
+  });
+  updateCallsToggle();
+  document.addEventListener("visibilitychange", () => { if (document.hidden) birdCalls.stop(); });
+
+  function licenceInfo(code) {
+    if (code === "cc0") return { label: "CC0 1.0", url: "https://creativecommons.org/publicdomain/zero/1.0/" };
+    const [kind, ver] = String(code || "").split("/");
+    if (!kind || !ver) return { label: String(code || "licence unknown"), url: "" };
+    return { label: `CC ${kind.toUpperCase()} ${ver}`, url: `https://creativecommons.org/licenses/${kind}/${ver}/` };
+  }
+  function renderCredits() {
+    if (!birdCalls.ready) { creditsList.textContent = "Couldn't load the credits. Check your connection and try again."; return; }
+    const term = (creditsSearch.value || "").trim().toLowerCase();
+    const rows = birdCalls.all
+      .filter((c) => !term || c.name.toLowerCase().includes(term) || String(c.by).toLowerCase().includes(term))
+      .sort((a, b) => a.name.localeCompare(b.name));
+    if (!rows.length) { creditsList.innerHTML = `<div class="species-empty">No matches.</div>`; return; }
+    creditsList.innerHTML = rows.map((c) => {
+      const lic = licenceInfo(c.lic);
+      const licHtml = lic.url ? `<a href="${lic.url}" target="_blank" rel="noopener">${escapeHtml(lic.label)}</a>` : escapeHtml(lic.label);
+      const inat = Number(c.inat) || 0, xc = Number(c.xc) || 0;
+      const recHtml = inat
+        ? `<a href="https://www.inaturalist.org/observations/${inat}" target="_blank" rel="noopener">iNaturalist</a>`
+        : `<a href="https://xeno-canto.org/${xc}" target="_blank" rel="noopener">XC${xc}</a>`;
+      return `<div class="credits-row"><strong>${escapeHtml(c.name)}</strong> · ${escapeHtml(c.by)} · ${recHtml} · ${licHtml}</div>`;
+    }).join("");
+  }
+  function openCredits() {
+    creditsModalBackdrop.classList.add("show");
+    creditsList.textContent = "Loading…";
+    birdCalls.load().then(renderCredits);
+  }
+  function closeCredits() { creditsModalBackdrop.classList.remove("show"); }
+  creditsBtn.addEventListener("click", openCredits);
+  creditsClose.addEventListener("click", closeCredits);
+  creditsModalBackdrop.addEventListener("click", (e) => { if (e.target === creditsModalBackdrop) closeCredits(); });
+  creditsSearch.addEventListener("input", renderCredits);
+
   function renderGallery() {
     galleryGrid.innerHTML = "";
     galleryEmpty.style.display = "none";
@@ -2257,6 +2588,7 @@
       const card = document.createElement("article");
       card.className = "photo-card";
       card.dataset.photoId = id;
+      card.dataset.species = birdName;
       card.innerHTML = `
         <div class="photo-thumb">
           <img src="${safeImgUrl}" alt="${escapeHtml(birdName)}" loading="lazy" decoding="async" />
@@ -2290,6 +2622,7 @@
       `;
       galleryGrid.appendChild(card);
     });
+    scheduleCallsLoad();
     if (speciesOverlay.classList.contains("show")) renderSpeciesList(speciesSearch.value);
   }
 
@@ -2462,6 +2795,11 @@
       if (url) openImageFullscreen(url);
       return;
     }
+    const callThumb = e.target.closest(".photo-thumb.has-call");
+    if (callThumb) {
+      togglePhotoCall(callThumb.closest(".photo-card"));
+      return;
+    }
     const deleteBtn = e.target.closest(".delete-btn");
     if (deleteBtn) {
       const photoId = deleteBtn.dataset.photoId;
@@ -2522,8 +2860,14 @@
     speciesSearch.value = "";
     renderSpeciesList("");
     setTimeout(()=>speciesSearch.focus(), 50);
+    if (birdCalls.enabled && !birdCalls.ready) {
+      birdCalls.load().then((ok) => { if (ok && speciesOverlay.classList.contains("show")) renderSpeciesList(speciesSearch.value); });
+    }
   }
-  function closeSpeciesOverlay(){ speciesOverlay.classList.remove("show"); }
+  function closeSpeciesOverlay(){
+    speciesOverlay.classList.remove("show");
+    if (callingSpecies) birdCalls.stop();
+  }
 
   openChecklistBtn.addEventListener("click", openSpeciesOverlay);
   birdNameInput.addEventListener("click", openSpeciesOverlay);
@@ -2559,6 +2903,7 @@
       updateSpeciesTally();
       return;
     }
+    const withCalls = birdCalls.enabled && birdCalls.ready;
     filtered.forEach(name => {
       const isSeen = currentSeenSpecies.has(name);
       const btn = document.createElement("button");
@@ -2566,12 +2911,27 @@
       btn.className = "species-item" + (isSeen ? " seen" : "");
       btn.dataset.name = name;
       btn.innerHTML = `<span class="species-name">${escapeHtml(name)}</span>${isSeen ? '<span class="species-status">Seen</span>' : ""}`;
-      speciesListEl.appendChild(btn);
+      const clip = withCalls ? birdCalls.clipFor(name) : null;
+      if (!clip) { speciesListEl.appendChild(btn); return; }
+      // Rows with a call get a ♪ button beside them (a button can't sit inside another).
+      const row = document.createElement("div");
+      row.className = "species-row";
+      const play = document.createElement("button");
+      play.type = "button";
+      play.className = "species-call" + (callingSpecies === name ? " is-calling" : "");
+      play.dataset.call = name;
+      play.setAttribute("aria-label", `Hear the ${name}`);
+      play.title = `Hear the ${name}`;
+      play.innerHTML = `<span class="call-bars" aria-hidden="true"><i></i><i></i><i></i></span>`;
+      row.append(btn, play);
+      speciesListEl.appendChild(row);
     });
     updateSpeciesTally();
   }
 
   speciesListEl.addEventListener("click", (e) => {
+    const callBtn = e.target.closest(".species-call");
+    if (callBtn) { toggleSpeciesCall(callBtn.dataset.call || "", callBtn); return; }
     const item = e.target.closest(".species-item");
     if (!item) return;
     birdNameInput.value = item.dataset.name || "";
