@@ -4,8 +4,8 @@
  * Registered from index.html at a dedicated narrow scope so it never collides
  * with the app-shell sw.js.
  */
-importScripts("https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js");
-importScripts("https://www.gstatic.com/firebasejs/9.22.2/firebase-messaging-compat.js");
+importScripts("https://www.gstatic.com/firebasejs/13.4.0/firebase-app-compat.js");
+importScripts("https://www.gstatic.com/firebasejs/13.4.0/firebase-messaging-compat.js");
 
 firebase.initializeApp({
   apiKey: "AIzaSyDkmpTvNw1IOCxS1NFr9_fqkZY73N0f1P8",
@@ -31,7 +31,7 @@ messaging.onBackgroundMessage((payload) => {
     image: d.image || undefined,
     tag: d.tag || "new-birb",
     renotify: false,
-    data: { url: d.url || "./?source=push", photoId: d.photoId || "" }
+    data: { url: d.url || "./?source=push", photoId: d.photoId || "", open: d.open || "" }
   });
 });
 
@@ -50,6 +50,7 @@ self.addEventListener("notificationclick", (event) => {
       for (const client of list) {
         if (client.url.startsWith(appRoot) && "focus" in client) {
           if (data.photoId) client.postMessage({ type: "hb-open-photo", photoId: data.photoId });
+          else if (data.open) client.postMessage({ type: "hb-open-feature", what: data.open });
           return client.focus();
         }
       }

@@ -136,6 +136,10 @@
     .field{display:flex;flex-direction:column;gap:4px}
     .field label{font-size:.8rem;text-transform:uppercase;letter-spacing:.15em;color:var(--text-muted)}
     .field input{border-radius:999px;border:1px solid var(--border-subtle);background:var(--bg-elevated);padding:8px 12px;font-size:.9rem;color:var(--text-main);outline:none;transition:border .15s ease,box-shadow .15s ease,background .15s ease}
+    .field-note{font-size:.74rem;color:var(--text-muted);padding:0 12px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+    .field-note[hidden]{display:none}
+    .link-btn{background:none;border:none;padding:0;font:inherit;color:var(--accent);cursor:pointer;text-decoration:underline;text-underline-offset:2px}
+    .preview-taken{margin-top:2px;font-size:.74rem;color:var(--text-muted)}
     .field input:focus{border-color:#a5b4fc;box-shadow:0 0 0 1px rgba(129,140,248,.55);background:var(--bg-elevated)}
     .species-input-row{display:flex;gap:8px;align-items:center}
     .species-input-row input{flex:1;min-width:0;cursor:pointer}
@@ -395,6 +399,132 @@
       .editor[data-tab="preview"] .editor-panel{max-height:58vh}
       .editor-mock-card,.editor-mock-tiles{max-width:260px}
     }
+    /* ---------- The flock: Birbdex, bounty, Birdle, Wrapped ---------- */
+    .left-col{display:flex;flex-direction:column;gap:20px;min-width:0}
+    .flock-rows{display:flex;flex-direction:column;gap:8px}
+    .flock-row{appearance:none;width:100%;display:flex;align-items:center;gap:11px;padding:9px 14px;border-radius:14px;border:1px solid var(--border-subtle);background:var(--bg-elevated);color:var(--text-main);font:inherit;font-size:.86rem;cursor:pointer;text-align:left;transition:border-color .15s ease,background .15s ease}
+    .flock-row:hover{border-color:var(--accent-strong);background:var(--accent-soft)}
+    .flock-row:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+    .flock-row[hidden]{display:none}
+    .flock-icon{flex:none;width:22px;text-align:center;font-size:1.05rem}
+    .flock-text{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}
+    .flock-label{font-weight:600}
+    .flock-chip{margin-left:6px;font-size:.66rem;font-weight:600;padding:1px 7px;border-radius:999px;background:rgba(245,158,11,.16);border:1px solid rgba(245,158,11,.45);vertical-align:1px;white-space:nowrap}
+    .flock-chip[hidden]{display:none}
+    .flock-sub{font-size:.75rem;color:var(--text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .flock-meter{height:3px;border-radius:2px;background:var(--border-subtle);overflow:hidden;margin-top:5px}
+    .flock-meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,#4f46e5,#06b6d4);transition:width .6s ease}
+    .flock-end{flex:none;display:flex;align-items:center;gap:8px;color:var(--text-muted);font-size:.8rem}
+    .flock-dot{width:7px;height:7px;border-radius:50%;background:#34d399;box-shadow:0 0 0 3px rgba(52,211,153,.18)}
+    .flock-dot[hidden]{display:none}
+    .new-species-tag,.bounty-tag{font-size:.75rem;color:var(--text-main);border-radius:999px;padding:2px 8px;white-space:nowrap}
+    .new-species-tag{background:var(--accent-soft);border:1px solid var(--accent-strong)}
+    .bounty-tag{background:rgba(245,158,11,.16);border:1px solid rgba(245,158,11,.5)}
+
+    .seg{display:inline-flex;border:1px solid var(--border-subtle);border-radius:999px;padding:2px;background:var(--bg-panel);flex:none}
+    .seg button{appearance:none;border:none;background:none;color:var(--text-muted);font:inherit;font-size:.78rem;padding:5px 12px;border-radius:999px;cursor:pointer}
+    .seg button[aria-pressed="true"]{background:var(--accent-soft);color:var(--text-main);box-shadow:inset 0 0 0 1px var(--accent-strong)}
+    .dex-toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
+    .dex-search{flex:1;min-width:150px;border-radius:999px;border:1px solid var(--border-subtle);background:var(--bg-panel);padding:7px 12px;font:inherit;font-size:.86rem;color:var(--text-main);outline:none}
+    .dex-search:focus{border-color:#a5b4fc;box-shadow:0 0 0 1px rgba(129,140,248,.55)}
+    .dex-progress{margin-top:12px;display:flex;align-items:center;gap:12px;font-size:.82rem;color:var(--text-muted)}
+    .dex-progress strong{color:var(--text-main)}
+    .dex-bar{flex:1;height:6px;border-radius:3px;background:var(--border-subtle);overflow:hidden}
+    .dex-bar i{display:block;height:100%;background:linear-gradient(90deg,#4f46e5,#06b6d4)}
+    .dex-rarities{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+    .dex-rarity{display:inline-flex;align-items:center;gap:5px;font-size:.74rem;padding:2px 9px 2px 3px;border-radius:999px;border:1px solid var(--border-subtle);background:var(--bg-panel);color:var(--text-main)}
+    .dex-rarity img{width:18px;height:18px;object-fit:contain}
+    .dex-scroll{margin-top:10px;max-height:min(62vh,640px);overflow:auto;-webkit-overflow-scrolling:touch;padding:2px 3px 2px 0}
+    .dex-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
+    .dex-tile{appearance:none;font:inherit;text-align:left;padding:0;border-radius:14px;border:1px solid var(--border-subtle);background:var(--bg-post);color:var(--text-main);overflow:hidden;cursor:pointer;display:flex;flex-direction:column;content-visibility:auto;contain-intrinsic-size:auto 176px}
+    .dex-tile:hover{border-color:var(--accent-strong)}
+    .dex-art{position:relative;padding-top:76%;background:var(--bg-panel)}
+    .dex-art .photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+    .dex-art .badge{position:absolute;left:6px;bottom:6px;width:26px;height:26px;padding:2px;border-radius:9px;background:rgba(15,23,42,.55);backdrop-filter:blur(6px);object-fit:contain}
+    .dex-num{position:absolute;top:6px;left:6px;font-size:.68rem;font-weight:700;padding:1px 7px;border-radius:999px;background:rgba(15,23,42,.6);color:#fff}
+    .dex-call{position:absolute;top:6px;right:6px;font-size:.7rem;padding:1px 7px;border-radius:999px;background:rgba(15,23,42,.45);color:#fff}
+    .dex-info{padding:7px 9px 9px;display:flex;flex-direction:column;gap:2px;min-width:0}
+    .dex-name{font-size:.8rem;font-weight:600;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+    .dex-meta{font-size:.7rem;color:var(--text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .dex-tile.is-missing{background:transparent;border-style:dashed}
+    .dex-tile.is-missing:disabled{cursor:default}
+    .dex-tile.is-missing:disabled:hover{border-color:var(--border-subtle)}
+    .dex-tile.is-missing .dex-art{background:transparent}
+    .dex-tile.is-missing .dex-art .badge{left:50%;top:50%;bottom:auto;width:34px;height:34px;transform:translate(-50%,-50%);background:none;backdrop-filter:none;opacity:.3;filter:grayscale(1)}
+    .dex-tile.is-missing .dex-name{color:var(--text-muted);font-weight:500}
+    .dex-tile.is-calling{border-color:var(--accent)}
+    .dex-empty{font-size:.84rem;color:var(--text-muted);padding:10px 2px}
+
+    .bounty-hero{display:flex;gap:12px;align-items:center;margin-top:8px}
+    .bounty-photo{width:84px;height:84px;border-radius:14px;object-fit:cover;border:1px solid var(--border-subtle);flex:none;background:var(--bg-panel)}
+    .bounty-name{font-size:1.05rem;font-weight:700;color:var(--text-main)}
+    .bounty-status{font-size:.8rem;color:var(--text-muted);margin-top:3px}
+    .bounty-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+    .bounty-rule{font-size:.8rem;color:var(--text-muted);margin:12px 0 0;line-height:1.5}
+    .bounty-history{margin-top:12px;display:flex;flex-direction:column;gap:6px}
+    .bounty-history h4{margin:0 0 2px;font-size:.72rem;text-transform:uppercase;letter-spacing:.14em;color:var(--text-muted);font-weight:600}
+    .bounty-past{display:flex;justify-content:space-between;gap:10px;font-size:.8rem;padding:7px 11px;border-radius:12px;border:1px solid var(--border-subtle);background:var(--bg-panel);color:var(--text-main)}
+    .bounty-past span:last-child{color:var(--text-muted);text-align:right}
+
+    .birdle-play{appearance:none;width:100%;display:flex;align-items:center;justify-content:center;gap:10px;padding:11px;border-radius:999px;border:1px solid rgba(129,140,248,.7);background:rgba(79,70,229,.16);color:var(--text-main);font:inherit;font-weight:600;font-size:.88rem;cursor:pointer;margin-top:10px}
+    .birdle-play:hover{background:rgba(79,70,229,.26)}
+    .birdle-play .call-bars{height:14px}
+    .birdle-play .call-bars i{width:3px}
+    .birdle-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+    .birdle-opt{appearance:none;position:relative;padding:0;padding-top:74%;border-radius:14px;overflow:hidden;border:2px solid var(--border-subtle);cursor:pointer;background:var(--bg-panel);font:inherit;transition:border-color .15s ease,transform .08s ease}
+    .birdle-opt:not(:disabled):hover{border-color:var(--accent-strong)}
+    .birdle-opt:not(:disabled):active{transform:scale(.98)}
+    .birdle-opt img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:filter .25s ease}
+    .birdle-opt:disabled{cursor:default}
+    .birdle-opt.is-wrong{border-color:rgba(239,68,68,.6)}
+    .birdle-opt.is-wrong img{filter:grayscale(1) brightness(.5)}
+    .birdle-opt.is-right{border-color:#34d399;box-shadow:0 0 0 3px rgba(52,211,153,.25)}
+    .birdle-opt .opt-name{position:absolute;left:0;right:0;bottom:0;padding:16px 8px 6px;font-size:.74rem;font-weight:600;color:#fff;text-align:left;background:linear-gradient(transparent,rgba(0,0,0,.72))}
+    .birdle-opt .opt-mark{position:absolute;top:6px;right:6px;width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.75rem;font-weight:700;color:#fff}
+    .birdle-opt.is-wrong .opt-mark{background:rgba(239,68,68,.85)}
+    .birdle-opt.is-right .opt-mark{background:#10b981}
+    @keyframes birdle-shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+    .birdle-opt.shake{animation:birdle-shake .25s ease 2}
+    .birdle-result{margin-top:12px;font-size:.86rem;color:var(--text-main);text-align:center}
+    .birdle-result strong{display:block;font-size:1rem}
+    .birdle-squares{font-size:1.05rem;letter-spacing:2px;margin-top:4px}
+    .birdle-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:10px}
+    .birdle-stat{text-align:center;padding:7px 4px;border-radius:12px;border:1px solid var(--border-subtle);background:var(--bg-panel)}
+    .birdle-stat strong{display:block;font-size:1.05rem;color:var(--text-main)}
+    .birdle-stat span{font-size:.68rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:.08em}
+    .birdle-dist{margin-top:8px;display:flex;flex-direction:column;gap:3px}
+    .birdle-dist div{display:flex;align-items:center;gap:6px;font-size:.72rem;color:var(--text-muted)}
+    .birdle-dist i{display:block;height:14px;min-width:16px;border-radius:4px;background:var(--border-subtle);color:var(--text-main);font-style:normal;font-size:.68rem;text-align:right;padding:0 5px;line-height:14px}
+    .birdle-dist i.is-today{background:var(--accent);color:#fff}
+    .birdle-friends{margin-top:12px;display:flex;flex-direction:column;gap:5px}
+    .birdle-friends h4{margin:0 0 2px;font-size:.72rem;text-transform:uppercase;letter-spacing:.14em;color:var(--text-muted);font-weight:600}
+    .birdle-friend{display:flex;justify-content:space-between;gap:10px;font-size:.8rem;padding:6px 11px;border-radius:12px;border:1px solid var(--border-subtle);background:var(--bg-panel);color:var(--text-main)}
+    .birdle-note{font-size:.78rem;color:var(--text-muted)}
+    .birdle-scroll{max-height:min(78vh,720px);overflow:auto;-webkit-overflow-scrolling:touch;margin:0 -4px;padding:0 4px}
+
+    .wrapped-modal{max-width:420px;padding:0;overflow:hidden;position:relative;user-select:none}
+    .wrapped-bars{display:flex;gap:4px;padding:12px 56px 0 14px}
+    .wrapped-bars i{flex:1;height:3px;border-radius:2px;background:var(--border-subtle)}
+    .wrapped-bars i.done{background:var(--text-main)}
+    .wrapped-close{position:absolute;top:6px;right:8px}
+    .wrapped-stage{position:relative;min-height:440px;display:flex;cursor:pointer}
+    .wrapped-slide{flex:1;padding:22px 22px 18px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px;text-align:center;animation:wrapped-in .35s ease}
+    @keyframes wrapped-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+    @media (prefers-reduced-motion: reduce){.wrapped-slide{animation:none}}
+    .wrapped-kicker{font-size:.74rem;text-transform:uppercase;letter-spacing:.17em;color:var(--text-muted)}
+    .wrapped-big{font-size:3.4rem;font-weight:800;line-height:1;background:linear-gradient(135deg,#6366f1,#06b6d4);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .wrapped-title{font-size:1.3rem;font-weight:700;color:var(--text-main);line-height:1.25}
+    .wrapped-text{font-size:.88rem;color:var(--text-muted);line-height:1.45;max-width:320px}
+    .wrapped-photo{width:100%;max-height:230px;object-fit:cover;border-radius:16px;border:1px solid var(--border-subtle)}
+    .wrapped-list{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;max-width:340px}
+    .wrapped-list span{font-size:.76rem;padding:3px 9px;border-radius:999px;border:1px solid var(--border-subtle);background:var(--bg-panel);color:var(--text-main)}
+    .wrapped-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;max-width:330px}
+    .wrapped-grid div{padding:10px 6px;border-radius:14px;border:1px solid var(--border-subtle);background:var(--bg-panel)}
+    .wrapped-grid strong{display:block;font-size:1.3rem;color:var(--text-main)}
+    .wrapped-grid span{font-size:.72rem;color:var(--text-muted)}
+    .wrapped-card{width:100%;max-width:270px;border-radius:14px;border:1px solid var(--border-subtle);box-shadow:0 14px 34px rgba(0,0,0,.3)}
+    .wrapped-nav{display:flex;justify-content:space-between;align-items:center;padding:0 14px 14px;gap:8px}
+    .wrapped-nav .birdle-note{flex:1;text-align:center}
   </style>
 </head>
 <body>
@@ -417,6 +547,7 @@
     </div>
   </header>
   <div class="layout">
+    <div class="left-col">
     <section class="card">
       <div class="card-header">
         <h2>Add a sighting</h2>
@@ -442,6 +573,7 @@
         <div class="preview-text">
           <div><strong id="previewName"></strong></div>
           <div id="previewStatus" style="margin-top:2px;">Ready to upload (will be downscaled)</div>
+          <div id="previewTaken" class="preview-taken" hidden></div>
         </div>
         <button type="button" id="editPhotoBtn" class="edit-photo-btn">✎ Edit &amp; preview</button>
       </div>
@@ -456,6 +588,7 @@
         <div class="field">
           <label for="location">Where spotted</label>
           <input id="location" type="text" placeholder="e.g. Adelaide Botanic Gardens, SA" autocomplete="off" />
+          <div id="locationNote" class="field-note" hidden><span>📍 Filled in from your photo</span><button type="button" id="locationNoteClear" class="link-btn">Clear</button></div>
         </div>
         <div class="field">
           <label for="uploadedBy">Uploaded by</label>
@@ -469,6 +602,47 @@
       <div id="errorMsg" class="error-message" style="display:none;"></div>
       <div id="successMsg" class="success-message" style="display:none;"></div>
     </section>
+    <section id="flockCard" class="card" hidden>
+      <div class="card-header">
+        <h2>The flock</h2>
+      </div>
+      <div class="flock-rows">
+        <button type="button" class="flock-row" id="dexRow">
+          <span class="flock-icon" aria-hidden="true">📖</span>
+          <span class="flock-text">
+            <span class="flock-label">Birbdex</span>
+            <span class="flock-sub" id="dexRowSub">Every species the flock has snapped</span>
+            <span class="flock-meter" aria-hidden="true"><i id="dexRowMeter"></i></span>
+          </span>
+          <span class="flock-end" id="dexRowValue"></span>
+        </button>
+        <button type="button" class="flock-row" id="bountyRow" hidden>
+          <span class="flock-icon" aria-hidden="true">🎯</span>
+          <span class="flock-text">
+            <span class="flock-label">Weekly bounty <span class="flock-chip" id="bountyRowChip">2× points</span></span>
+            <span class="flock-sub" id="bountyRowSub"></span>
+          </span>
+          <span class="flock-end"><span class="flock-dot" id="bountyRowDot" hidden></span><span id="bountyRowValue"></span></span>
+        </button>
+        <button type="button" class="flock-row" id="birdleRow" hidden>
+          <span class="flock-icon" aria-hidden="true">🎧</span>
+          <span class="flock-text">
+            <span class="flock-label">Daily Birdle</span>
+            <span class="flock-sub" id="birdleRowSub"></span>
+          </span>
+          <span class="flock-end"><span class="flock-dot" id="birdleRowDot" hidden></span><span id="birdleRowValue"></span></span>
+        </button>
+        <button type="button" class="flock-row" id="wrappedRow" hidden>
+          <span class="flock-icon" aria-hidden="true">🎁</span>
+          <span class="flock-text">
+            <span class="flock-label" id="wrappedRowLabel">Birb Wrapped</span>
+            <span class="flock-sub">Your year with the flock</span>
+          </span>
+          <span class="flock-end"><span class="flock-dot" id="wrappedRowDot" hidden></span></span>
+        </button>
+      </div>
+    </section>
+    </div>
     <section id="galleryCard" class="card">
       <div class="gallery-header">
         <div>
@@ -519,6 +693,77 @@
     </section>
   </div>
   <footer>Hornithological Baes · Firebase · GitHub Pages · <button type="button" id="creditsBtn" class="footer-link">Bird call credits</button></footer>
+</div>
+
+<div id="dexModalBackdrop" class="modal-backdrop">
+  <div class="modal modal-wide" role="dialog" aria-modal="true" aria-labelledby="dexTitle">
+    <div class="modal-header">
+      <div>
+        <h3 id="dexTitle">Birbdex</h3>
+        <p id="dexSubtitle">Every Australian species, and the ones the flock has photographed.</p>
+      </div>
+      <button id="dexClose" class="modal-cancel" type="button">Close</button>
+    </div>
+    <div class="dex-toolbar">
+      <div class="seg" role="group" aria-label="Whose collection">
+        <button type="button" data-dex-mode="flock" aria-pressed="true">Flock</button>
+        <button type="button" data-dex-mode="mine" aria-pressed="false">Mine</button>
+      </div>
+      <div class="seg" role="group" aria-label="Show">
+        <button type="button" data-dex-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-dex-filter="seen" aria-pressed="false">Seen</button>
+        <button type="button" data-dex-filter="missing" aria-pressed="false">Missing</button>
+      </div>
+      <input id="dexSearch" class="dex-search" type="search" placeholder="Search species…" autocomplete="off" />
+    </div>
+    <div class="dex-progress">
+      <span id="dexCount"></span>
+      <span class="dex-bar" aria-hidden="true"><i id="dexBar"></i></span>
+    </div>
+    <div class="dex-rarities" id="dexRarities"></div>
+    <div class="dex-scroll" id="dexScroll">
+      <div class="dex-grid" id="dexGrid"></div>
+    </div>
+  </div>
+</div>
+
+<div id="bountyModalBackdrop" class="modal-backdrop">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="bountyTitle">
+    <div class="modal-header">
+      <div>
+        <h3 id="bountyTitle">Weekly bounty</h3>
+        <p id="bountyWeek"></p>
+      </div>
+      <button id="bountyClose" class="modal-cancel" type="button">Close</button>
+    </div>
+    <div id="bountyBody"></div>
+  </div>
+</div>
+
+<div id="birdleModalBackdrop" class="modal-backdrop">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="birdleTitle">
+    <div class="modal-header">
+      <div>
+        <h3 id="birdleTitle">Daily Birdle</h3>
+        <p>Listen to the call, then tap the birb making it.</p>
+      </div>
+      <button id="birdleClose" class="modal-cancel" type="button">Close</button>
+    </div>
+    <div class="birdle-scroll" id="birdleBody"></div>
+  </div>
+</div>
+
+<div id="wrappedModalBackdrop" class="modal-backdrop">
+  <div class="modal wrapped-modal" role="dialog" aria-modal="true" aria-label="Birb Wrapped">
+    <div class="wrapped-bars" id="wrappedBars"></div>
+    <button id="wrappedClose" class="modal-cancel wrapped-close" type="button">Close</button>
+    <div class="wrapped-stage" id="wrappedStage"></div>
+    <div class="wrapped-nav">
+      <button id="wrappedPrev" class="modal-cancel" type="button">‹ Back</button>
+      <span class="birdle-note" id="wrappedHint">Tap to continue</span>
+      <button id="wrappedNext" class="modal-accent" type="button">Next ›</button>
+    </div>
+  </div>
 </div>
 
 <!-- ALL ORIGINAL MODALS -->
@@ -627,6 +872,7 @@
         <li>Common multiplier: <strong>4</strong></li>
         <li>Very common multiplier: <strong>1</strong></li>
         <li>If your post is a species already posted before → <strong>50%</strong> points (repeat penalty = 0.5)</li>
+        <li>Weekly bounty: the first post of that week's bounty birb → <strong>double</strong> points, and no repeat penalty</li>
         <li>No ratings yet → that post contributes <strong>0</strong> points</li>
         <li>Total points = sum of all your post points</li>
       </ul>
@@ -756,21 +1002,61 @@
     appId: "1:909306883752:web:daf920bede5aa6fadf1c9d",
     measurementId: "G-T9VSSKQS0Q"
   };
-  import { initializeApp } from "https://www.gstatic.com/firebasejs/9.22.2/firebase-app.js";
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
   import {
     getFirestore, collection, addDoc, onSnapshot, orderBy, query, doc, getDoc, getDocs,
-    updateDoc, deleteDoc, setDoc, serverTimestamp, increment
-  } from "https://www.gstatic.com/firebasejs/9.22.2/firebase-firestore.js";
+    updateDoc, deleteDoc, setDoc, serverTimestamp, increment, writeBatch,
+    connectFirestoreEmulator
+  } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js";
   import {
-    getStorage, ref as storageRef, uploadBytes, getDownloadURL, deleteObject
-  } from "https://www.gstatic.com/firebasejs/9.22.2/firebase-storage.js";
+    getStorage, ref as storageRef, uploadBytes, getDownloadURL, deleteObject, connectStorageEmulator
+  } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-storage.js";
   import {
     getMessaging, getToken, onMessage, isSupported as isMessagingSupported
-  } from "https://www.gstatic.com/firebasejs/9.22.2/firebase-messaging.js";
+  } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-messaging.js";
+  import {
+    getAuth, signInAnonymously, onAuthStateChanged, connectAuthEmulator
+  } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js";
 
   const app = initializeApp(firebaseConfig);
   const db = getFirestore(app);
   const storage = getStorage(app);
+  const auth = getAuth(app);
+  // Local testing only: a test page can point the app at the Firebase emulators.
+  const EMULATORS = window.__HB_EMULATORS || null;
+  if (EMULATORS) {
+    connectFirestoreEmulator(db, "127.0.0.1", EMULATORS.firestore);
+    connectStorageEmulator(storage, "127.0.0.1", EMULATORS.storage);
+    connectAuthEmulator(auth, `http://127.0.0.1:${EMULATORS.auth}`, { disableWarnings: true });
+  }
+
+  // ---------- Sign-in ----------
+  // Everyone is signed in anonymously and invisibly. That gives each phone a
+  // private ID the database rules can check: only the poster can delete a post,
+  // and each person gets one rating per photo. If anonymous sign-in isn't
+  // switched on in the Firebase console yet, the app carries on as before.
+  let currentUid = null;
+  let resolveAuth = () => {};
+  const authReady = new Promise((resolve) => { resolveAuth = resolve; });
+  let signInStarted = false;
+  onAuthStateChanged(auth, (user) => {
+    currentUid = user ? user.uid : null;
+    if (user) {
+      resolveAuth(user.uid);
+      onSignedIn();
+    } else if (!signInStarted) {
+      signInStarted = true;
+      signInAnonymously(auth).catch((err) => {
+        console.warn("Anonymous sign-in isn't available; carrying on without it.", err?.code || err);
+        resolveAuth(null);
+      });
+    }
+  });
+  // The signed-in ID, or null when sign-in is off or slow (e.g. offline).
+  function signedInUid(timeoutMs = 6000) {
+    if (currentUid) return Promise.resolve(currentUid);
+    return Promise.race([authReady, new Promise((r) => setTimeout(() => r(currentUid), timeoutMs))]);
+  }
 
   const deviceKey = "hb_device_id_v1";
   let deviceId = localStorage.getItem(deviceKey);
@@ -944,8 +1230,37 @@
   }
 
   function isMyPost(data) {
-    if (data?.ownerDeviceId && data.ownerDeviceId === deviceId) return true;
+    if (ownsPost(data)) return true;
     return Boolean(storedUploader) && normalizeName(data?.uploadedBy) === normalizeName(storedUploader);
+  }
+
+  // Posted from this phone: by signed-in ID, or (for posts from before sign-in
+  // existed) by the device ID they were saved with.
+  function ownsPost(data) {
+    if (data?.ownerUid) return Boolean(currentUid) && data.ownerUid === currentUid;
+    return Boolean(data?.ownerDeviceId) && data.ownerDeviceId === deviceId;
+  }
+
+  function onSignedIn() {
+    claimMyOldPosts();
+    scheduleThumbBackfill();
+    syncPushTokenProfile().catch(() => {});
+    if (initialSnapshotHandled) renderGallery();
+  }
+
+  // Posts made from this phone before sign-in existed only carry its device ID.
+  // Link them to the signed-in ID so the database rules recognise you as the
+  // owner (and you can still delete them once the rules are switched on).
+  const claimAttempted = new Set();
+  async function claimMyOldPosts() {
+    if (!currentUid) return;
+    const mine = currentPhotos.filter(({ id, data }) =>
+      !data.ownerUid && data.ownerDeviceId === deviceId && !claimAttempted.has(id));
+    // Mark them all first: each write sets off a new snapshot, which calls this again.
+    mine.forEach(({ id }) => claimAttempted.add(id));
+    await Promise.all(mine.map(({ id }) =>
+      updateDoc(doc(db, "birdPhotos", id), { ownerUid: currentUid })
+        .catch((err) => console.warn(`Couldn't link older post ${id} to this phone:`, err?.code || err))));
   }
 
   function setLiveIndicator(hasNew) {
@@ -1042,6 +1357,879 @@
   try { const stored = localStorage.getItem(ratingsKey); if (stored) localRatings = JSON.parse(stored); } catch { localRatings = {}; }
   function saveLocalRatings(){ try { localStorage.setItem(ratingsKey, JSON.stringify(localRatings)); } catch {} }
 
+  // =====================================================================
+  //  THE FLOCK: Birbdex, weekly bounty, Daily Birdle and Birb Wrapped
+  // =====================================================================
+
+  // ---------- Adelaide calendar ----------
+  // Days and weeks roll over at midnight Adelaide time for everyone, so the
+  // whole flock shares the same Birdle and the same bounty week.
+  const FLOCK_TZ = "Australia/Adelaide";
+  const tzParts = new Intl.DateTimeFormat("en-US", {
+    timeZone: FLOCK_TZ, hourCycle: "h23", year: "numeric", month: "numeric", day: "numeric",
+    hour: "numeric", minute: "numeric", second: "numeric"
+  });
+  function tzOffsetMs(ms) {
+    const p = {};
+    for (const { type, value } of tzParts.formatToParts(new Date(ms))) p[type] = Number(value);
+    if (p.hour === 24) p.hour = 0;
+    return Date.UTC(p.year, p.month - 1, p.day, p.hour, p.minute, p.second) - Math.floor(ms / 1000) * 1000;
+  }
+  // Day numbers count whole days since 1 Jan 1970 on the Adelaide calendar.
+  const dayNumberOf = (ms) => Math.floor((ms + tzOffsetMs(ms)) / 864e5);
+  const keyToDay = (key) => Math.round(Date.parse(`${key}T00:00:00Z`) / 864e5);
+  const dayKey = (dayNum) => new Date(dayNum * 864e5).toISOString().slice(0, 10);
+  const mondayOf = (dayNum) => dayNum - ((dayNum + 3) % 7);
+  function dayStartMs(dayNum) {
+    const guess = dayNum * 864e5;
+    let t = guess - tzOffsetMs(guess);
+    const off = tzOffsetMs(t);
+    if (guess - off !== t) t = guess - off;
+    return t;
+  }
+  const today = () => dayNumberOf(Date.now());
+  const shortDate = (ms) => new Date(ms).toLocaleDateString("en-AU", { day: "numeric", month: "short", timeZone: FLOCK_TZ });
+
+  // ---------- Seeded randomness (the same on every phone) ----------
+  function hashString(str) {
+    let h = 0x811c9dc5;
+    for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 0x01000193); }
+    return h >>> 0;
+  }
+
+  // Ranks species by a hash of (seed, species). Unlike picking an index into
+  // a list, a species' rank doesn't move when other species come or go, so
+  // deleting an unrelated post can't change this week's bounty or today's Birdle.
+  const rankBySeed = (keys, seed) => keys
+    .map((k) => ({ k, h: hashString(`${seed}:${k}`) }))
+    .sort((a, b) => b.h - a.h || (a.k < b.k ? -1 : 1))
+    .map((x) => x.k);
+
+  const lsGet = (key, fallback) => { try { const v = localStorage.getItem(key); return v == null ? fallback : JSON.parse(v); } catch { return fallback; } };
+  const lsSet = (key, value) => { try { localStorage.setItem(key, JSON.stringify(value)); } catch {} };
+
+  // ---------- Every post, in order, grouped by species ----------
+  const flockMemo = new WeakMap();
+  const photoTimeMs = (data) => { const d = getCreatedDate(data); return d ? d.getTime() : Date.now(); };
+  const avgOf = (data) => { const c = Number(data.ratingCount || 0); return c ? Number(data.ratingTotal || 0) / c : 0; };
+  const photoSrc = (data) => data.thumbUrl || data.imageUrl || "";
+  const bestPost = (posts) => posts.reduce((best, p) =>
+    (!best || avgOf(p.data) > avgOf(best.data) || (avgOf(p.data) === avgOf(best.data) && Number(p.data.ratingCount || 0) > Number(best.data.ratingCount || 0)) ? p : best), null);
+
+  function flockIndex(docs = currentPhotos) {
+    let idx = flockMemo.get(docs);
+    if (idx) return idx;
+    const timeline = docs
+      .map((p) => ({ id: p.id, data: p.data, t: photoTimeMs(p.data), key: normalizeName(p.data.birdName) }))
+      .filter((p) => p.key && p.key !== "unknown birb")
+      .sort((a, b) => a.t - b.t || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
+    const species = new Map();
+    for (const p of timeline) {
+      let s = species.get(p.key);
+      if (!s) {
+        s = { key: p.key, name: (p.data.birdName || "").trim(), first: p, posts: [], ordinal: species.size + 1 };
+        species.set(p.key, s);
+      }
+      s.posts.push(p);
+    }
+    idx = { timeline, species };
+    flockMemo.set(docs, idx);
+    return idx;
+  }
+  const isFirstOfSpecies = (idx, id, birdName) => idx.species.get(normalizeName(birdName))?.first.id === id;
+
+  // ---------- Weekly bounty ----------
+  // Each Monday the flock gets a bounty birb: a species someone has posted
+  // before, but not in the last three weeks. The first post of it that week
+  // scores double (with no repeat penalty). The Cloud Function weeklyBounty
+  // makes the same pick at 8am Monday, saves it to meta/bounty-<monday> and
+  // pings everyone; until then, every phone works it out the same way.
+  const BOUNTY_FIRST_MONDAY = keyToDay("2026-12-07");
+  const BOUNTY_LOOKBACK_DAYS = 21;
+  const metaDocs = new Map();
+  let metaVersion = 0;
+
+  // Keep in step with pickBounty() in functions/index.js.
+  function pickBounty(monday, timeline) {
+    const start = dayStartMs(monday);
+    const recentFrom = dayStartMs(monday - BOUNTY_LOOKBACK_DAYS);
+    const names = new Map();
+    const recent = new Set();
+    for (const p of timeline) {
+      if (p.t >= start) continue;
+      if (!names.has(p.key)) names.set(p.key, (p.data.birdName || "").trim());
+      if (p.t >= recentFrom) recent.add(p.key);
+    }
+    const pool = [...names.keys()].filter((k) => !recent.has(k));
+    if (!pool.length) return null;
+    const key = rankBySeed(pool, `bounty:${dayKey(monday)}`)[0];
+    return { key, name: names.get(key) };
+  }
+
+  function bountyForWeek(monday, idx) {
+    const saved = metaDocs.get(`bounty-${dayKey(monday)}`);
+    if (saved && typeof saved.species === "string" && saved.species.trim()) {
+      return { key: normalizeName(saved.species), name: saved.species.trim() };
+    }
+    return pickBounty(monday, idx.timeline);
+  }
+
+  // Every bounty week so far, with the post that claimed it (if any).
+  function bountyWeeks(idx = flockIndex()) {
+    const thisMonday = mondayOf(today());
+    const memoKey = `${metaVersion}:${thisMonday}`;
+    if (idx.bountyMemo === memoKey) return idx.bounties;
+    const weeks = [];
+    for (let m = BOUNTY_FIRST_MONDAY; m <= thisMonday; m += 7) {
+      const b = bountyForWeek(m, idx);
+      if (!b) continue;
+      const start = dayStartMs(m), end = dayStartMs(m + 7);
+      const claim = idx.species.get(b.key)?.posts.find((p) => p.t >= start && p.t < end) || null;
+      weeks.push({ monday: m, start, end, ...b, claim });
+    }
+    idx.bounties = weeks;
+    idx.bountyClaims = new Set(weeks.filter((w) => w.claim).map((w) => w.claim.id));
+    idx.bountyMemo = memoKey;
+    return weeks;
+  }
+  const bountyClaimIds = (idx = flockIndex()) => { bountyWeeks(idx); return idx.bountyClaims; };
+  function currentBounty(idx = flockIndex()) {
+    const w = bountyWeeks(idx);
+    const last = w[w.length - 1];
+    return last && last.monday === mondayOf(today()) ? last : null;
+  }
+
+  onSnapshot(collection(db, "meta"), (snap) => {
+    metaDocs.clear();
+    snap.forEach((d) => metaDocs.set(d.id, d.data()));
+    metaVersion++;
+    if (initialSnapshotHandled) renderGallery();
+  }, (err) => console.warn("Couldn't load this week's bounty:", err?.code || err));
+
+  // ---------- Daily Birdle ----------
+  // One call a day for the whole flock: a species with a recording and a photo
+  // the flock posted before today. Pick its photo out of four.
+  const BIRDLE_FIRST_DAY = keyToDay("2026-12-13");
+  const birdleKey = "hb_birdle_v1";
+
+  function birdlePuzzle(dayNum = today(), idx = flockIndex()) {
+    if (!birdCalls.ready || dayNum < BIRDLE_FIRST_DAY) return null;
+    const cutoff = dayStartMs(dayNum);
+    const pool = [];
+    for (const s of idx.species.values()) {
+      if (!birdCalls.clipFor(s.name)) continue;
+      const posts = s.posts.filter((p) => p.t < cutoff && photoSrc(p.data));
+      if (posts.length) pool.push({ key: s.key, name: s.name, posts });
+    }
+    if (pool.length < 4) return null;
+    const byKey = new Map(pool.map((s) => [s.key, s]));
+    const keys = [...byKey.keys()];
+    // Don't repeat the last week's calls (when there are enough species).
+    const recent = new Set();
+    for (let d = dayNum - 6; d < dayNum; d++) recent.add(rankBySeed(keys, `birdle:${d}`)[0]);
+    const ranked = rankBySeed(keys, `birdle:${dayNum}`);
+    const answer = byKey.get(ranked.find((k) => !recent.has(k)) || ranked[0]);
+    const decoys = rankBySeed(keys.filter((k) => k !== answer.key), `birdle-decoys:${dayNum}`).slice(0, 3);
+    const options = rankBySeed([answer.key, ...decoys], `birdle-order:${dayNum}`)
+      .map((k) => byKey.get(k))
+      .map((s) => ({ key: s.key, name: s.name, post: bestPost(s.posts) }));
+    return { n: dayNum - BIRDLE_FIRST_DAY + 1, dayNum, answer: answer.key, answerName: answer.name, options };
+  }
+
+  const birdleHistory = () => lsGet(birdleKey, {});
+  function birdleStats(history = birdleHistory()) {
+    const played = Object.keys(history).map(Number).filter((n) => history[n]?.guesses).sort((a, b) => a - b);
+    const dist = [0, 0, 0, 0];
+    played.forEach((n) => { const g = history[n].guesses; if (g >= 1 && g <= 4) dist[g - 1]++; });
+    const todayN = today() - BIRDLE_FIRST_DAY + 1;
+    let streak = 0;
+    const set = new Set(played);
+    for (let n = set.has(todayN) ? todayN : todayN - 1; set.has(n); n--) streak++;
+    let best = 0, run = 0;
+    played.forEach((n, i) => { run = i && played[i - 1] === n - 1 ? run + 1 : 1; best = Math.max(best, run); });
+    return { played: played.length, streak, best, dist };
+  }
+
+  // ---------- The flock card ----------
+  const flockCard = document.getElementById("flockCard");
+  const el = (id) => document.getElementById(id);
+  const seenKey = "hb_flock_seen_v1";
+  let flockSeen = lsGet(seenKey, {});
+  const markSeen = (what, value) => { flockSeen = { ...flockSeen, [what]: value }; lsSet(seenKey, flockSeen); renderFlockCard(); };
+
+  function wrappedYear() {
+    const now = Date.now();
+    const local = new Date(now + tzOffsetMs(now));
+    const month = local.getUTCMonth();
+    if (month === 11) return local.getUTCFullYear();
+    if (month === 0) return local.getUTCFullYear() - 1;
+    return null;
+  }
+
+  function renderFlockCard() {
+    if (!initialSnapshotHandled) return;
+    flockCard.hidden = false;
+    const idx = flockIndex();
+
+    const seen = idx.species.size;
+    const total = Math.max(SPECIES.length, seen);
+    el("dexRowSub").textContent = total ? `${seen} of ${total} species snapped` : `${seen} species snapped`;
+    el("dexRowValue").textContent = total ? `${Math.round((seen / total) * 100)}%` : "";
+    el("dexRowMeter").style.width = total ? `${Math.max(2, (seen / total) * 100)}%` : "0";
+
+    const bounty = currentBounty(idx);
+    el("bountyRow").hidden = !bounty;
+    if (bounty) {
+      const weekKey = dayKey(bounty.monday);
+      if (bounty.claim) {
+        const who = (bounty.claim.data.uploadedBy || "someone").trim();
+        el("bountyRowSub").textContent = `${bounty.name} · claimed by ${who}`;
+        el("bountyRowValue").textContent = "✓";
+      } else {
+        el("bountyRowSub").textContent = `${bounty.name} · ${timeLeft(bounty.end)}`;
+        el("bountyRowValue").textContent = "";
+      }
+      el("bountyRowChip").hidden = Boolean(bounty.claim);
+      el("bountyRowDot").hidden = flockSeen.bounty === weekKey;
+    }
+
+    const puzzle = birdlePuzzle(today(), idx);
+    el("birdleRow").hidden = !puzzle;
+    if (puzzle) {
+      const mine = birdleHistory()[puzzle.n];
+      const { streak } = birdleStats();
+      if (mine?.guesses) {
+        el("birdleRowSub").textContent = `#${puzzle.n} · got it in ${mine.guesses}${streak > 1 ? ` · ${streak} day streak` : ""}`;
+        el("birdleRowValue").textContent = streak > 1 ? `🔥 ${streak}` : "";
+      } else {
+        el("birdleRowSub").textContent = `#${puzzle.n} · Whose call is this?`;
+        el("birdleRowValue").textContent = "";
+      }
+      el("birdleRowDot").hidden = Boolean(mine?.guesses);
+    }
+
+    const year = wrappedYear();
+    const hasYear = year && idx.timeline.some((p) => new Date(p.t + tzOffsetMs(p.t)).getUTCFullYear() === year);
+    el("wrappedRow").hidden = !hasYear;
+    if (hasYear) {
+      el("wrappedRowLabel").textContent = `Birb Wrapped ${year}`;
+      el("wrappedRowDot").hidden = flockSeen.wrapped === year;
+    }
+  }
+
+  function timeLeft(endMs) {
+    const hours = (endMs - Date.now()) / 36e5;
+    if (hours <= 24) return "ends tonight";
+    return `${Math.ceil(hours / 24)} days left`;
+  }
+
+  // The flock card wants the call list (for Birdle) even if calls are muted.
+  let flockCallsRequested = false;
+  function ensureFlockCalls() {
+    if (flockCallsRequested || birdCalls.ready) return;
+    flockCallsRequested = true;
+    const go = () => birdCalls.load().then((ok) => { if (ok) renderFlockCard(); });
+    if ("requestIdleCallback" in window) requestIdleCallback(go, { timeout: 5000 });
+    else setTimeout(go, 1500);
+  }
+
+  function refreshFlock() {
+    renderFlockCard();
+    ensureFlockCalls();
+    if (dexModalBackdrop.classList.contains("show")) renderDex();
+    if (bountyModalBackdrop.classList.contains("show")) renderBounty();
+  }
+
+  // Closing any of the flock's pop-ups: tap outside, the Close button or Escape.
+  function wireModal(backdrop, closeBtn, onClose) {
+    const close = () => { backdrop.classList.remove("show"); if (onClose) onClose(); };
+    closeBtn.addEventListener("click", close);
+    backdrop.addEventListener("click", (e) => { if (e.target === backdrop) close(); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && backdrop.classList.contains("show")) close(); });
+    return close;
+  }
+
+  // ---------- Birbdex ----------
+  const dexModalBackdrop = el("dexModalBackdrop");
+  const dexGrid = el("dexGrid");
+  const dexSearch = el("dexSearch");
+  let dexMode = "flock";
+  let dexFilter = "all";
+  let dexCallingKey = null;
+  const RARITY_ORDER = ["super_rare", "rare", "uncommon", "common", "very_common"];
+
+  function dexEntries() {
+    const idx = flockIndex();
+    const list = SPECIES.map((s) => ({ key: normalizeName(s.name), name: s.name.trim(), rarity: s.rarity }));
+    const listed = new Set(list.map((s) => s.key));
+    for (const s of idx.species.values()) {
+      if (!listed.has(s.key)) list.push({ key: s.key, name: s.name, rarity: getRarityForSpecies(s.name) || "unknown" });
+    }
+    return list.map((s) => {
+      const flock = idx.species.get(s.key);
+      const posts = flock ? (dexMode === "mine" ? flock.posts.filter((p) => isMyPost(p.data)) : flock.posts) : [];
+      return { ...s, flock, posts, seen: posts.length > 0 };
+    });
+  }
+
+  function renderDex() {
+    const all = dexEntries();
+    const seenCount = all.filter((e) => e.seen).length;
+    const listed = all.filter((e) => e.rarity !== "unknown" || e.seen);
+    const pct = listed.length ? (seenCount / listed.length) * 100 : 0;
+    el("dexCount").innerHTML = `<strong>${seenCount}</strong> of ${listed.length} species · ${pct.toFixed(pct && pct < 10 ? 1 : 0)}%`;
+    el("dexBar").style.width = `${pct}%`;
+    el("dexSubtitle").textContent = dexMode === "mine"
+      ? "The species you've posted yourself."
+      : "Every Australian species, and the ones the flock has photographed.";
+    el("dexRarities").innerHTML = RARITY_ORDER.map((r) => {
+      const inR = all.filter((e) => e.rarity === r);
+      if (!inR.length) return "";
+      const got = inR.filter((e) => e.seen).length;
+      return `<span class="dex-rarity" title="${escapeHtml(rarityLabel(r))}"><img src="${r}.png" alt="" />${escapeHtml(rarityLabel(r))} ${got}/${inR.length}</span>`;
+    }).join("");
+
+    const term = normalizeName(dexSearch.value);
+    let rows = all.filter((e) => (!term || e.key.includes(term))
+      && (dexFilter === "all" || (dexFilter === "seen" ? e.seen : !e.seen)));
+    // Seen first, in the order the flock found them; then the rest A-Z.
+    rows = rows.sort((a, b) => {
+      if (a.seen !== b.seen) return a.seen ? -1 : 1;
+      if (a.seen) return a.posts[0].t - b.posts[0].t;
+      return a.name.localeCompare(b.name);
+    });
+    if (!rows.length) {
+      dexGrid.innerHTML = `<div class="dex-empty">${dexFilter === "seen" && !term ? "Nothing here yet. Post a birb to start your collection." : "No species match."}</div>`;
+      return;
+    }
+    dexGrid.innerHTML = rows.map((e) => {
+      const rarity = e.rarity && e.rarity !== "unknown" ? e.rarity : null;
+      const badge = rarity ? `<img class="badge" src="${rarity}.png" alt="${escapeHtml(rarityLabel(rarity))}" loading="lazy" />` : "";
+      const hasCall = birdCalls.ready && birdCalls.clipFor(e.name);
+      if (!e.seen) {
+        return `<button type="button" class="dex-tile is-missing${dexCallingKey === e.key ? " is-calling" : ""}" data-key="${escapeHtml(e.key)}" data-name="${escapeHtml(e.name)}"${hasCall ? ` title="Tap to hear its call"` : " disabled"}>
+          <div class="dex-art">${badge}${hasCall ? `<span class="dex-call">♪</span>` : ""}</div>
+          <div class="dex-info"><span class="dex-name">${escapeHtml(e.name)}</span><span class="dex-meta">Not snapped yet</span></div>
+        </button>`;
+      }
+      const best = bestPost(e.posts);
+      const first = e.posts[0];
+      const meta = dexMode === "mine"
+        ? `${e.posts.length > 1 ? `${e.posts.length} posts · ` : ""}since ${shortDate(first.t)}`
+        : `${(first.data.uploadedBy || "Someone").trim()} · ${shortDate(first.t)}`;
+      return `<button type="button" class="dex-tile" data-photo-id="${escapeHtml(best.id)}">
+        <div class="dex-art"><img class="photo" src="${escapeHtml(photoSrc(best.data))}" alt="" loading="lazy" decoding="async" />
+          <span class="dex-num">#${e.flock.ordinal}</span>${badge}</div>
+        <div class="dex-info"><span class="dex-name">${escapeHtml(e.name)}</span><span class="dex-meta">${escapeHtml(meta)}</span></div>
+      </button>`;
+    }).join("");
+  }
+
+  function openDex() {
+    dexModalBackdrop.classList.add("show");
+    renderDex();
+    el("dexScroll").scrollTop = 0;
+    if (!birdCalls.ready) birdCalls.load().then((ok) => { if (ok && dexModalBackdrop.classList.contains("show")) renderDex(); });
+  }
+  const closeDex = wireModal(dexModalBackdrop, el("dexClose"), () => { if (dexCallingKey) birdCalls.stop(); });
+  el("dexRow").addEventListener("click", openDex);
+  dexSearch.addEventListener("input", renderDex);
+  dexModalBackdrop.querySelectorAll("[data-dex-mode]").forEach((b) => b.addEventListener("click", () => {
+    dexMode = b.dataset.dexMode;
+    dexModalBackdrop.querySelectorAll("[data-dex-mode]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    renderDex();
+  }));
+  dexModalBackdrop.querySelectorAll("[data-dex-filter]").forEach((b) => b.addEventListener("click", () => {
+    dexFilter = b.dataset.dexFilter;
+    dexModalBackdrop.querySelectorAll("[data-dex-filter]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    renderDex();
+  }));
+  dexGrid.addEventListener("click", (e) => {
+    const tile = e.target.closest(".dex-tile");
+    if (!tile) return;
+    if (tile.dataset.photoId) {
+      closeDex();
+      focusPhoto(tile.dataset.photoId);
+      return;
+    }
+    const key = tile.dataset.key;
+    if (dexCallingKey === key) { birdCalls.stop(); return; }
+    birdCalls.play(tile.dataset.name, {
+      onStart: () => {
+        dexCallingKey = key;
+        dexGrid.querySelectorAll(".dex-tile.is-calling").forEach((t) => t.classList.remove("is-calling"));
+        tile.classList.add("is-calling");
+      },
+      onEnd: () => {
+        if (dexCallingKey !== key) return;
+        dexCallingKey = null;
+        tile.classList.remove("is-calling");
+      }
+    });
+  });
+
+  // ---------- Bounty pop-up ----------
+  const bountyModalBackdrop = el("bountyModalBackdrop");
+  const bountyBody = el("bountyBody");
+  function renderBounty() {
+    const idx = flockIndex();
+    const weeks = bountyWeeks(idx);
+    const b = currentBounty(idx);
+    if (!b) { bountyBody.innerHTML = `<p class="bounty-rule">No bounty this week.</p>`; return; }
+    el("bountyWeek").textContent = `Week of ${shortDate(b.start)}`;
+    const species = idx.species.get(b.key);
+    const photo = species ? bestPost(species.posts) : null;
+    const rarity = getRarityForSpecies(b.name);
+    const status = b.claim
+      ? `Claimed by ${escapeHtml((b.claim.data.uploadedBy || "someone").trim())} ${escapeHtml(formatTimeAgo(new Date(b.claim.t)).toLowerCase())} 🎉`
+      : `Open · ${escapeHtml(timeLeft(b.end))}`;
+    const hasCall = birdCalls.ready && birdCalls.clipFor(b.name);
+    const past = weeks.filter((w) => w.monday !== b.monday).slice(-5).reverse();
+    bountyBody.innerHTML = `
+      <div class="bounty-hero">
+        ${photo ? `<img class="bounty-photo" src="${escapeHtml(photoSrc(photo.data))}" alt="" />` : ""}
+        <div>
+          <div class="bounty-name">${escapeHtml(b.name)}</div>
+          <div class="bounty-status">${rarity ? `${escapeHtml(rarityLabel(rarity))} · ` : ""}${status}</div>
+          <div class="bounty-actions">
+            ${hasCall ? `<button type="button" class="modal-accent" id="bountyCallBtn">♪ Hear its call</button>` : ""}
+            ${b.claim ? `<button type="button" class="modal-cancel" data-photo-id="${escapeHtml(b.claim.id)}">View the post</button>` : ""}
+          </div>
+        </div>
+      </div>
+      <p class="bounty-rule">The first post of this week's bounty birb scores <strong>double points</strong>, with no repeat penalty. A new bounty drops every Monday, picked from species the flock hasn't posted in three weeks.</p>
+      ${past.length ? `<div class="bounty-history"><h4>Past bounties</h4>${past.map((w) => `
+        <div class="bounty-past"><span>${escapeHtml(w.name)}</span><span>${w.claim ? `${escapeHtml((w.claim.data.uploadedBy || "someone").trim())} ✓` : "Unclaimed"} · ${escapeHtml(shortDate(w.start))}</span></div>`).join("")}</div>` : ""}`;
+  }
+  function openBounty() {
+    bountyModalBackdrop.classList.add("show");
+    renderBounty();
+    const b = currentBounty();
+    if (b) markSeen("bounty", dayKey(b.monday));
+  }
+  const closeBounty = wireModal(bountyModalBackdrop, el("bountyClose"), () => birdCalls.stop());
+  el("bountyRow").addEventListener("click", openBounty);
+  bountyBody.addEventListener("click", (e) => {
+    const view = e.target.closest("[data-photo-id]");
+    if (view) { closeBounty(); focusPhoto(view.dataset.photoId); return; }
+    const call = e.target.closest("#bountyCallBtn");
+    if (call) {
+      const b = currentBounty();
+      if (!b) return;
+      birdCalls.play(b.name, {
+        onStart: () => { call.textContent = "♪ Playing…"; },
+        onEnd: () => { call.textContent = "♪ Hear its call"; }
+      });
+    }
+  });
+
+  // ---------- Daily Birdle ----------
+  const birdleModalBackdrop = el("birdleModalBackdrop");
+  const birdleBody = el("birdleBody");
+  let birdleGame = null;      // { puzzle, wrong: [keys], guesses, done }
+  let birdleUnsub = null;
+  let birdleFriends = [];
+  let birdlePlaying = false;
+
+  function saveBirdleProgress() {
+    const h = birdleHistory();
+    const g = birdleGame;
+    h[g.puzzle.n] = { wrong: g.wrong, ...(g.done ? { guesses: g.guesses } : {}) };
+    lsSet(birdleKey, h);
+  }
+
+  function playBirdleCall() {
+    const g = birdleGame;
+    if (!g) return;
+    if (birdlePlaying) { birdCalls.stop(); return; }
+    birdCalls.play(g.puzzle.answerName, {
+      onStart: () => { birdlePlaying = true; el("birdlePlayBtn")?.classList.add("is-calling"); syncPlayLabel(); },
+      onEnd: () => { birdlePlaying = false; el("birdlePlayBtn")?.classList.remove("is-calling"); syncPlayLabel(); }
+    });
+  }
+  function syncPlayLabel() {
+    const label = el("birdlePlayLabel");
+    if (label) label.textContent = birdlePlaying ? "Playing… tap to stop" : (birdleGame?.done ? "Play the call again" : "Play the call");
+  }
+
+  const squaresFor = (g) => "🟥".repeat(g.guesses - 1) + "🟩";
+
+  function renderBirdle() {
+    const g = birdleGame;
+    if (!g) {
+      birdleBody.innerHTML = `<p class="birdle-note">Today's Birdle isn't ready yet. It needs at least four species with a call and a flock photo.</p>`;
+      return;
+    }
+    const p = g.puzzle;
+    el("birdleTitle").textContent = `Daily Birdle #${p.n}`;
+    const tiles = p.options.map((o) => {
+      const wrong = g.wrong.includes(o.key);
+      const right = g.done && o.key === p.answer;
+      const cls = wrong ? " is-wrong" : right ? " is-right" : "";
+      const reveal = g.done || wrong;
+      return `<button type="button" class="birdle-opt${cls}" data-key="${escapeHtml(o.key)}" ${g.done || wrong ? "disabled" : ""} aria-label="${reveal ? escapeHtml(o.name) : "Option"}">
+        <img src="${escapeHtml(photoSrc(o.post.data))}" alt="" decoding="async" />
+        ${reveal ? `<span class="opt-name">${escapeHtml(o.name)}</span>` : ""}
+        ${wrong ? `<span class="opt-mark">✕</span>` : right ? `<span class="opt-mark">✓</span>` : ""}
+      </button>`;
+    }).join("");
+    let after = "";
+    if (g.done) {
+      const s = birdleStats();
+      const max = Math.max(1, ...s.dist);
+      after = `
+        <div class="birdle-result">
+          <strong>${g.guesses === 1 ? "First try!" : `Got it in ${g.guesses}`}</strong>
+          It was the ${escapeHtml(p.answerName)}.
+          <div class="birdle-squares" aria-label="${g.guesses} of 4">${squaresFor(g)}</div>
+        </div>
+        <div class="bounty-actions" style="justify-content:center">
+          <button type="button" class="modal-accent" id="birdleShareBtn">Share result</button>
+          <button type="button" class="modal-cancel" id="birdleViewBtn">See the flock's photo</button>
+        </div>
+        <div class="birdle-stats">
+          <div class="birdle-stat"><strong>${s.played}</strong><span>Played</span></div>
+          <div class="birdle-stat"><strong>${s.streak}</strong><span>Streak</span></div>
+          <div class="birdle-stat"><strong>${s.best}</strong><span>Best streak</span></div>
+        </div>
+        <div class="birdle-dist" aria-label="Guess distribution">${s.dist.map((count, i) => `
+          <div><span>${i + 1}</span><i class="${i + 1 === g.guesses ? "is-today" : ""}" style="width:${Math.max(8, (count / max) * 100)}%">${count}</i></div>`).join("")}
+        </div>
+        <div class="birdle-friends" id="birdleFriends"></div>`;
+    } else {
+      after = `<p class="birdle-note" style="margin-top:10px;text-align:center">${g.wrong.length ? `${4 - g.wrong.length} left. Have another listen.` : "Four birbs from the flock's photos. One of them is calling."}</p>`;
+    }
+    birdleBody.innerHTML = `
+      <button type="button" class="birdle-play${birdlePlaying ? " is-calling" : ""}" id="birdlePlayBtn">
+        <span class="call-bars" aria-hidden="true"><i></i><i></i><i></i></span><span id="birdlePlayLabel"></span>
+      </button>
+      <div class="birdle-grid">${tiles}</div>
+      ${after}`;
+    syncPlayLabel();
+    renderBirdleFriends();
+  }
+
+  function renderBirdleFriends() {
+    const box = el("birdleFriends");
+    if (!box || !birdleGame) return;
+    const rows = birdleFriends.slice().sort((a, b) => a.guesses - b.guesses || a.t - b.t);
+    box.innerHTML = `<h4>The flock today</h4>` + (rows.length
+      ? rows.map((r) => `<div class="birdle-friend"><span>${escapeHtml(r.name)}</span><span>${"🟥".repeat(r.guesses - 1)}🟩 ${r.guesses}/4</span></div>`).join("")
+      : `<div class="birdle-note">You're the first of the flock to play today.</div>`);
+  }
+
+  async function finishBirdle() {
+    const g = birdleGame;
+    g.done = true;
+    g.guesses = g.wrong.length + 1;
+    saveBirdleProgress();
+    if (g.guesses === 1) launchConfetti();
+    renderBirdle();
+    renderFlockCard();
+    const uid = await signedInUid();
+    if (!uid) return;
+    try {
+      await setDoc(doc(db, "birdle", String(g.puzzle.n), "results", uid), {
+        guesses: g.guesses,
+        name: (storedUploader || "A birder").slice(0, 60),
+        createdAt: serverTimestamp()
+      });
+    } catch (err) {
+      console.info("Birdle score not shared:", err?.code || err);
+    }
+  }
+
+  async function shareBirdle() {
+    const g = birdleGame;
+    const text = `Daily Birdle #${g.puzzle.n} 🎧 ${g.guesses}/4\n${squaresFor(g)}`;
+    const url = location.origin + location.pathname;
+    try {
+      if (navigator.share) { await navigator.share({ text: `${text}\n${url}` }); return; }
+    } catch (err) {
+      if (err?.name === "AbortError") return;
+    }
+    try { await navigator.clipboard.writeText(`${text}\n${url}`); showToast("Copied. Paste it in the group chat.", { duration: 2600 }); }
+    catch { showToast(text, { duration: 5000 }); }
+  }
+
+  function openBirdle() {
+    const puzzle = birdlePuzzle();
+    const saved = puzzle ? birdleHistory()[puzzle.n] : null;
+    birdleGame = puzzle ? {
+      puzzle,
+      wrong: Array.isArray(saved?.wrong) ? saved.wrong.filter((k) => puzzle.options.some((o) => o.key === k && k !== puzzle.answer)) : [],
+      guesses: saved?.guesses || 0,
+      done: Boolean(saved?.guesses)
+    } : null;
+    birdleFriends = [];
+    birdleModalBackdrop.classList.add("show");
+    renderBirdle();
+    if (!puzzle) return;
+    if (!birdleGame.done) playBirdleCall();
+    if (birdleUnsub) birdleUnsub();
+    birdleUnsub = onSnapshot(collection(db, "birdle", String(puzzle.n), "results"), (snap) => {
+      birdleFriends = [];
+      snap.forEach((d) => {
+        const r = d.data();
+        const guesses = Number(r.guesses);
+        if (guesses >= 1 && guesses <= 4) birdleFriends.push({ name: String(r.name || "A birder"), guesses, t: r.createdAt?.toMillis?.() || 0 });
+      });
+      renderBirdleFriends();
+    }, () => {});
+  }
+  wireModal(birdleModalBackdrop, el("birdleClose"), () => {
+    birdCalls.stop();
+    if (birdleUnsub) { birdleUnsub(); birdleUnsub = null; }
+  });
+  el("birdleRow").addEventListener("click", openBirdle);
+  birdleBody.addEventListener("click", (e) => {
+    if (e.target.closest("#birdlePlayBtn")) { playBirdleCall(); return; }
+    if (e.target.closest("#birdleShareBtn")) { shareBirdle(); return; }
+    if (e.target.closest("#birdleViewBtn")) {
+      const opt = birdleGame?.puzzle.options.find((o) => o.key === birdleGame.puzzle.answer);
+      if (opt) { birdleModalBackdrop.classList.remove("show"); birdCalls.stop(); focusPhoto(opt.post.id); }
+      return;
+    }
+    const opt = e.target.closest(".birdle-opt");
+    const g = birdleGame;
+    if (!opt || opt.disabled || !g || g.done) return;
+    const key = opt.dataset.key;
+    if (key === g.puzzle.answer) { finishBirdle(); return; }
+    g.wrong.push(key);
+    saveBirdleProgress();
+    renderBirdle();
+    const again = birdleBody.querySelector(`.birdle-opt[data-key="${CSS.escape(key)}"]`);
+    if (again) again.classList.add("shake");
+  });
+
+  // ---------- Birb Wrapped ----------
+  const wrappedModalBackdrop = el("wrappedModalBackdrop");
+  const wrappedStage = el("wrappedStage");
+  let wrappedSlides = [];
+  let wrappedAt = 0;
+  let wrappedShare = null;   // { blob, url }
+
+  function yearOf(ms) { return new Date(ms + tzOffsetMs(ms)).getUTCFullYear(); }
+  function monthOf(ms) { return new Date(ms + tzOffsetMs(ms)).getUTCMonth(); }
+  const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+  const rarityRank = (name) => { const r = getRarityForSpecies(name); const i = RARITY_ORDER.indexOf(r); return i < 0 ? 99 : i; };
+
+  function wrappedData(year) {
+    const idx = flockIndex();
+    const inYear = idx.timeline.filter((p) => yearOf(p.t) === year);
+    const mine = inYear.filter((p) => isMyPost(p.data));
+    const firsts = mine.filter((p) => isFirstOfSpecies(idx, p.id, p.data.birdName));
+    const rarest = mine.slice().sort((a, b) => rarityRank(a.data.birdName) - rarityRank(b.data.birdName) || avgOf(b.data) - avgOf(a.data))[0] || null;
+    const rated = mine.filter((p) => Number(p.data.ratingCount || 0) > 0);
+    const best = rated.sort((a, b) => avgOf(b.data) - avgOf(a.data) || Number(b.data.ratingCount) - Number(a.data.ratingCount))[0] || null;
+    const tally = (items, keyFn) => {
+      const m = new Map();
+      items.forEach((x) => { const k = keyFn(x); if (k) m.set(k, (m.get(k) || 0) + 1); });
+      return [...m.entries()].sort((a, b) => b[1] - a[1])[0] || null;
+    };
+    const topSpot = tally(mine, (p) => (p.data.location || "").trim());
+    const topMonth = tally(mine, (p) => MONTHS[monthOf(p.t)]);
+    const ranks = buildRankings(inYear.map((p) => ({ id: p.id, data: p.data })));
+    const myName = storedUploader ? normalizeName(storedUploader) : "";
+    const myRankIdx = myName ? ranks.findIndex((r) => normalizeName(r.name) === myName) : -1;
+    const flockFirsts = inYear.filter((p) => isFirstOfSpecies(idx, p.id, p.data.birdName));
+    const topBirder = tally(inYear, (p) => (p.data.uploadedBy || "").trim());
+    const topPost = inYear.filter((p) => Number(p.data.ratingCount || 0) > 0)
+      .sort((a, b) => avgOf(b.data) - avgOf(a.data) || Number(b.data.ratingCount) - Number(a.data.ratingCount))[0] || null;
+    return {
+      year, mine, firsts, rarest, best, topSpot, topMonth,
+      species: new Set(mine.map((p) => p.key)).size,
+      rank: myRankIdx >= 0 ? { place: myRankIdx + 1, of: ranks.length, points: ranks[myRankIdx].points } : null,
+      flock: { posts: inYear.length, species: new Set(inYear.map((p) => p.key)).size, newSpecies: flockFirsts.length, topBirder, topPost }
+    };
+  }
+
+  function wrappedSlidesFor(d) {
+    const s = [];
+    const name = storedUploader ? `, ${storedUploader}` : "";
+    s.push(`<div class="wrapped-kicker">Birb Wrapped</div><div class="wrapped-big">${d.year}</div>
+      <div class="wrapped-text">Your year with the flock${escapeHtml(name)}.</div>`);
+    if (d.mine.length) {
+      s.push(`<div class="wrapped-kicker">This year you posted</div><div class="wrapped-big">${d.mine.length}</div>
+        <div class="wrapped-title">birb${d.mine.length === 1 ? "" : "s"} across ${d.species} species</div>
+        ${d.topMonth && d.mine.length > 2 ? `<div class="wrapped-text">Busiest month: ${escapeHtml(d.topMonth[0])}, with ${d.topMonth[1]} posts.</div>` : ""}`);
+      if (d.rarest) {
+        const r = getRarityForSpecies(d.rarest.data.birdName);
+        s.push(`<div class="wrapped-kicker">Your rarest find</div>
+          <img class="wrapped-photo" src="${escapeHtml(photoSrc(d.rarest.data))}" alt="" />
+          <div class="wrapped-title">${escapeHtml(d.rarest.data.birdName)}</div>
+          <div class="wrapped-text">${r ? `${escapeHtml(rarityLabel(r))} · ` : ""}${escapeHtml((d.rarest.data.location || "").trim())}</div>`);
+      }
+      if (d.best && (!d.rarest || d.best.id !== d.rarest.id)) {
+        s.push(`<div class="wrapped-kicker">Your best-rated shot</div>
+          <img class="wrapped-photo" src="${escapeHtml(photoSrc(d.best.data))}" alt="" />
+          <div class="wrapped-title">${escapeHtml(d.best.data.birdName)}</div>
+          <div class="wrapped-text">${avgOf(d.best.data).toFixed(1)} / 10 from ${d.best.data.ratingCount} rating${d.best.data.ratingCount > 1 ? "s" : ""}</div>`);
+      }
+      if (d.firsts.length) {
+        s.push(`<div class="wrapped-kicker">New to the flock</div><div class="wrapped-big">${d.firsts.length}</div>
+          <div class="wrapped-title">species you were first to post</div>
+          <div class="wrapped-list">${d.firsts.slice(0, 8).map((p) => `<span>${escapeHtml(p.data.birdName)}</span>`).join("")}</div>`);
+      }
+      if (d.topSpot && d.topSpot[1] > 1) {
+        s.push(`<div class="wrapped-kicker">Your top spot</div><div class="wrapped-big">📍</div>
+          <div class="wrapped-title">${escapeHtml(d.topSpot[0])}</div>
+          <div class="wrapped-text">${d.topSpot[1]} sightings there.</div>`);
+      }
+      if (d.rank) {
+        s.push(`<div class="wrapped-kicker">Your ${d.year} ranking</div><div class="wrapped-big">#${d.rank.place}</div>
+          <div class="wrapped-title">of ${d.rank.of} birder${d.rank.of === 1 ? "" : "s"}</div>
+          <div class="wrapped-text">${d.rank.points.toFixed(1)} points from this year's posts.</div>`);
+      }
+    } else {
+      s.push(`<div class="wrapped-kicker">This year you posted</div><div class="wrapped-big">0</div>
+        <div class="wrapped-text">No birbs from you this year. ${d.year + 1} is a fresh start.</div>`);
+    }
+    const f = d.flock;
+    s.push(`<div class="wrapped-kicker">The flock's ${d.year}</div>
+      <div class="wrapped-grid">
+        <div><strong>${f.posts}</strong><span>birbs posted</span></div>
+        <div><strong>${f.species}</strong><span>species</span></div>
+        <div><strong>${f.newSpecies}</strong><span>new to the flock</span></div>
+        <div><strong>${f.topBirder ? escapeHtml(f.topBirder[0]) : "–"}</strong><span>most posts${f.topBirder ? ` (${f.topBirder[1]})` : ""}</span></div>
+      </div>
+      ${f.topPost ? `<div class="wrapped-text">Top-rated birb: ${escapeHtml(f.topPost.data.birdName)} by ${escapeHtml((f.topPost.data.uploadedBy || "someone").trim())}, ${avgOf(f.topPost.data).toFixed(1)}/10.</div>` : ""}`);
+    s.push(`<div class="wrapped-kicker">Your ${d.year} card</div>
+      <img class="wrapped-card" id="wrappedCardImg" alt="Your Birb Wrapped card" />
+      <button type="button" class="modal-accent" id="wrappedShareBtn">Share or save</button>`);
+    return s;
+  }
+
+  // A shareable picture of your year. Text only, so it works whatever the
+  // photo storage allows.
+  async function drawWrappedCard(d) {
+    const W = 1080, H = 1350;
+    const c = document.createElement("canvas");
+    c.width = W; c.height = H;
+    const g = c.getContext("2d");
+    const bg = g.createLinearGradient(0, 0, W, H);
+    bg.addColorStop(0, "#131735"); bg.addColorStop(0.6, "#1a1f42"); bg.addColorStop(1, "#164e63");
+    g.fillStyle = bg; g.fillRect(0, 0, W, H);
+    const glow = g.createRadialGradient(160, 140, 0, 160, 140, 700);
+    glow.addColorStop(0, "rgba(79,70,229,.45)"); glow.addColorStop(1, "rgba(79,70,229,0)");
+    g.fillStyle = glow; g.fillRect(0, 0, W, H);
+    try { await document.fonts.load("800 80px Inter"); await document.fonts.load("600 40px Inter"); } catch {}
+    const font = (w, px) => `${w} ${px}px Inter, system-ui, sans-serif`;
+    const fit = (text, w, px, max) => { let size = px; g.font = font(w, size); while (g.measureText(text).width > max && size > 24) { size -= 2; g.font = font(w, size); } };
+    g.fillStyle = "#9ca3af"; g.font = font(600, 34); g.textBaseline = "alphabetic";
+    g.fillText("BIRB WRAPPED", 90, 150);
+    const grad = g.createLinearGradient(90, 0, 600, 0);
+    grad.addColorStop(0, "#818cf8"); grad.addColorStop(1, "#22d3ee");
+    g.fillStyle = grad; g.font = font(800, 190); g.fillText(String(d.year), 80, 330);
+    g.fillStyle = "#f9fafb"; fit(storedUploader || "The flock", 700, 64, W - 180); g.fillText(storedUploader || "The flock", 90, 420);
+    const rows = d.mine.length ? [
+      ["Birbs posted", String(d.mine.length)],
+      ["Species", String(d.species)],
+      ["New to the flock", String(d.firsts.length)],
+      ["Rarest find", d.rarest ? d.rarest.data.birdName : "–"],
+      ["Best shot", d.best ? `${d.best.data.birdName} · ${avgOf(d.best.data).toFixed(1)}` : "–"],
+      ["Ranking", d.rank ? `#${d.rank.place} of ${d.rank.of}` : "–"]
+    ] : [
+      ["Flock birbs", String(d.flock.posts)],
+      ["Flock species", String(d.flock.species)],
+      ["New to the flock", String(d.flock.newSpecies)]
+    ];
+    let y = 556;
+    for (const [label, value] of rows) {
+      g.fillStyle = "rgba(255,255,255,.06)";
+      if (g.roundRect) { g.beginPath(); g.roundRect(80, y - 64, W - 160, 108, 26); g.fill(); }
+      else g.fillRect(80, y - 64, W - 160, 108);
+      g.fillStyle = "#9ca3af"; g.font = font(600, 26); g.fillText(label.toUpperCase(), 116, y - 20);
+      g.fillStyle = "#f9fafb"; fit(value, 700, 44, W - 232); g.fillText(value, 116, y + 28);
+      y += 122;
+    }
+    g.fillStyle = "#9ca3af"; g.font = font(600, 30);
+    g.fillText("Hornithological Baes 🦜", 90, H - 64);
+    return new Promise((resolve) => c.toBlob(resolve, "image/png"));
+  }
+
+  function renderWrapped() {
+    el("wrappedBars").innerHTML = wrappedSlides.map((_, i) => `<i class="${i <= wrappedAt ? "done" : ""}"></i>`).join("");
+    wrappedStage.innerHTML = `<div class="wrapped-slide">${wrappedSlides[wrappedAt]}</div>`;
+    el("wrappedPrev").disabled = wrappedAt === 0;
+    const last = wrappedAt === wrappedSlides.length - 1;
+    el("wrappedNext").textContent = last ? "Done" : "Next ›";
+    el("wrappedHint").textContent = last ? "" : "Tap to continue";
+    const img = el("wrappedCardImg");
+    if (img && wrappedShare) img.src = wrappedShare.url;
+  }
+
+  async function openWrapped() {
+    const year = wrappedYear();
+    if (!year) return;
+    const d = wrappedData(year);
+    wrappedSlides = wrappedSlidesFor(d);
+    wrappedAt = 0;
+    wrappedModalBackdrop.classList.add("show");
+    renderWrapped();
+    markSeen("wrapped", year);
+    if (wrappedShare) { URL.revokeObjectURL(wrappedShare.url); wrappedShare = null; }
+    const blob = await drawWrappedCard(d).catch(() => null);
+    if (blob) {
+      wrappedShare = { blob, url: URL.createObjectURL(blob), year };
+      const img = el("wrappedCardImg");
+      if (img) img.src = wrappedShare.url;
+    }
+  }
+  function wrappedStep(dir) {
+    const next = wrappedAt + dir;
+    if (next >= wrappedSlides.length) { closeWrapped(); return; }
+    if (next < 0) return;
+    wrappedAt = next;
+    renderWrapped();
+  }
+  const closeWrapped = wireModal(wrappedModalBackdrop, el("wrappedClose"));
+  el("wrappedRow").addEventListener("click", openWrapped);
+  el("wrappedPrev").addEventListener("click", () => wrappedStep(-1));
+  el("wrappedNext").addEventListener("click", () => wrappedStep(1));
+  wrappedStage.addEventListener("click", async (e) => {
+    if (e.target.closest("#wrappedShareBtn")) {
+      if (!wrappedShare) return;
+      const file = new File([wrappedShare.blob], `birb-wrapped-${wrappedShare.year}.png`, { type: "image/png" });
+      try {
+        if (navigator.canShare && navigator.canShare({ files: [file] })) { await navigator.share({ files: [file], title: `Birb Wrapped ${wrappedShare.year}` }); return; }
+      } catch (err) { if (err?.name === "AbortError") return; }
+      const a = document.createElement("a");
+      a.href = wrappedShare.url; a.download = file.name;
+      document.body.appendChild(a); a.click(); a.remove();
+      return;
+    }
+    if (e.target.closest("button, img.wrapped-card")) return;
+    const rect = wrappedStage.getBoundingClientRect();
+    wrappedStep(e.clientX - rect.left < rect.width * 0.3 ? -1 : 1);
+  });
+  document.addEventListener("keydown", (e) => {
+    if (!wrappedModalBackdrop.classList.contains("show")) return;
+    if (e.key === "ArrowRight") wrappedStep(1);
+    if (e.key === "ArrowLeft") wrappedStep(-1);
+  });
+
+  // ---------- Links straight to a flock feature (e.g. from the bounty push) ----------
+  let pendingOpen = null;
+  try {
+    const params = new URLSearchParams(location.search);
+    pendingOpen = params.get("open");
+    if (pendingOpen) {
+      params.delete("open");
+      const qs = params.toString();
+      history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + location.hash);
+    }
+  } catch { pendingOpen = null; }
+  function handlePendingOpen() {
+    if (!pendingOpen || !initialSnapshotHandled) return;
+    const what = pendingOpen;
+    pendingOpen = null;
+    if (what === "dex") openDex();
+    else if (what === "bounty" && currentBounty()) openBounty();
+    else if (what === "birdle") birdCalls.load().then(() => { if (birdlePuzzle()) openBirdle(); });
+    else if (what === "wrapped" && wrappedYear()) openWrapped();
+  }
+
   function openImageFullscreen(url) {
     if (!url) return;
     imageFsImg.src = url;
@@ -1067,7 +2255,7 @@
       tile.className = "collage-tile";
       tile.dataset.url = url;
       const img = document.createElement("img");
-      img.src = url;
+      img.src = data.thumbUrl || url;
       img.loading = "lazy";
       img.decoding = "async";
       img.alt = data?.birdName ? String(data.birdName) : "Birb photo";
@@ -1104,7 +2292,151 @@
     previewName.textContent = file.name;
     preview.style.display = "flex";
     hideError(); hideSuccess();
+    applyPhotoFacts(file);
     openEditorForSelected();
+  }
+
+  // ---------- When and where the photo was taken ----------
+  // Read from the photo's own EXIF data, on this phone. The date is saved with the
+  // post; the coordinates never are. They're rounded to about 100 m and turned
+  // into a place name (via OpenStreetMap) to fill in "Where spotted" if it's empty.
+  let photoFacts = null;
+  const locationNote = document.getElementById("locationNote");
+  const previewTaken = document.getElementById("previewTaken");
+  let autoFilledLocation = "";
+
+  async function applyPhotoFacts(file) {
+    photoFacts = null;
+    previewTaken.hidden = true;
+    clearAutoLocation();
+    const facts = await readPhotoFacts(file).catch(() => null);
+    if (file !== selectedFile || !facts) return;
+    photoFacts = facts;
+    if (facts.takenAt) {
+      const sameYear = facts.takenAt.getFullYear() === new Date().getFullYear();
+      previewTaken.textContent = `📷 Taken ${facts.takenAt.toLocaleString("en-AU", {
+        day: "numeric", month: "short", ...(sameYear ? {} : { year: "numeric" }), hour: "numeric", minute: "2-digit"
+      })}`;
+      previewTaken.hidden = false;
+    }
+    if (facts.lat == null || locationInput.value.trim()) return;
+    const place = await placeName(facts.lat, facts.lon).catch(() => "");
+    if (!place || file !== selectedFile || locationInput.value.trim()) return;
+    locationInput.value = place;
+    autoFilledLocation = place;
+    locationNote.hidden = false;
+  }
+  function clearAutoLocation() {
+    if (autoFilledLocation && locationInput.value === autoFilledLocation) locationInput.value = "";
+    autoFilledLocation = "";
+    locationNote.hidden = true;
+  }
+  document.getElementById("locationNoteClear").addEventListener("click", () => { clearAutoLocation(); locationInput.focus(); });
+  locationInput.addEventListener("input", () => {
+    if (autoFilledLocation && locationInput.value !== autoFilledLocation) { autoFilledLocation = ""; locationNote.hidden = true; }
+  });
+
+  const STATE_ABBR = {
+    "South Australia": "SA", "Victoria": "VIC", "New South Wales": "NSW", "Queensland": "QLD",
+    "Western Australia": "WA", "Tasmania": "TAS", "Northern Territory": "NT",
+    "Australian Capital Territory": "ACT"
+  };
+  async function placeName(lat, lon) {
+    const url = `https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=16&addressdetails=1&accept-language=en`
+      + `&lat=${lat.toFixed(3)}&lon=${lon.toFixed(3)}`;
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 6000);
+    try {
+      const res = await fetch(url, { signal: ctrl.signal });
+      if (!res.ok) return "";
+      const j = await res.json();
+      const a = j.address || {};
+      const spot = a.nature_reserve || a.park || a.leisure || a.tourism || a.natural || a.water || "";
+      const town = a.suburb || a.town || a.village || a.city_district || a.hamlet || a.city || a.municipality || "";
+      const state = STATE_ABBR[a.state] || a.state || a.country || "";
+      const near = [town, state].filter(Boolean).join(" ");
+      return [spot, near].filter(Boolean).join(", ").slice(0, 120);
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+
+  // Minimal EXIF reader for JPEGs: the original capture time and GPS position.
+  async function readPhotoFacts(file) {
+    const buf = await file.slice(0, 256 * 1024).arrayBuffer();
+    const v = new DataView(buf);
+    if (v.byteLength < 4 || v.getUint16(0) !== 0xFFD8) return null;
+    let off = 2;
+    while (off + 4 <= v.byteLength) {
+      const marker = v.getUint16(off);
+      const size = v.getUint16(off + 2);
+      if (marker === 0xFFE1 && v.getUint32(off + 4) === 0x45786966) return parseExif(v, off + 10);
+      if ((marker & 0xFF00) !== 0xFF00 || marker === 0xFFDA) break;
+      off += 2 + size;
+    }
+    return null;
+  }
+  function parseExif(v, tiff) {
+    const little = v.getUint16(tiff) === 0x4949;
+    const u16 = (o) => v.getUint16(o, little);
+    const u32 = (o) => v.getUint32(o, little);
+    const inRange = (o, n = 1) => o >= 0 && o + n <= v.byteLength;
+    const readIfd = (start) => {
+      const out = new Map();
+      if (!inRange(start, 2)) return out;
+      const n = u16(start);
+      for (let i = 0; i < n; i++) {
+        const e = start + 2 + i * 12;
+        if (!inRange(e, 12)) break;
+        out.set(u16(e), { type: u16(e + 2), count: u32(e + 4), at: e + 8 });
+      }
+      return out;
+    };
+    const ascii = (ent) => {
+      if (!ent || ent.type !== 2) return "";
+      const at = ent.count > 4 ? tiff + u32(ent.at) : ent.at;
+      if (!inRange(at, ent.count)) return "";
+      let str = "";
+      for (let i = 0; i < ent.count; i++) { const c = v.getUint8(at + i); if (!c) break; str += String.fromCharCode(c); }
+      return str.trim();
+    };
+    const rationals = (ent) => {
+      if (!ent || ent.type !== 5) return null;
+      const at = tiff + u32(ent.at);
+      if (!inRange(at, ent.count * 8)) return null;
+      return Array.from({ length: ent.count }, (_, i) => {
+        const den = u32(at + i * 8 + 4);
+        return den ? u32(at + i * 8) / den : 0;
+      });
+    };
+    const ifd0 = readIfd(tiff + u32(tiff + 4));
+    const exifPtr = ifd0.get(0x8769);
+    const gpsPtr = ifd0.get(0x8825);
+    const exif = exifPtr ? readIfd(tiff + u32(exifPtr.at)) : new Map();
+    const gps = gpsPtr ? readIfd(tiff + u32(gpsPtr.at)) : new Map();
+
+    let takenAt = null;
+    const m = /^(\d{4}):(\d{2}):(\d{2}) (\d{2}):(\d{2}):(\d{2})/.exec(ascii(exif.get(0x9003)) || ascii(ifd0.get(0x0132)));
+    if (m) {
+      const [y, mo, d, h, mi, se] = m.slice(1).map(Number);
+      const tz = /^([+-])(\d{2}):(\d{2})$/.exec(ascii(exif.get(0x9011)));
+      if (tz) {
+        const mins = (tz[1] === "-" ? -1 : 1) * (Number(tz[2]) * 60 + Number(tz[3]));
+        takenAt = new Date(Date.UTC(y, mo - 1, d, h, mi, se) - mins * 60000);
+      } else {
+        takenAt = new Date(y, mo - 1, d, h, mi, se);
+      }
+      if (isNaN(takenAt) || y < 1990) takenAt = null;
+    }
+
+    let lat = null, lon = null;
+    const la = rationals(gps.get(2)), lo = rationals(gps.get(4));
+    if (la?.length === 3 && lo?.length === 3) {
+      lat = (la[0] + la[1] / 60 + la[2] / 3600) * (ascii(gps.get(1)) === "S" ? -1 : 1);
+      lon = (lo[0] + lo[1] / 60 + lo[2] / 3600) * (ascii(gps.get(3)) === "W" ? -1 : 1);
+      if (!isFinite(lat) || !isFinite(lon) || (lat === 0 && lon === 0) || Math.abs(lat) > 90 || Math.abs(lon) > 180) lat = lon = null;
+    }
+    return (takenAt || lat != null) ? { takenAt, lat, lon } : null;
   }
 
   async function openEditorForSelected() {
@@ -1177,6 +2509,47 @@
     if (!blob) throw new Error("Downscale failed");
     return { blob, mime: mimeOut, width: outW, height: outH };
   }
+  async function makeThumbnail(blob) {
+    try { return (await downscaleImageFile(blob, 800, 0.8)).blob; }
+    catch (err) { console.warn("Couldn't make a thumbnail:", err); return null; }
+  }
+
+  // Older posts were saved before thumbnails existed. When you open the app, your
+  // phone quietly makes thumbnails for a few of your own older posts. Reading the
+  // full photo back needs the storage bucket to allow it (see the setup guide);
+  // if it doesn't, this stops for the session and the gallery uses full photos.
+  let thumbBackfillDone = false;
+  async function backfillMyThumbnails() {
+    if (thumbBackfillDone || !currentUid || !navigator.onLine) return;
+    thumbBackfillDone = true;
+    const todo = currentPhotos
+      .filter(({ data }) => data.ownerUid === currentUid && !data.thumbUrl && data.imageUrl && data.storagePath)
+      .slice(0, 6);
+    for (const { id, data } of todo) {
+      try {
+        const res = await fetch(data.imageUrl, { mode: "cors" });
+        if (!res.ok) return;
+        const thumb = await makeThumbnail(await res.blob());
+        if (!thumb) return;
+        const thumbPath = `birdPhotos/thumbs/${data.storagePath.split("/").pop()}`;
+        const thumbRef = storageRef(storage, thumbPath);
+        // A thumbnail left over from an interrupted earlier try can't be replaced; reuse it.
+        await uploadBytes(thumbRef, thumb, { contentType: "image/jpeg", customMetadata: { ownerUid: currentUid } })
+          .catch((err) => getDownloadURL(thumbRef).catch(() => { throw err; }));
+        await updateDoc(doc(db, "birdPhotos", id), { thumbUrl: await getDownloadURL(thumbRef), thumbPath });
+      } catch (err) {
+        console.info("Skipping thumbnails for older posts this time:", err?.code || err?.message || err);
+        return;
+      }
+    }
+  }
+  function scheduleThumbBackfill() {
+    if (thumbBackfillDone || !currentUid || !initialSnapshotHandled) return;
+    const run = () => backfillMyThumbnails();
+    if ("requestIdleCallback" in window) requestIdleCallback(run, { timeout: 8000 });
+    else setTimeout(run, 4000);
+  }
+
 
   /* ===================================================================
    * PHOTO EDITOR
@@ -1890,7 +3263,7 @@
       for (const p of currentPhotos.slice(0, 2)) {
         if (!p.data?.imageUrl) continue;
         const img = document.createElement("img");
-        img.src = p.data.imageUrl; img.alt = ""; img.loading = "lazy";
+        img.src = p.data.thumbUrl || p.data.imageUrl; img.alt = ""; img.loading = "lazy";
         tiles.appendChild(img);
       }
       $("editorPreviewNote").textContent = fills
@@ -2019,25 +3392,53 @@
       const down = editedPhoto
         ? { blob: editedPhoto.blob, mime: "image/jpeg" }
         : await downscaleImageFile(selectedFile, 2048, 0.82);
+      const uid = await signedInUid();
+      const before = flockIndex();
+      const isNewSpecies = !before.species.has(normalizeName(birdName));
+      const speciesNumber = before.species.size + 1;
+      const bountyBefore = currentBounty(before);
+      const claimsBounty = Boolean(bountyBefore && !bountyBefore.claim && bountyBefore.key === normalizeName(birdName));
       const fileId = `${Date.now()}_${Math.random().toString(16).slice(2)}.jpg`;
       const storagePath = `birdPhotos/${fileId}`;
       const imgRef = storageRef(storage, storagePath);
-      await uploadBytes(imgRef, down.blob, { contentType: down.mime });
-      const url = await getDownloadURL(imgRef);
+      const fileMeta = { contentType: down.mime, ...(uid ? { customMetadata: { ownerUid: uid } } : {}) };
+      // A small copy for the gallery grid; the full photo is kept for full screen.
+      const thumb = await makeThumbnail(down.blob);
+      const thumbPath = thumb ? `birdPhotos/thumbs/${fileId}` : null;
+      const [url, thumbUrl] = await Promise.all([
+        uploadBytes(imgRef, down.blob, fileMeta).then(() => getDownloadURL(imgRef)),
+        thumb
+          ? uploadBytes(storageRef(storage, thumbPath), thumb, fileMeta)
+              .then(() => getDownloadURL(storageRef(storage, thumbPath)))
+              .catch((err) => { console.warn("Thumbnail upload failed; using the full photo.", err); return null; })
+          : null
+      ]);
+      // Allow for a camera clock that's a little fast; the rules allow up to a day.
+      const takenAt = photoFacts?.takenAt && photoFacts.takenAt.getTime() < Date.now() + 12 * 3600e3 ? photoFacts.takenAt : null;
       await addDoc(photosCol, {
         birdName,
         location,
         uploadedBy: uploadedBy || null,
         imageUrl: url,
         storagePath,
+        ...(thumbUrl ? { thumbUrl, thumbPath } : {}),
+        ...(takenAt ? { takenAt } : {}),
         createdAt: serverTimestamp(),
         ratingTotal: 0,
         ratingCount: 0,
         commentCount: 0,
-        ownerDeviceId: deviceId
+        ownerDeviceId: deviceId,
+        ...(uid ? { ownerUid: uid } : {})
       });
       if (!storedUploader && uploadedBy) setStoredUploader(uploadedBy);
       showSuccess("Sighting saved. Check the gallery on the right.");
+      if (isNewSpecies) {
+        launchConfetti();
+        showToast(`✨ New to the flock! ${birdName} is species #${speciesNumber}.`, { duration: 6000 });
+      } else if (claimsBounty) {
+        launchConfetti();
+        showToast(`🎯 Bounty claimed! Your ${birdName} scores double points.`, { duration: 6000 });
+      }
       resetForm();
     } catch (err) {
       console.error(err);
@@ -2056,6 +3457,10 @@
     fileInput.value = "";
     birdNameInput.value = "";
     locationInput.value = "";
+    photoFacts = null;
+    autoFilledLocation = "";
+    locationNote.hidden = true;
+    previewTaken.hidden = true;
     if (!storedUploader) uploadedByInput.value = "";
     preview.style.display = "none";
     if (selectedObjectUrl) { URL.revokeObjectURL(selectedObjectUrl); selectedObjectUrl = ""; }
@@ -2090,19 +3495,29 @@
     snapshot.forEach(docSnap => docs.push({ id: docSnap.id, data: docSnap.data() }));
     latestDocsForRankings = docs;
     currentPhotos = docs;
+    claimMyOldPosts();
+    if (isFirstSnapshot) setTimeout(scheduleThumbBackfill, 0);
     if (collageModalBackdrop.classList.contains("show")) renderCollage();
     if (!storedUploader) {
-      const mine = docs.find(x => x?.data?.ownerDeviceId === deviceId && (x?.data?.uploadedBy || "").trim());
+      const mine = docs.find(x => ownsPost(x?.data) && (x?.data?.uploadedBy || "").trim());
       if (mine) setStoredUploader(mine.data.uploadedBy);
     }
     // Lite-layer alerts: new birbs while the app is backgrounded (skips the very
     // first load, your own uploads, and the foreground case where the on-page
     // "NEW BIRB" pill already covers it), plus new ratings on your own posts.
     if (!isFirstSnapshot) {
+      const idx = flockIndex(docs);
       snapshot.docChanges().forEach((change) => {
         const data = change.doc.data();
         if (change.type === "added") {
-          if (data?.ownerDeviceId !== deviceId) maybeShowLocalBirbAlert(change.doc.id, data);
+          const isNew = isFirstOfSpecies(idx, change.doc.id, data?.birdName);
+          if (!ownsPost(data)) maybeShowLocalBirbAlert(change.doc.id, data, isNew);
+          if (isNew && !ownsPost(data) && !change.doc.metadata.hasPendingWrites && document.visibilityState === "visible") {
+            const who = (data?.uploadedBy || "").trim();
+            const photoId = change.doc.id;
+            showToast(`✨ New to the flock: ${(data.birdName || "").trim()}${who ? `, spotted by ${who}` : ""}`,
+              { onClick: () => focusPhoto(photoId), duration: 6000 });
+          }
         } else if (change.type === "modified") {
           if (!change.doc.metadata.hasPendingWrites) maybeAnnounceRating(change.doc.id, data);
         }
@@ -2125,7 +3540,7 @@
         maxId = id;
       }
       // Your own uploads shouldn't light up the "NEW BIRB!" pill.
-      if (lastSeenTs && t > lastSeenTs && data.ownerDeviceId !== deviceId) countNew++;
+      if (lastSeenTs && t > lastSeenTs && !ownsPost(data)) countNew++;
     });
     if (!initialSnapshotHandled) {
       initialSnapshotHandled = true;
@@ -2519,6 +3934,8 @@
   creditsModalBackdrop.addEventListener("click", (e) => { if (e.target === creditsModalBackdrop) closeCredits(); });
   creditsSearch.addEventListener("input", renderCredits);
 
+  const NEW_TO_FLOCK_MS = 7 * 864e5;
+
   function renderGallery() {
     galleryGrid.innerHTML = "";
     galleryEmpty.style.display = "none";
@@ -2529,6 +3946,7 @@
       currentSeenSpecies = new Set();
       updateSpeciesTally();
       pager.style.display = "none";
+      refreshFlock();
       return;
     }
     totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
@@ -2541,6 +3959,8 @@
     });
     currentSeenSpecies = new Set(Object.keys(speciesCounts));
     updateSpeciesTally();
+    const flock = flockIndex();
+    const bountyIds = bountyClaimIds(flock);
     const rankingRows = buildRankings(currentPhotos);
     const leadingUploader = rankingRows.length ? rankingRows[0].name : null;
     const docs = sortPhotos(currentPhotos);
@@ -2552,6 +3972,7 @@
     nextPageBtn.disabled = currentPage >= totalPages - 1;
     pageDocs.forEach(({ id, data }) => {
       const imgUrl = data.imageUrl || "";
+      const gridUrl = data.thumbUrl || imgUrl;
       const birdName = data.birdName || "Unknown birb";
       const location = data.location || "Unknown location";
       const uploadedBy = data.uploadedBy || "Anonymous";
@@ -2563,10 +3984,20 @@
       const averageRating = ratingCount > 0 ? ratingTotal / ratingCount : 0;
       const rounded = ratingCount > 0 ? Math.round(averageRating * 10) / 10 : 0;
       const filledParrots = Math.round(averageRating || 0);
-      const isRepeat = (speciesCounts[birdName] || 0) > 1;
-      const repeatTagHtml = isRepeat ? `<div class="repeat-species-tag">Repeat species</div>` : "";
       const createdAt = data.createdAt && data.createdAt.toDate ? data.createdAt.toDate() : null;
+      const flockSpecies = flock.species.get(normalizeName(birdName));
+      const isFirstPost = flockSpecies?.first.id === id;
+      let repeatTagHtml = "";
+      if (bountyIds.has(id)) {
+        repeatTagHtml = `<div class="bounty-tag" title="First post of that week's bounty birb: double points">🎯 Bounty</div>`;
+      } else if (isFirstPost && createdAt && Date.now() - createdAt.getTime() < NEW_TO_FLOCK_MS) {
+        repeatTagHtml = `<div class="new-species-tag" title="Species #${flockSpecies.ordinal} for the flock">✨ New to the flock</div>`;
+      } else if (flockSpecies && !isFirstPost) {
+        repeatTagHtml = `<div class="repeat-species-tag">Repeat species</div>`;
+      }
       const timeAgo = createdAt ? formatTimeAgo(createdAt) : "Just now";
+      const takenAt = data.takenAt && data.takenAt.toDate ? data.takenAt.toDate() : null;
+      const takenTitle = takenAt ? ` title="Photo taken ${escapeHtml(takenAt.toLocaleDateString("en-AU", { day: "numeric", month: "short", year: "numeric" }))}"` : "";
       const parrotsHtml = Array.from({ length: 10 }, (_, idx) => {
         const i = idx + 1;
         return `<span class="parrot ${i <= filledParrots ? "filled" : ""}">🦜</span>`;
@@ -2574,7 +4005,7 @@
       const rarity = getRarityForSpecies(birdName);
       const rarityText = rarity ? rarityLabel(rarity) : "";
       const rarityHtml = rarity ? `<div class="rarity-badge-wrap" title="${escapeHtml(rarityText)}"><img class="rarity-badge" src="${rarity}.png" alt="${escapeHtml(rarityText)} badge" loading="lazy" decoding="async" /></div>` : "";
-      const isOwner = data.ownerDeviceId && data.ownerDeviceId === deviceId;
+      const isOwner = ownsPost(data);
       const myRating = localRatings[id];
       const rateLabel = myRating ? `You rated ${myRating}/10` : "Tap here to rate /10";
       // Firestore is world-writable, so escape everything that lands in markup —
@@ -2591,7 +4022,7 @@
       card.dataset.species = birdName;
       card.innerHTML = `
         <div class="photo-thumb">
-          <img src="${safeImgUrl}" alt="${escapeHtml(birdName)}" loading="lazy" decoding="async" />
+          <img src="${escapeHtml(gridUrl)}" alt="${escapeHtml(birdName)}" loading="lazy" decoding="async" />
           ${rarityHtml}
           <button type="button" class="fullscreen-btn" data-full-url="${safeImgUrl}" title="View full screen" aria-label="View full screen">⤢</button>
         </div>
@@ -2609,14 +4040,14 @@
                 ${ratingCount === 0 ? "Not rated yet – be first." : `${rounded.toFixed(1)} / 10 · ${ratingCount} rating${ratingCount > 1 ? "s" : ""}`}
               </div>
             </div>
-            <span class="time-tag">${timeAgo}</span>
+            <span class="time-tag"${takenTitle}>${timeAgo}</span>
           </div>
           <div class="card-footer-row">
             <div class="footer-actions-left">
               ${rateBtnHtml}
               ${commentsBtnHtml}
             </div>
-            <button class="delete-btn" data-photo-id="${safeId}">🗑 Delete</button>
+            ${isOwner ? `<button class="delete-btn" data-photo-id="${safeId}">🗑 Delete</button>` : ""}
           </div>
         </div>
       `;
@@ -2624,6 +4055,8 @@
     });
     scheduleCallsLoad();
     if (speciesOverlay.classList.contains("show")) renderSpeciesList(speciesSearch.value);
+    refreshFlock();
+    handlePendingOpen();
   }
 
   prevPageBtn.addEventListener("click", () => { if (currentPage > 0) { currentPage -= 1; renderGallery(); } });
@@ -2677,7 +4110,17 @@
     const snap = await getDoc(docRef);
     if (!snap.exists()) return;
     const data = snap.data();
-    if (data.ownerDeviceId && data.ownerDeviceId === deviceId) return;
+    if (ownsPost(data)) return;
+    const uid = await signedInUid();
+    if (uid) {
+      try { return await rateSignedIn(docRef, photoId, uid, ratingValue); }
+      catch (err) {
+        // Database rules from before this update don't know about per-person
+        // ratings yet. Carry on the old way until the new rules are deployed
+        // (after which the old way is refused too, so this can't skip them).
+        if (err?.code !== "permission-denied") throw err;
+      }
+    }
     const prevRating = Number(localRatings[photoId]) || 0;
     if (prevRating === ratingValue) return;
     // Atomic increments, so two people rating at once can't overwrite each
@@ -2694,6 +4137,38 @@
       await updateDoc(docRef, update);
     } catch (err) {
       if (prevRating) localRatings[photoId] = prevRating;
+      else delete localRatings[photoId];
+      saveLocalRatings();
+      renderGallery();
+      throw err;
+    }
+  }
+
+  // Signed in: your score lives in birdPhotos/<id>/ratings/<your id>, written in
+  // the same batch as the photo's totals, so the database rules can check that
+  // each person counts once and the totals add up.
+  async function rateSignedIn(docRef, photoId, uid, ratingValue) {
+    const ratingRef = doc(db, "birdPhotos", photoId, "ratings", uid);
+    const mine = await getDoc(ratingRef);
+    const prevRating = mine.exists() ? Number(mine.data().score) || 0 : 0;
+    if (!prevRating && localRatings[photoId]) {
+      // Rated before ratings were tied to sign-in; changing it now would count twice.
+      showToast(`Your ${localRatings[photoId]}/10 from before is locked in.`);
+      return;
+    }
+    if (prevRating === ratingValue) return;
+    const batch = writeBatch(db);
+    batch.set(ratingRef, { score: ratingValue, updatedAt: serverTimestamp() });
+    batch.update(docRef, prevRating
+      ? { ratingTotal: increment(ratingValue - prevRating) }
+      : { ratingTotal: increment(ratingValue), ratingCount: increment(1) });
+    const before = localRatings[photoId];
+    localRatings[photoId] = ratingValue;
+    saveLocalRatings();
+    try {
+      await batch.commit();
+    } catch (err) {
+      if (before) localRatings[photoId] = before;
       else delete localRatings[photoId];
       saveLocalRatings();
       renderGallery();
@@ -2724,7 +4199,7 @@
         const text = (item.data.text || "").toString();
         const dt = item.data.createdAt && item.data.createdAt.toDate ? item.data.createdAt.toDate() : null;
         const stamp = dt ? toDDMMYY(dt) : "--/--/--";
-        const canDelete = item.data.deviceId && item.data.deviceId === deviceId;
+        const canDelete = canDeleteChirp(item.data);
         const el = document.createElement("div");
         el.className = "comment-item";
         el.innerHTML = `
@@ -2740,6 +4215,13 @@
       console.error("Comments listener error:", err);
       commentsList.innerHTML = `<div class="comment-empty">Can't load comments (Firestore permissions). Check Firestore Rules.</div>`;
     });
+  }
+
+  // Your own chirps, plus any chirp on your own post.
+  function canDeleteChirp(c) {
+    if (c.uid ? c.uid === currentUid && Boolean(currentUid) : c.deviceId === deviceId) return true;
+    const photo = currentPhotos.find((p) => p.id === commentsTargetPhotoId);
+    return Boolean(photo) && ownsPost(photo.data);
   }
 
   function closeCommentsModal() {
@@ -2758,9 +4240,13 @@
     commentSend.disabled = true;
     commentSend.textContent = "Posting…";
     try {
-      const commentsCol = collection(db, "birdPhotos", commentsTargetPhotoId, "comments");
-      await addDoc(commentsCol, { text, createdAt: serverTimestamp(), deviceId });
-      await updateDoc(doc(db, "birdPhotos", commentsTargetPhotoId), { commentCount: increment(1) });
+      const uid = await signedInUid();
+      const photoRef = doc(db, "birdPhotos", commentsTargetPhotoId);
+      const batch = writeBatch(db);
+      batch.set(doc(collection(photoRef, "comments")),
+        { text, createdAt: serverTimestamp(), ...(uid ? { uid } : { deviceId }) });
+      batch.update(photoRef, { commentCount: increment(1) });
+      await batch.commit();
       commentInput.value = "";
       commentInput.focus();
     } catch (err) {
@@ -2780,8 +4266,11 @@
     if (!commentId) return;
     if (!confirm("Delete this comment?")) return;
     try {
-      await deleteDoc(doc(db, "birdPhotos", commentsTargetPhotoId, "comments", commentId));
-      await updateDoc(doc(db, "birdPhotos", commentsTargetPhotoId), { commentCount: increment(-1) });
+      const photoRef = doc(db, "birdPhotos", commentsTargetPhotoId);
+      const batch = writeBatch(db);
+      batch.delete(doc(photoRef, "comments", commentId));
+      batch.update(photoRef, { commentCount: increment(-1) });
+      await batch.commit();
     } catch (err) {
       console.error(err);
       showToast("Could not delete Chirp. Check your connection or Firebase rules.", { error: true });
@@ -2827,15 +4316,13 @@
     }
   });
 
-  async function deleteCommentsForPhoto(photoId) {
+  // Chirps and ratings left behind once their post is gone.
+  async function deleteLeftovers(photoId, sub) {
     try {
-      const commentsCol = collection(db, "birdPhotos", photoId, "comments");
-      const snap = await getDocs(commentsCol);
-      const deletions = [];
-      snap.forEach((d) => deletions.push(deleteDoc(d.ref)));
-      await Promise.all(deletions);
+      const snap = await getDocs(collection(db, "birdPhotos", photoId, sub));
+      await Promise.all(snap.docs.map((d) => deleteDoc(d.ref)));
     } catch (e) {
-      console.error("Error deleting comments:", e);
+      console.error(`Error deleting ${sub}:`, e);
     }
   }
 
@@ -2844,15 +4331,18 @@
     const snap = await getDoc(docRef);
     if (!snap.exists()) return;
     const data = snap.data();
-    const storagePath = data.storagePath;
-    if (storagePath) {
-      try { await deleteObject(storageRef(storage, storagePath)); }
-      catch (e) { console.error("Error deleting file from storage:", e); }
-    }
-    await deleteCommentsForPhoto(photoId);
+    // The post goes first: that's the step the rules check you own. Its files,
+    // chirps and ratings are tidied up after.
+    await deleteDoc(docRef);
     delete localRatings[photoId];
     saveLocalRatings();
-    await deleteDoc(docRef);
+    for (const path of [data.storagePath, data.thumbPath]) {
+      if (!path) continue;
+      try { await deleteObject(storageRef(storage, path)); }
+      catch (e) { console.error("Error deleting file from storage:", e); }
+    }
+    await deleteLeftovers(photoId, "comments");
+    await deleteLeftovers(photoId, "ratings");
   }
 
   function openSpeciesOverlay(){
@@ -2945,28 +4435,13 @@
     return POINTS_BY_RARITY[rarity] ?? 1;
   }
 
-  function getTimeMsForDoc(d){
-    const dt = getCreatedDate(d);
-    return dt ? dt.getTime() : 0;
-  }
 
-  function buildFirstSeenMap(docs){
-    const first = new Map();
-    for (const { id, data } of docs){
-      const species = (data.birdName || "").trim();
-      if (!species) continue;
-      const ts = getTimeMsForDoc(data);
-      const curr = first.get(species);
-      if (!curr || ts < curr.ts || (ts === curr.ts && id < curr.id)) {
-        first.set(species, { ts, id });
-      }
-    }
-    return first;
-  }
-
+  // Points use the whole flock's history (who posted each species first, and
+  // which posts claimed a weekly bounty), even when ranking a subset of posts.
   function buildRankings(docs){
     const map = new Map();
-    const firstSeen = buildFirstSeenMap(docs);
+    const idx = flockIndex();
+    const bountyIds = bountyClaimIds(idx);
     for (const { id, data } of docs){
       const uploader = (data.uploadedBy || "").trim() || "Unknown";
       const species = (data.birdName || "").trim();
@@ -2975,8 +4450,8 @@
       const avgRating = ratingCount > 0 ? (ratingTotal / ratingCount) : 0;
       const mult = multiplierForSpecies(species);
       let repeatPenalty = 1;
-      const first = firstSeen.get(species);
-      if (first && first.id !== id) repeatPenalty = 0.5;
+      if (bountyIds.has(id)) repeatPenalty = 2;
+      else if (!isFirstOfSpecies(idx, id, species)) repeatPenalty = 0.5;
       const postPoints = avgRating * mult * repeatPenalty;
       const curr = map.get(uploader) || { uploads: 0, points: 0 };
       curr.uploads += 1;
@@ -3168,6 +4643,7 @@
     // focuses this window and tells it which birb to show.
     navigator.serviceWorker.addEventListener("message", (e) => {
       if (e.data && e.data.type === "hb-open-photo") focusPhoto(e.data.photoId);
+      if (e.data && e.data.type === "hb-open-feature") { pendingOpen = String(e.data.what || ""); handlePendingOpen(); }
     });
     if (navigator.serviceWorker.startMessages) navigator.serviceWorker.startMessages();
   }
@@ -3265,11 +4741,14 @@
   // Only include the name once it's known, so a page load that hasn't worked out
   // the name yet never wipes the one already saved on the token.
   function pushTokenProfile() {
-    return storedUploader ? { uploadedBy: storedUploader, uploaderKey: normalizeName(storedUploader) } : {};
+    return {
+      ...(storedUploader ? { uploadedBy: storedUploader, uploaderKey: normalizeName(storedUploader) } : {}),
+      ...(currentUid ? { uid: currentUid } : {})
+    };
   }
 
   async function syncPushTokenProfile() {
-    if (!pushToken || !storedUploader) return;
+    if (!pushToken || (!storedUploader && !currentUid)) return;
     await setDoc(doc(db, "fcmTokens", pushToken), { ...pushTokenProfile(), updatedAt: serverTimestamp() }, { merge: true });
   }
 
@@ -3314,18 +4793,18 @@
   // --- LITE LAYER: show a local notification for a new birb (called from the
   //     realtime listener). Only fires when the tab is hidden so we don't nag
   //     someone who's actively looking at the gallery. ---
-  async function maybeShowLocalBirbAlert(photoId, data) {
+  async function maybeShowLocalBirbAlert(photoId, data, isNewSpecies = false) {
     if (!("Notification" in window) || Notification.permission !== "granted") return;
     if (document.visibilityState === "visible") return; // they can already see it
     try {
       const reg = fcmSwReg || appShellReg || await navigator.serviceWorker.ready;
       const who = (data?.uploadedBy || "").trim();
       const what = (data?.birdName || "A new birb").trim();
-      reg.showNotification("New birb! 🦜", {
+      reg.showNotification(isNewSpecies ? "✨ New to the flock!" : "New birb! 🦜", {
         body: who ? `${who} added ${what}.` : `${what} was just added.`,
         icon: "icons/icon-192.png",
         badge: "icons/icon-192.png",
-        image: data?.imageUrl || undefined,
+        image: data?.thumbUrl || data?.imageUrl || undefined,
         tag: "birb-" + photoId,   // shared with push payload → no double alerts
         renotify: false,
         data: { url: "./?photo=" + encodeURIComponent(photoId), photoId }

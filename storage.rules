@@ -1,0 +1,29 @@
+rules_version = '2';
+
+// Hornithological Baes: Cloud Storage security rules.
+//
+// Photos are public to view. Uploads must come from a signed-in phone, be an
+// image under 15 MB, and be tagged with the uploader's ID, so only they can
+// delete it later.
+//
+// Deploy with:  firebase deploy --only storage
+
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /birdPhotos/{path=**} {
+      allow read: if true;
+
+      // New files only: a file can't be replaced once it's up.
+      allow create: if request.auth != null
+        && resource == null
+        && request.resource.size < 15 * 1024 * 1024
+        && request.resource.contentType.matches('image/.*')
+        && request.resource.metadata.ownerUid == request.auth.uid;
+
+      allow update: if false;
+
+      allow delete: if request.auth != null
+        && resource.metadata.ownerUid == request.auth.uid;
+    }
+  }
+}

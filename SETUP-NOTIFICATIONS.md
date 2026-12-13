@@ -101,16 +101,23 @@ cd path/to/Hornithological-Baes
 firebase deploy --only functions
 ```
 
-When it finishes you'll see **`notifyNewBirb`** and **`notifyRating`** listed
-as deployed. `notifyNewBirb` watches for new birbs and pushes to everyone who
-opted in; `notifyRating` pings the uploader whenever someone gives their birb a
-new rating.
+When it finishes you'll see **`notifyNewBirb`**, **`notifyRating`** and
+**`weeklyBounty`** listed as deployed. `notifyNewBirb` watches for new birbs
+and pushes to everyone who opted in (with a bigger "✨ New to the flock!" ping
+when it's a species nobody has posted before); `notifyRating` pings the
+uploader whenever someone gives their birb a new rating; `weeklyBounty` runs
+every Monday at 8am Adelaide time, locks in the week's bounty birb and tells
+everyone. (The first deploy of `weeklyBounty` may ask to enable Cloud
+Scheduler. Say yes; it's free at this size.)
 
 > 🔁 **Re-run `firebase deploy --only functions` whenever `functions/index.js`
 > changes.** Pushing to GitHub only updates the website; it doesn't update the
 > functions running in Firebase.
 
 ### Step 4 — Allow friends' devices to register (Firestore rule)
+
+> ✅ **Already covered if you've done Part D below.** The rules file in the
+> repo includes this. The manual rule here is only for before you lock down.
 
 The app saves each friend's notification token to a new `fcmTokens` collection.
 Add a rule so the browser is allowed to write there.
@@ -154,19 +161,99 @@ deployed and that your name in the app matches the name on your posts.
 
 ---
 
+## Part D — Lock down the database (do this once)
+
+Until now, anyone with the site's address could delete or edit any post. The
+repo now has proper security rules (`firestore.rules` and `storage.rules`).
+With them on:
+
+- only the person who posted a sighting can delete it (or the chirps on it);
+- each person counts once per photo when rating (they can still change it);
+- rating and chirp counts can't be bumped by hand;
+- push tokens can be saved but never read back.
+
+The app signs everyone in **anonymously and invisibly** to make this work.
+Nobody sees a login screen; each phone just gets a private ID. Do these in
+order:
+
+1. **Turn on anonymous sign-in.** Firebase console → **Authentication** →
+   **Get started** (if asked) → **Sign-in method** → **Anonymous** → Enable →
+   Save.
+2. **Deploy the website** (push to GitHub as usual).
+3. **Ask everyone to open the app once.** Each phone quietly links the posts it
+   made before this update to its new ID, so people can still delete their own
+   older posts. (Posts are linked by the phone, and the browser or installed
+   app on it, they were posted from. Any not
+   linked by **1 March 2027** can only be deleted from the Firebase console.)
+4. **Deploy the rules and functions:**
+
+   ```bash
+   firebase deploy --only firestore:rules,storage,functions
+   ```
+
+That's it. If step 1 is skipped the app keeps working as before, just without
+the protection, so there's no rush between steps 1–3.
+
+> 📝 Ratings given **before** this update can't be changed afterwards (the app
+> can't tell them apart from a new rating, so changing one would count you
+> twice). New ratings can be changed as often as you like.
+
+### Optional: gallery thumbnails for older posts
+
+New posts upload a small thumbnail alongside the full photo, so the gallery
+loads much faster. To make thumbnails for posts from before this update, each
+poster's phone does a few of its own in the background, but it needs to read
+the full photos back, which Cloud Storage blocks by default. Allow it once
+with the Google Cloud CLI:
+
+```bash
+gcloud storage buckets update gs://hornithological-baes.firebasestorage.app --cors-file=storage-cors.json
+```
+
+(`storage-cors.json` is in the repo. If your site isn't at
+`https://mattymattmattmatt.github.io`, change the address in that file
+first.) Skip this and older posts simply keep using the full photo.
+
+---
+
+## The flock: Birbdex, bounty, Birdle and Wrapped
+
+These live in the **The flock** card under "Add a sighting". Nothing to set up.
+
+- **📖 Birbdex**: every Australian species, with the flock's best photo of
+  each one you've snapped. Switch to **Mine** for your own collection. Tap a
+  missing one to hear its call.
+- **🎯 Weekly bounty**: each Monday a species the flock has posted before (but
+  not in the last three weeks) becomes the bounty. The first post of it that
+  week scores **double points** with no repeat penalty.
+- **🎧 Daily Birdle**: one bird call a day, the same for everyone. Pick the
+  bird from four of the flock's photos; fewer guesses is better. Scores show
+  up for the whole flock and there's a share button for the group chat.
+- **🎁 Birb Wrapped**: shows up in December and January. A story of your year
+  (rarest find, best shot, first finds, top spot, ranking) and a card to share.
+- **✨ New to the flock**: the first post of a species gets a tag for a week,
+  confetti for the poster, and a special push for everyone else.
+
+---
+
 ## How it all fits together
 
 - **`manifest.webmanifest`** — makes the app installable (icon, name, colors).
 - **`sw.js`** — the app-shell service worker: offline support + faster loads.
 - **`firebase-messaging-sw.js`** — receives push messages when the app is
   closed and shows the notification.
-- **`functions/index.js`** — two Cloud Functions:
+- **`firestore.rules`** / **`storage.rules`** — who can read and write what
+  (see Part D).
+- **`functions/index.js`** — three Cloud Functions:
   - `notifyNewBirb`: on every new birb, sends a push to all saved tokens
     except the uploader's (and prunes dead ones).
   - `notifyRating`: when a birb's rating count goes up, finds the uploader's
     devices (by the device they posted from, or by their name) and pushes the
     score they were given plus the new average. Changing an existing rating
     doesn't send an alert.
+  - `weeklyBounty`: Monday 8am, saves the week's bounty to `meta/` and pings
+    everyone. `functions/flock.js` holds the pick, which must match the copy in
+    `index.html`.
 - **`index.html`** — registers the service workers, shows the **🔔** button,
   saves each device's token (plus your name) to `fcmTokens`, and fires the
   instant *lite* alerts and the in-app rating toast.

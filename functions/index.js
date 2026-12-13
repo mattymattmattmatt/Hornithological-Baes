@@ -5,6 +5,8 @@
  *    alert to every device token saved in `fcmTokens` (except the uploader's).
  *  - notifyRating: when someone gives a photo a new rating, push the uploader
  *    the score they were given plus the new average.
+ *  - weeklyBounty: every Monday 8am (Adelaide), pick the week's bounty birb,
+ *    save it to meta/bounty-<monday> and tell everyone.
  *
  * Dead tokens are pruned automatically.
  *
@@ -12,9 +14,11 @@
  * (See SETUP-NOTIFICATIONS.md for the full walkthrough.)
  */
 const { onDocumentCreated, onDocumentUpdated } = require("firebase-functions/v2/firestore");
+const { onSchedule } = require("firebase-functions/v2/scheduler");
 const { initializeApp } = require("firebase-admin/app");
-const { getFirestore } = require("firebase-admin/firestore");
+const { getFirestore, FieldValue } = require("firebase-admin/firestore");
 const { getMessaging } = require("firebase-admin/messaging");
+const flock = require("./flock");
 
 initializeApp();
 
@@ -26,12 +30,7 @@ const DEAD_TOKEN_CODES = new Set([
   "messaging/invalid-registration-token"
 ]);
 
-// Mirrors normalizeName() in index.html so the same name typed on different
-// devices (or in Safari vs the installed app) still matches.
-function nameKey(s) {
-  return (s || "").toString().trim().toLowerCase()
-    .replace(/[’‘]/g, "'").replace(/[–—]/g, "-").replace(/\s+/g, " ");
-}
+const { nameKey } = flock;
 
 // Flatten one or more fcmTokens query snapshots into a de-duped token → docRef map.
 function collectTokens(snaps, skip = () => false) {
@@ -85,27 +84,42 @@ exports.notifyNewBirb = onDocumentCreated("birdPhotos/{photoId}", async (event) 
 
   // Don't ping the uploader about their own birb.
   const ownerDeviceId = photo.ownerDeviceId || "";
+  const ownerUid = photo.ownerUid || "";
   const ownerKey = nameKey(photo.uploadedBy);
   const refByToken = collectTokens([tokensSnap], (d) =>
     (ownerDeviceId && d.get("deviceId") === ownerDeviceId) ||
+    (ownerUid && d.get("uid") === ownerUid) ||
     (ownerKey && d.get("uploaderKey") === ownerKey)
   );
   if (!refByToken.size) return;
 
   const who = (photo.uploadedBy || "").toString().trim();
   const what = (photo.birdName || "A new birb").toString().trim();
-  const body = who ? `${who} added ${what}.` : `${what} was just added.`;
+  let title = "New birb! 🦜";
+  let body = who ? `${who} added ${what}.` : `${what} was just added.`;
+
+  // The flock's first ever post of this species gets a bigger moment.
+  const key = nameKey(photo.birdName);
+  if (key && key !== "unknown birb") {
+    const timeline = await flock.flockTimeline(getFirestore());
+    const at = timeline.findIndex((p) => p.id === photoId);
+    if (at >= 0 && !timeline.slice(0, at).some((p) => p.key === key)) {
+      const number = new Set(timeline.slice(0, at + 1).map((p) => p.key)).size;
+      title = "✨ New to the flock!";
+      body = `${who || "Someone"} found the flock's first ${what}: species #${number}.`;
+    }
+  }
 
   // Data-only payload: the service worker (firebase-messaging-sw.js) renders it,
   // so we fully control look + de-dupe tag. `tag` matches the in-app lite alert.
   const { sent, total, pruned } = await sendToTokens(refByToken, {
     data: {
-      title: "New birb! 🦜",
+      title,
       body,
       tag: "birb-" + photoId,
       url: "./?photo=" + encodeURIComponent(photoId),
       photoId,
-      image: (photo.imageUrl || "").toString()
+      image: (photo.thumbUrl || photo.imageUrl || "").toString()
     },
     webpush: {
       headers: { Urgency: "high", TTL: "86400" }
@@ -144,6 +158,9 @@ exports.notifyRating = onDocumentUpdated("birdPhotos/{photoId}", async (event) =
   if (after.ownerDeviceId) {
     lookups.push(db.collection("fcmTokens").where("deviceId", "==", after.ownerDeviceId).get());
   }
+  if (after.ownerUid) {
+    lookups.push(db.collection("fcmTokens").where("uid", "==", after.ownerUid).get());
+  }
   const ownerKey = nameKey(after.uploadedBy);
   if (ownerKey) {
     lookups.push(db.collection("fcmTokens").where("uploaderKey", "==", ownerKey).get());
@@ -171,10 +188,47 @@ exports.notifyRating = onDocumentUpdated("birdPhotos/{photoId}", async (event) =
       tag: `rating-${photoId}-${countAfter}`,
       url: "./?photo=" + encodeURIComponent(photoId),
       photoId,
-      image: (after.imageUrl || "").toString()
+      image: (after.thumbUrl || after.imageUrl || "").toString()
     },
     webpush: { headers: { Urgency: "high", TTL: "86400" } }
   });
 
   console.log(`Rating on ${photoId}: score=${score}, avg=${average}, delivered ${sent}/${total}, pruned ${pruned}.`);
+});
+
+// Every Monday at 8am Adelaide time: lock in this week's bounty birb and let
+// everyone know. The app works out the same pick on its own (see pickBounty in
+// index.html), so this mainly saves it for good and sends the ping.
+exports.weeklyBounty = onSchedule({ schedule: "0 8 * * 1", timeZone: flock.FLOCK_TZ }, async () => {
+  const db = getFirestore();
+  const monday = flock.mondayOf(flock.dayNumberOf(Date.now()));
+  const week = flock.dayKey(monday);
+  const ref = db.collection("meta").doc(`bounty-${week}`);
+
+  const existing = await ref.get();
+  let species = existing.exists ? existing.get("species") : null;
+  if (!species) {
+    const pick = flock.pickBounty(monday, await flock.flockTimeline(db));
+    if (!pick) {
+      console.log(`Week of ${week}: no species eligible for a bounty yet.`);
+      return;
+    }
+    species = pick.name;
+    await ref.set({ species, week, pickedAt: FieldValue.serverTimestamp() });
+  }
+
+  const tokensSnap = await db.collection("fcmTokens").get();
+  const refByToken = collectTokens([tokensSnap]);
+  if (!refByToken.size) return;
+  const { sent, total, pruned } = await sendToTokens(refByToken, {
+    data: {
+      title: "🎯 This week's bounty",
+      body: `First to post ${/^[aeiou]/i.test(species) ? "an" : "a"} ${species} by Sunday night scores double points.`,
+      tag: `bounty-${week}`,
+      url: "./?open=bounty",
+      open: "bounty"
+    },
+    webpush: { headers: { Urgency: "normal", TTL: "86400" } }
+  });
+  console.log(`Bounty for ${week}: ${species}. Delivered ${sent}/${total}, pruned ${pruned}.`);
 });

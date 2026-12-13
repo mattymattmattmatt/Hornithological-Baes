@@ -1,0 +1,211 @@
+rules_version = '2';
+
+// Hornithological Baes: Firestore security rules.
+//
+// Everyone using the app is signed in anonymously and invisibly, which gives each
+// phone a private ID (request.auth.uid). These rules use it so that:
+//   - only the person who posted a sighting can delete it;
+//   - each person counts once per photo when rating (changing your score is fine);
+//   - comment and rating counts can't be bumped by hand;
+//   - push tokens can be saved but never read back by other people.
+//
+// Deploy with:  firebase deploy --only firestore:rules
+// (See SETUP-NOTIFICATIONS.md, "Lock down the database".)
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isString(v, maxLen) {
+      return v is string && v.size() <= maxLen;
+    }
+
+    function photoPath(photoId) {
+      return /databases/$(database)/documents/birdPhotos/$(photoId);
+    }
+
+    match /birdPhotos/{photoId} {
+      allow read: if true;
+
+      allow create: if signedIn() && validNewPhoto(request.resource.data);
+
+      // Only the poster can delete.
+      allow delete: if signedIn() && resource.data.get('ownerUid', '') == request.auth.uid;
+
+      allow update: if signedIn() && (
+        ratingUpdate() || commentCountUpdate() || claimOldPost() || ownerAddsThumbnail()
+      );
+
+      function validNewPhoto(d) {
+        return d.keys().hasAll(['birdName', 'location', 'imageUrl', 'storagePath', 'createdAt',
+                                'ratingTotal', 'ratingCount', 'commentCount', 'ownerUid'])
+          && d.keys().hasOnly(['birdName', 'location', 'uploadedBy', 'imageUrl', 'storagePath',
+                               'thumbUrl', 'thumbPath', 'takenAt', 'createdAt', 'ratingTotal',
+                               'ratingCount', 'commentCount', 'ownerDeviceId', 'ownerUid'])
+          && d.ownerUid == request.auth.uid
+          && isString(d.birdName, 120) && d.birdName.size() > 0
+          && isString(d.location, 200) && d.location.size() > 0
+          && (d.get('uploadedBy', null) == null || isString(d.uploadedBy, 60))
+          && validFile(d.imageUrl, d.storagePath)
+          && (!('thumbUrl' in d) || validFile(d.thumbUrl, d.thumbPath))
+          && (!('takenAt' in d) || (d.takenAt is timestamp && d.takenAt <= request.time + duration.value(1, 'd')))
+          && (!('ownerDeviceId' in d) || isString(d.ownerDeviceId, 80))
+          && d.createdAt == request.time
+          && d.ratingTotal == 0 && d.ratingCount == 0 && d.commentCount == 0;
+      }
+
+      function validFile(url, path) {
+        return isString(url, 600) && url.matches('https://firebasestorage[.]googleapis[.]com/.*')
+          && isString(path, 200) && path.matches('birdPhotos/(thumbs/)?[A-Za-z0-9_.-]+');
+      }
+
+      function changed() {
+        return request.resource.data.diff(resource.data).affectedKeys();
+      }
+
+      // A new rating or a changed one. It must be written in the same batch as
+      // your ratings/{uid} doc, and the totals must move by exactly that score.
+      function ratingUpdate() {
+        let before = resource.data;
+        let after = request.resource.data;
+        let mine = /databases/$(database)/documents/birdPhotos/$(photoId)/ratings/$(request.auth.uid);
+        return changed().hasOnly(['ratingTotal', 'ratingCount'])
+          && before.get('ownerUid', '') != request.auth.uid
+          && existsAfter(mine)
+          && (
+            (!exists(mine)
+              && after.ratingCount == before.ratingCount + 1
+              && after.ratingTotal == before.ratingTotal + getAfter(mine).data.score)
+            ||
+            (exists(mine)
+              && after.ratingCount == before.ratingCount
+              && after.ratingTotal == before.ratingTotal - get(mine).data.score + getAfter(mine).data.score)
+          );
+      }
+
+      // Chirp count moves by one with each chirp added or removed.
+      function commentCountUpdate() {
+        let delta = request.resource.data.commentCount - resource.data.get('commentCount', 0);
+        return changed().hasOnly(['commentCount'])
+          && (delta == 1 || delta == -1)
+          && request.resource.data.commentCount >= 0;
+      }
+
+      // Posts from before sign-in existed only carry a device ID. The app links
+      // them to the poster's signed-in ID the first time they open it. This is
+      // open until 1 March 2027 to give everyone time to open the app.
+      function claimOldPost() {
+        return changed().hasOnly(['ownerUid'])
+          && !('ownerUid' in resource.data)
+          && request.resource.data.ownerUid == request.auth.uid
+          && request.time < timestamp.date(2027, 3, 1);
+      }
+
+      // The poster's phone can add a gallery thumbnail to an older post.
+      function ownerAddsThumbnail() {
+        return changed().hasOnly(['thumbUrl', 'thumbPath'])
+          && resource.data.get('ownerUid', '') == request.auth.uid
+          && !('thumbUrl' in resource.data)
+          && validFile(request.resource.data.thumbUrl, request.resource.data.thumbPath);
+      }
+
+      // One doc per person per photo, holding the score they gave.
+      match /ratings/{raterId} {
+        // Your own score is private to you. Leftovers of a deleted post can be
+        // listed so they can be tidied up.
+        allow read: if signedIn() && (request.auth.uid == raterId || !exists(photoPath(photoId)));
+
+        allow create: if signedIn() && request.auth.uid == raterId
+          && validRating(request.resource.data)
+          && get(photoPath(photoId)).data.get('ownerUid', '') != request.auth.uid
+          && getAfter(photoPath(photoId)).data.ratingCount == get(photoPath(photoId)).data.ratingCount + 1
+          && getAfter(photoPath(photoId)).data.ratingTotal
+               == get(photoPath(photoId)).data.ratingTotal + request.resource.data.score;
+
+        allow update: if signedIn() && request.auth.uid == raterId
+          && validRating(request.resource.data)
+          && getAfter(photoPath(photoId)).data.ratingCount == get(photoPath(photoId)).data.ratingCount
+          && getAfter(photoPath(photoId)).data.ratingTotal
+               == get(photoPath(photoId)).data.ratingTotal - resource.data.score + request.resource.data.score;
+
+        allow delete: if signedIn() && !exists(photoPath(photoId));
+
+        function validRating(d) {
+          return d.keys().hasOnly(['score', 'updatedAt'])
+            && d.score is int && d.score >= 1 && d.score <= 10
+            && d.updatedAt == request.time;
+        }
+      }
+
+      // Chirps.
+      match /comments/{commentId} {
+        allow read: if true;
+
+        allow create: if signedIn()
+          && request.resource.data.keys().hasOnly(['text', 'createdAt', 'uid'])
+          && request.resource.data.uid == request.auth.uid
+          && request.resource.data.text is string
+          && request.resource.data.text.size() > 0 && request.resource.data.text.size() <= 1000
+          && request.resource.data.createdAt == request.time
+          && getAfter(photoPath(photoId)).data.commentCount
+               == get(photoPath(photoId)).data.get('commentCount', 0) + 1;
+
+        // Your own chirps, or any chirp on your post. Once the post is gone,
+        // its leftover chirps can be tidied up.
+        allow delete: if signedIn() && (
+          !exists(photoPath(photoId))
+          || (
+            (resource.data.get('uid', '') == request.auth.uid
+              || get(photoPath(photoId)).data.get('ownerUid', '') == request.auth.uid)
+            && getAfter(photoPath(photoId)).data.commentCount
+                 == get(photoPath(photoId)).data.get('commentCount', 0) - 1
+          )
+        );
+      }
+    }
+
+    // Push notification tokens. The app saves its own; only the Cloud Functions
+    // (which bypass these rules) read them.
+    match /fcmTokens/{token} {
+      allow read, delete: if false;
+      allow create: if signedIn()
+        && request.resource.data.keys().hasOnly(tokenFields())
+        && validToken(request.resource.data);
+      allow update: if signedIn()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(tokenFields())
+        && validToken(request.resource.data);
+
+      function tokenFields() {
+        return ['token', 'deviceId', 'uid', 'uploadedBy', 'uploaderKey', 'userAgent', 'updatedAt'];
+      }
+
+      function validToken(d) {
+        return d.get('token', token) == token
+          && (!('uid' in d) || d.uid == request.auth.uid)
+          && (d.get('uploadedBy', null) == null || isString(d.uploadedBy, 60))
+          && (!('userAgent' in d) || isString(d.userAgent, 500));
+      }
+    }
+
+    // Written by the Cloud Functions only (e.g. this week's bounty bird).
+    match /meta/{docId} {
+      allow read: if true;
+      allow write: if false;
+    }
+
+    // Daily Birdle scores: one per person per puzzle, no changing it after.
+    match /birdle/{puzzle}/results/{playerId} {
+      allow read: if true;
+      allow create: if signedIn() && request.auth.uid == playerId
+        && request.resource.data.keys().hasOnly(['guesses', 'name', 'createdAt'])
+        && request.resource.data.guesses is int
+        && request.resource.data.guesses >= 1 && request.resource.data.guesses <= 4
+        && isString(request.resource.data.name, 60)
+        && request.resource.data.createdAt == request.time;
+      allow update, delete: if false;
+    }
+  }
+}
