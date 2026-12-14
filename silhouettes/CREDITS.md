@@ -83,6 +83,7 @@ Most silhouettes are traced from photos shared on [iNaturalist](https://www.inat
 | Black-faced Cormorant | [(c) Paul Fenwick, some rights reserved (CC BY-NC), uploaded by Paul Fenwick](https://www.inaturalist.org/photos/60524104) | CC BY-NC |
 | Black-faced Cuckoo-shrike | [(c) Chris Nash, some rights reserved (CC BY-NC), uploaded by Chris Nash](https://www.inaturalist.org/photos/1421190) | CC BY-NC |
 | Black-faced Monarch | [(c) Steve Murray, some rights reserved (CC BY-NC), uploaded by Steve Murray](https://www.inaturalist.org/photos/262468196) | CC BY-NC |
+| Black-faced Woodswallow | [(c) Karen, some rights reserved (CC BY-NC), uploaded by Karen](https://www.inaturalist.org/photos/43699419) | CC BY-NC |
 | Black-fronted Dotterel | [(c) Amaya M., some rights reserved (CC BY-NC), uploaded by Amaya M.](https://www.inaturalist.org/photos/198318695) | CC BY-NC |
 | Black-headed Honeyeater | [(c) Mitch Rose, some rights reserved (CC BY-NC), uploaded by Mitch Rose](https://www.inaturalist.org/photos/463246054) | CC BY-NC |
 | Black-necked Stork | [(c) Nicole Brooker, some rights reserved (CC BY-NC), uploaded by Nicole Brooker](https://www.inaturalist.org/photos/350626336) | CC BY-NC |
@@ -284,6 +285,7 @@ Most silhouettes are traced from photos shared on [iNaturalist](https://www.inat
 | Little Raven | [(c) 何秋, some rights reserved (CC BY-NC), uploaded by 何秋](https://www.inaturalist.org/photos/451993128) | CC BY-NC |
 | Little Ringed Plover | [(c) xulescu_g, some rights reserved (CC BY-SA), uploaded by xulescu_g](https://www.inaturalist.org/photos/70651798) | CC BY-SA |
 | Little Wattlebird | [(c) Benjamin Schwartz, some rights reserved (CC BY-NC), uploaded by Benjamin Schwartz](https://www.inaturalist.org/photos/315713757) | CC BY-NC |
+| Little Woodswallow | [(c) Tom Tarrant, some rights reserved (CC BY-NC-SA)](https://www.inaturalist.org/photos/90560) | CC BY-NC-SA |
 | Long-billed Corella | [(c) wingspanner, some rights reserved (CC BY-NC), uploaded by wingspanner](https://www.inaturalist.org/photos/160560221) | CC BY-NC |
 | Long-billed Dowitcher | [(c) Wendy Feltham, some rights reserved (CC BY-NC), uploaded by Wendy Feltham](https://www.inaturalist.org/photos/412478087) | CC BY-NC |
 | Long-tailed Finch | [(c) Frédéric Desmoulins, some rights reserved (CC BY-NC), uploaded by Frédéric Desmoulins](https://www.inaturalist.org/photos/48339247) | CC BY-NC |
@@ -303,6 +305,7 @@ Most silhouettes are traced from photos shared on [iNaturalist](https://www.inat
 | Masked Booby | [(c) José Antonio Linage Espinosa, some rights reserved (CC BY-NC), uploaded by José Antonio Linage Espinosa](https://www.inaturalist.org/photos/4349523) | CC BY-NC |
 | Masked Finch | [(c) Tan Kok Hui, some rights reserved (CC BY-NC), uploaded by Tan Kok Hui](https://www.inaturalist.org/photos/10152347) | CC BY-NC |
 | Masked Lapwing | [no rights reserved, uploaded by Philipp Hoenle](https://www.inaturalist.org/photos/332871757) | CC0 |
+| Masked Woodswallow | [(c) Nik Borrow, some rights reserved (CC BY-NC)](https://www.inaturalist.org/photos/13797444) | CC BY-NC |
 | Matsudaira's Storm-Petrel | [(c) Jacob Crisp, some rights reserved (CC BY-NC), uploaded by Jacob Crisp](https://www.inaturalist.org/photos/654732421) | CC BY-NC |
 | Mistletoebird | [(c) anthonypaul, some rights reserved (CC BY-NC), uploaded by anthonypaul](https://www.inaturalist.org/photos/97069551) | CC BY-NC |
 | Mossy-nest Swiftlet | [(c) leahbergman, some rights reserved (CC BY-NC)](https://www.inaturalist.org/photos/509475558) | CC BY-NC |
@@ -538,8 +541,10 @@ Most silhouettes are traced from photos shared on [iNaturalist](https://www.inat
 | White-backed Swallow | [(c) Darcy Whittaker, some rights reserved (CC BY-NC), uploaded by Darcy Whittaker](https://www.inaturalist.org/photos/362200591) | CC BY-NC |
 | White-bellied Sea Eagle | [(c) Allan Lugg, some rights reserved (CC BY-NC), uploaded by Allan Lugg](https://www.inaturalist.org/photos/60297171) | CC BY-NC |
 | White-bellied Storm-Petrel | [(c) Marie Tarrant,  זכויות יוצרים חלקיות (CC BY-NC), הועלה על ידי Marie Tarrant](https://www.inaturalist.org/photos/177089890) | CC BY-NC |
+| White-breasted Woodswallow | [(c) juju98, some rights reserved (CC BY-NC), uploaded by juju98](https://www.inaturalist.org/photos/187809631) | CC BY-NC |
 | White-browed Crake | [(c) Yovie Jehabut, some rights reserved (CC BY-NC), uploaded by Yovie Jehabut](https://www.inaturalist.org/photos/28900723) | CC BY-NC |
 | White-browed Treecreeper | [(c) Tom Tarrant, some rights reserved (CC BY-NC)](https://www.inaturalist.org/photos/565425) | CC BY-NC |
+| White-browed Woodswallow | [(c) sarah macdonald, some rights reserved (CC BY-NC), uploaded by sarah macdonald](https://www.inaturalist.org/photos/105017092) | CC BY-NC |
 | White-capped Albatross | [(c) cliffdorse, some rights reserved (CC BY-NC), uploaded by cliffdorse](https://www.inaturalist.org/photos/165371719) | CC BY-NC |
 | White-cheeked Honeyeater | [(c) lancelot239, some rights reserved (CC BY-NC), uploaded by lancelot239](https://www.inaturalist.org/photos/366406044) | CC BY-NC |
 | White-eared Honeyeater | [(c) Paul George, some rights reserved (CC BY-NC-SA), uploaded by Paul George](https://www.inaturalist.org/photos/32510906) | CC BY-NC-SA |
