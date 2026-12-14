@@ -454,7 +454,7 @@
     .bounty-photo{appearance:none;padding:0;position:relative;width:84px;height:84px;border-radius:14px;overflow:hidden;border:1px solid var(--border-subtle);flex:none;background:var(--bg-panel);cursor:pointer}
     .bounty-photo img{width:100%;height:100%;object-fit:cover;display:block}
     .bounty-photo.is-mystery{cursor:default;border-style:dashed;background:transparent}
-    .bounty-photo.is-mystery .mystery-sil{opacity:.3}
+    .bounty-photo.is-mystery .mystery-sil{opacity:.3;top:10%;left:10%;width:80%;height:80%;object-fit:contain}
     .bounty-in{font-size:.8rem;color:var(--text-muted);align-self:center}
     .bounty-draft{display:flex;gap:12px;align-items:flex-start;margin-top:12px;padding:10px;border-radius:14px;border:1px solid var(--border-subtle);background:var(--bg-panel)}
     .bounty-draft img{width:96px;height:96px;border-radius:10px;object-fit:cover;flex:none}
@@ -472,6 +472,12 @@
     .bounty-status{font-size:.8rem;color:var(--text-muted);margin-top:3px}
     .bounty-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
     .bounty-rule{font-size:.8rem;color:var(--text-muted);margin:12px 0 0;line-height:1.5}
+    .bounty-facts{margin-top:12px;padding:10px 12px;border-radius:14px;border:1px solid var(--border-subtle);background:var(--bg-panel);font-size:.82rem;line-height:1.5;color:var(--text-main);display:flex;flex-direction:column;gap:6px}
+    .bounty-facts p{margin:0}
+    .bounty-facts strong{color:var(--accent)}
+    .bounty-tally{display:flex;flex-wrap:wrap;gap:6px}
+    .bounty-tally span{font-size:.75rem;padding:3px 9px;border-radius:999px;border:1px solid var(--border-subtle);background:var(--bg-panel);color:var(--text-main)}
+    .bounty-past-list{display:flex;flex-direction:column;gap:6px;max-height:240px;overflow-y:auto}
     .bounty-history{margin-top:12px;display:flex;flex-direction:column;gap:6px}
     .bounty-history h4{margin:0 0 2px;font-size:.72rem;text-transform:uppercase;letter-spacing:.14em;color:var(--text-muted);font-weight:600}
     .bounty-past{appearance:none;font:inherit;text-align:left;width:100%;display:flex;justify-content:space-between;gap:10px;font-size:.8rem;padding:7px 11px;border-radius:12px;border:1px solid var(--border-subtle);background:var(--bg-panel);color:var(--text-main)}
@@ -1466,6 +1472,45 @@
   const BOUNTY_POINTS = 10;
   // The "very common" species in species-au.json that iNaturalist users have
   // recorded at least 300 times within 30 km of Adelaide.
+  // A fun fact and where to look around Adelaide, for each bounty bird.
+  const BOUNTY_FACTS = {
+    "Australasian Grebe": ["Grebes carry their striped chicks on their backs, and dive instead of flying when they're startled.", "Quiet ponds and wetlands like Laratinga at Mount Barker, Greenfields Wetlands and the Torrens Lake."],
+    "Australian Magpie": ["Magpies remember individual human faces for years, so being nice to your local one pays off.", "Any park, oval or footy field. Look on the grass, where they hunt for grubs."],
+    "Australian Magpie-Lark": ["Pairs sing a duet so tightly timed it sounds like one bird. That's where the name 'peewee' comes from.", "Ovals, roadsides and the edges of creeks and ponds. They build mud-bowl nests on branches over water."],
+    "Australian Pelican": ["A pelican's bill can hold up to 13 litres of water, more than its stomach does.", "West Lakes, the Torrens Lake, Glenelg's Patawalonga, and the jetties at Henley and Semaphore."],
+    "Australian Wood Duck": ["Wood ducks nest in tree hollows, and their ducklings jump out to the ground the day after they hatch.", "Grazing on the grass at golf courses, sports ovals and big lawns near water."],
+    "Black Swan": ["Black Swans have white flight feathers you only see when they take off.", "Torrens Lake, West Lakes, Glenelg's Patawalonga and the Barker Inlet wetlands."],
+    "Common Starling": ["Starlings are expert mimics and can copy car alarms, phones and other birds.", "Suburban lawns and rooftops, and big noisy evening roosts in CBD trees."],
+    "Crested Pigeon": ["Their wings whistle on take-off, an alarm call made by special feathers rather than the voice.", "On the ground in almost any suburb: nature strips, parks and backyards."],
+    "Crimson Rosella": ["The Adelaide Hills has its own form, the 'Adelaide Rosella', in orange, red and yellow instead of crimson.", "The Hills: Belair National Park, Cleland and Morialta. Also leafy eastern suburbs."],
+    "Dusky Moorhen": ["Moorhens often nest in groups where several birds raise the chicks together.", "Reedy edges of the Torrens, Botanic Park ponds and suburban wetlands."],
+    "Eastern Rosella": ["Eastern Rosellas feed on the ground on grass seeds, and have a cheerful, piping whistle.", "Parks and gardens in the eastern and northern suburbs, and Hills paddocks with tall gums."],
+    "Eurasian Blackbird": ["Only the male is black with an orange bill. Females are brown.", "Backyards and shady gardens all over Adelaide, especially at dawn and dusk."],
+    "Eurasian Coot": ["Coots don't have webbed feet. Each toe has its own flappy lobes for paddling.", "Almost any wetland or lake: Torrens Lake, West Lakes, Laratinga and Greenfields."],
+    "Galah": ["Galahs pair for life, and young ones form gangs called crèches.", "Ovals, school grounds and nature strips across the suburbs, usually in noisy flocks."],
+    "Grey Currawong": ["Its loud, ringing 'chling-chling' call is one of the classic sounds of the Adelaide Hills.", "The Hills and foothill gullies: Belair, Morialta, Black Hill and Cleland."],
+    "Grey Teal": ["Grey Teal fly hundreds of kilometres overnight to new wetlands after rain.", "Almost any wetland: Greenfields, Barker Inlet, Laratinga and the Torrens Lake."],
+    "House Sparrow": ["Sparrows love dust baths. They flutter in dry dirt to keep their feathers clean.", "Cafés, shopping centres and the Central Market area, wherever there are crumbs."],
+    "Laughing Kookaburra": ["Their laugh is a territory call, and families often laugh together as a chorus.", "Belair, Morialta and Hills gullies, plus big gum trees in leafy eastern suburbs."],
+    "Little Corella": ["Corellas strip bark and leaves just for fun, which is why some ovals have bare trees.", "Big flocks in the northern and western suburbs, and parks along the Torrens."],
+    "Little Wattlebird": ["Despite the name, Little Wattlebirds have no wattles at all.", "Gardens with grevilleas and bottlebrush, all over the suburbs and the coast."],
+    "Masked Lapwing": ["Lapwings have a sharp yellow spur on each wing, which they flash at anything near their nest.", "Ovals, school fields, nature strips and roundabouts. Spring nests are often on bare ground."],
+    "New Holland Honeyeater": ["They can visit hundreds of flowers an hour, and they pollinate many native plants.", "Gardens with flowering natives, the Botanic Garden and coastal scrub at Brighton and Semaphore."],
+    "Noisy Miner": ["Miners gang up to chase other birds out of their patch.", "Pretty much every suburban street with gum trees."],
+    "Pacific Black Duck": ["Look for the flash of green on the wing, called the speculum, when it flies.", "Any pond, creek or lake: Torrens Lake, Botanic Park and suburban wetlands."],
+    "Rainbow Lorikeet": ["They have brush-tipped tongues for lapping up nectar and pollen.", "Flowering gums anywhere. Listen for the screeching flocks at dusk in the CBD and suburbs."],
+    "Red Wattlebird": ["The red 'wattles' are fleshy flaps of skin hanging from its cheeks.", "Flowering gums and grevilleas in suburban gardens. They're loud, so you'll hear them first."],
+    "Rock Pigeon": ["Pigeons can find their way home from hundreds of kilometres away.", "City squares, train stations, jetties and under bridges."],
+    "Silver Gull": ["Adult gulls have red legs and bills. Young ones have brown speckles and dark bills.", "Any beach, jetty or fish-and-chip shop. Glenelg and Henley are guaranteed."],
+    "Silvereye": ["Some Tasmanian Silvereyes migrate across Bass Strait each winter.", "Gardens, hedges and fruit trees, moving in small flocks through the shrubs."],
+    "Sulphur-crested Cockatoo": ["Cockatoos in Sydney have learnt to open wheelie bins, and they teach each other how.", "River red gums along the Torrens and the Hills. Listen for the screech."],
+    "Superb Fairywren": ["Males turn bright blue in breeding season, then go brown again in autumn.", "Low shrubs in parks and gardens: the Torrens Linear Park, Botanic Garden and Belair."],
+    "Welcome Swallow": ["Swallows catch every meal on the wing and build mud-cup nests under eaves and jetties.", "Over ovals and water, and nesting under jetties, bridges and verandahs."],
+    "White-faced Heron": ["Herons stir up the mud with one foot to flush out prey.", "Shallow water and wet lawns: Torrens Lake, beaches at low tide and sprinkler-soaked ovals."],
+    "White-plumed Honeyeater": ["They're early risers, often the first bird singing before dawn.", "River red gums along the Torrens Linear Park and creeks across the plains."],
+    "Willie Wagtail": ["Willie Wagtails fearlessly chase hawks, ravens and even dogs away from their nest.", "Ovals, parks and backyards, wagging their tails as they hunt insects on the grass."],
+    "Yellow-faced Honeyeater": ["Flocks of thousands migrate along the east coast each autumn.", "Hills woodland like Belair and Cleland, and leafy foothill gardens."]
+  };
   // Keep in step with BOUNTY_BIRDS in functions/flock.js.
   const BOUNTY_BIRDS = [
     "Australasian Grebe", "Australian Magpie", "Australian Magpie-Lark", "Australian Pelican",
@@ -1899,7 +1944,9 @@
           </div>`).join("")}
         </div>
       </div>` : "";
-    const past = weeks.filter((w) => w.monday !== b.monday).slice(-5).reverse();
+    const past = weeks.filter((w) => w.monday !== b.monday).reverse();
+    const fact = BOUNTY_FACTS[b.name] || null;
+    const tally = [...bountyWins()].sort((x, y) => y[1] - x[1] || x[0].localeCompare(y[0]));
     bountyBody.innerHTML = `
       <div class="bounty-hero">
         ${art}
@@ -1915,10 +1962,12 @@
       </div>
       ${draft}
       ${entries}
-      <p class="bounty-rule">First to add a photo of this week's bounty birb wins <strong>+${BOUNTY_POINTS} points</strong>. Bounty photos stay here, not on the post wall. A new bounty drops every Monday, always a very common bird around Adelaide.</p>
-      ${past.length ? `<div class="bounty-history"><h4>Past bounties</h4>${past.map((w) => w.claim ? `
+      ${fact ? `<div class="bounty-facts"><p><strong>Did you know?</strong> ${escapeHtml(fact[0])}</p><p><strong>Where to look:</strong> ${escapeHtml(fact[1])}</p></div>` : ""}
+      <p class="bounty-rule">First photo of the week wins <strong>+${BOUNTY_POINTS} points</strong>.</p>
+      ${tally.length ? `<div class="bounty-history"><h4>Bounty winners</h4><div class="bounty-tally">${tally.map(([who, n]) => `<span>${n === 1 ? "🎯" : "🏆"} ${escapeHtml(who)} × ${n}</span>`).join("")}</div></div>` : ""}
+      ${past.length ? `<div class="bounty-history"><h4>Past bounties</h4><div class="bounty-past-list">${past.map((w) => w.claim ? `
         <button type="button" class="bounty-past" data-full="${escapeHtml(w.claim.data.imageUrl || "")}"><span>${escapeHtml(w.name)}</span><span>${escapeHtml(entryName(w.claim))} ✓ · ${escapeHtml(shortDate(w.start))}</span></button>` : `
-        <div class="bounty-past"><span>${escapeHtml(w.name)}</span><span>Unclaimed · ${escapeHtml(shortDate(w.start))}</span></div>`).join("")}</div>` : ""}`;
+        <div class="bounty-past"><span>${escapeHtml(w.name)}</span><span>Unclaimed · ${escapeHtml(shortDate(w.start))}</span></div>`).join("")}</div></div>` : ""}`;
   }
   function clearBountyDraft() {
     if (bountyDraft) URL.revokeObjectURL(bountyDraft.url);
