@@ -46,6 +46,8 @@ def get(url, binary=False, tries=3):
         if wait > 0: time.sleep(wait)
         _last[0] = time.time()
         try:
+            # Some xeno-canto file names have non-ASCII characters (e.g. Swedish bird names).
+            url = urllib.parse.quote(url, safe=":/?&=%#+,;@~")
             req = urllib.request.Request(url, headers={"User-Agent": UA})
             with urllib.request.urlopen(req, timeout=60) as r:
                 data = r.read()
@@ -136,7 +138,8 @@ class Ear:
         self.nonbird = np.array([l.split("_")[0] == l.split("_", 1)[1] for l in self.labels])
 
     def index(self, name, sci):
-        return self.by_sci.get(norm(sci), self.by_com.get(norm(name)))
+        # Common name first: scientific names in our list can be out of date.
+        return self.by_com.get(norm(name), self.by_sci.get(norm(sci)))
 
     def windows(self, audio):
         n, h = int(WIN * SR), int(HOP * SR)
@@ -194,9 +197,36 @@ def bad(r):
         return r["own"] < 0.15 or (r["own"] < 0.05 and r["bird"] >= 0.5)
     return r["bird"] < 0.15
 
+def current_names(name, sci):
+    """The scientific name(s) to search under. iNaturalist's match for the common name wins:
+    birds get moved and split (Rainbow Lorikeet was Trichoglossus haematodus, which now means
+    the Coconut Lorikeet; Yellow-tailed Black-Cockatoo is now Zanda funerea)."""
+    def lookup(q):
+        try:
+            j = json.loads(get("https://api.inaturalist.org/v1/taxa?" + urllib.parse.urlencode(
+                {"q": q, "taxon_id": 3, "rank": "species", "per_page": 10})))
+        except Exception:
+            return None
+        for r in j.get("results", []):
+            if norm(q) in (norm(r.get("matched_term")), norm(r.get("name")), norm(r.get("preferred_common_name"))):
+                return r["name"]
+    by_name = lookup(name)
+    if by_name: return [by_name]
+    names = [sci]
+    alt = lookup(sci)
+    if alt and alt != sci: names.append(alt)
+    return names
+
 def pick(ear, name, sci, current_score, others=()):
-    target = ear.index(name, sci)
-    cands = rank(xc_candidates(sci) + inat_candidates(sci))[:MAX_CANDIDATES]
+    alts = current_names(name, sci)
+    target = ear.index(name, alts[0])
+    cands, seen = [], set()
+    for alt in alts:
+        if target is None: target = ear.index(name, alt)
+        for c in xc_candidates(alt) + inat_candidates(alt):
+            key = (c["src"], c.get("xc") or c.get("sid"))
+            if key not in seen: seen.add(key); cands.append(c)
+    cands = rank(cands)[:MAX_CANDIDATES]
     best = None
     os.makedirs(WORK, exist_ok=True)
     for rec in cands:

@@ -14,5 +14,219 @@
     "73c13846 gannet hidden in foliage",
     "60e733af gannet colony blob"
   ],
-  "generic": "d42be981"
+  "generic": "d42be981",
+  "photoSkip": {
+    "Apostlebird": [
+      54692600
+    ],
+    "Australasian Swamphen": [
+      57335823,
+      401609323
+    ],
+    "Australian Koel": [
+      166363171
+    ],
+    "Australian Masked Owl": [
+      91385183
+    ],
+    "Black-banded Fruit-Dove": [
+      457677441
+    ],
+    "Black-breasted Buttonquail": [
+      131811783
+    ],
+    "Black-chinned Honeyeater": [
+      300240947
+    ],
+    "Australian Bustard": [
+      105669156
+    ],
+    "Chestnut Munia": [
+      313615542
+    ],
+    "Christmas Island Swiftlet": [
+      366306794
+    ],
+    "Crimson Finch": [
+      268087360
+    ],
+    "Canary White-eye": [
+      264041729
+    ],
+    "Fawn-breasted Bowerbird": [
+      3052931
+    ],
+    "Gilbert's Honeyeater": [
+      71910721
+    ],
+    "Glossy Black-Cockatoo": [
+      157561221,
+      187218270,
+      67035489
+    ],
+    "Great Frigatebird": [
+      312264327
+    ],
+    "Greater Bluebonnet": [
+      133009
+    ],
+    "Grey Grasswren": [
+      5078933
+    ],
+    "Grey Nightjar": [
+      113868924
+    ],
+    "Ground Parrot": [
+      165072133,
+      100618718
+    ],
+    "Indian Peafowl": [
+      407381945
+    ],
+    "Inland Dotterel": [
+      423273487,
+      624813904
+    ],
+    "Horsfield's Bronze-Cuckoo": [
+      177316964
+    ],
+    "Little Penguin": [
+      120749348,
+      85489364,
+      64676218
+    ],
+    "Little Buttonquail": [
+      466906478,
+      40860983,
+      40368803
+    ],
+    "Green-backed Honeyeater": [
+      210271252
+    ],
+    "Large-tailed Nightjar": [
+      472867542
+    ],
+    "Mangrove Fantail": [
+      72039
+    ],
+    "Lovely Fairywren": [
+      56066490
+    ],
+    "New Zealand Pigeon": [
+      25736368
+    ],
+    "Night Parrot": [
+      616046530,
+      106799811
+    ],
+    "New Holland Honeyeater": [
+      240743179
+    ],
+    "Naretha Bluebonnet": [
+      133009
+    ],
+    "Pacific Koel": [
+      166363171
+    ],
+    "Paradise Shelduck": [
+      64577306
+    ],
+    "Papuan Frogmouth": [
+      55930541
+    ],
+    "Pied Stilt": [
+      152322352
+    ],
+    "Princess Parrot": [
+      260670801
+    ],
+    "Ornate Sunbird": [
+      285191967,
+      23495212,
+      121248932
+    ],
+    "Pale-headed Rosella": [
+      71282187
+    ],
+    "Purple-backed Fairywren": [
+      576676925
+    ],
+    "Red-backed Fairywren": [
+      334894530
+    ],
+    "Red-capped Parrot": [
+      5650240,
+      86033237
+    ],
+    "Red-cheeked Parrot": [
+      360987940
+    ],
+    "Red-chested Buttonquail": [
+      423273444
+    ],
+    "Red-winged Parrot": [
+      159014131
+    ],
+    "Silvereye": [
+      309196442
+    ],
+    "Southern Royal Albatross": [
+      117409640,
+      117409627
+    ],
+    "Splendid Fairywren": [
+      210299638,
+      410965826
+    ],
+    "Southern Emuwren": [
+      27281145
+    ],
+    "Rufous-banded Honeyeater": [
+      257678602
+    ],
+    "Rufous-crowned Emuwren": [
+      108959005,
+      161388761
+    ],
+    "Tasmanian Nativehen": [
+      11343085
+    ],
+    "Spotted Nightjar": [
+      262719937
+    ],
+    "Spotted Shag": [
+      539326341,
+      158587112,
+      161621188
+    ],
+    "Stubble Quail": [
+      257549805,
+      149988408
+    ],
+    "Superb Parrot": [
+      112430365
+    ],
+    "Striped Honeyeater": [
+      143266539
+    ],
+    "White-throated Grasswren": [
+      425821786
+    ],
+    "Yellow-tufted Honeyeater": [
+      375990818
+    ],
+    "Varied Honeyeater": [
+      563482266
+    ],
+    "Purple-crowned Fairywren": [
+      394079006
+    ],
+    "Mallee Emuwren": [
+      231810976
+    ],
+    "Newell's Shearwater": [
+      551164126,
+      738112802
+    ]
+  }
 }

@@ -57,7 +57,17 @@ def taxon_photos(name, sci):
                        or norm(r.get("preferred_common_name")) == norm(q))), None)
         if t:
             full = get(f"https://api.inaturalist.org/v1/taxa/{t['id']}")["results"][0]
-            return [p["photo"] for p in full.get("taxon_photos", []) if (p["photo"].get("license_code") or "") in OK]
+            photos = [p["photo"] for p in full.get("taxon_photos", []) if (p["photo"].get("license_code") or "") in OK]
+            # Then ordinary research-grade sightings, for birds with few curated photos.
+            obs = get("https://api.inaturalist.org/v1/observations?" + urllib.parse.urlencode({
+                "taxon_id": t["id"], "quality_grade": "research", "photo_license": ",".join(OK),
+                "order_by": "votes", "per_page": 20}))
+            seen = {p["id"] for p in photos}
+            for o in obs.get("results", []):
+                for p in (o.get("photos") or [])[:1]:
+                    if (p.get("license_code") or "") in OK and p["id"] not in seen:
+                        seen.add(p["id"]); photos.append(p)
+            return photos
     return []
 
 def cut(session, img):
@@ -126,7 +136,7 @@ def main():
         except Exception as e:
             print(f"[{k}/{len(species)}] {name}: lookup failed ({e})", flush=True); continue
         why = []
-        for p in photos[:8]:
+        for p in photos[:16]:
             if p["id"] in skip.get(name, set()): continue
             try:
                 img = Image.open(io.BytesIO(get(p["url"].replace("square", "medium"), binary=True))).convert("RGB")
@@ -139,6 +149,9 @@ def main():
             print(f"[{k}/{len(species)}] {name}: photo {p['id']} ({OK[p['license_code']]})", flush=True)
             break
         else:
+            if name in redo and name in picks:
+                # The old cut-out was rejected and nothing better turned up: use the generic bird.
+                picks.pop(name); manifest["files"][name] = manifest["generic"]
             print(f"[{k}/{len(species)}] {name}: kept the shared shape ({len(photos)} photos; {', '.join(why[:4]) or 'none usable'})", flush=True)
         json.dump(dict(sorted(picks.items())), open(PICKS, "w"), indent=1, ensure_ascii=False)
 

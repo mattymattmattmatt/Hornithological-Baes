@@ -5,82 +5,81 @@ Thank you to the recordists below. Each clip is shared under the same licence as
 
 | Species | Recording | Recordist | Licence |
 | --- | --- | --- | --- |
-| Albert's Lyrebird | [XC510779](https://xeno-canto.org/510779) | Geoffrey Monchaux | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Amur Falcon | [XC454218](https://xeno-canto.org/454218) | Tony Archer | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Albert's Lyrebird | [XC573817](https://xeno-canto.org/573817) | Mike FitzGerald | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Amur Falcon | [XC326869](https://xeno-canto.org/326869) | Tom Wulf | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Antarctic Petrel | [XC305318](https://xeno-canto.org/305318) | Stein Ø. Nilsen | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Antarctic Prion | [XC590320](https://xeno-canto.org/590320) | cgemard | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Antarctic Prion | [XC622658](https://xeno-canto.org/622658) | Hichem MACHOUK | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Apostlebird | [XC605902](https://xeno-canto.org/605902) | Liam Manderson | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Arafura Fantail | [XC1170087](https://xeno-canto.org/1170087) | Richard White | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Arafura Shrikethrush | [XC826046](https://xeno-canto.org/826046) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Arafura Shrikethrush | [XC118399](https://xeno-canto.org/118399) | Niels Poul Dreyer | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
 | Arctic Tern | [XC965970](https://xeno-canto.org/965970) | Catalin Ionescu | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Arctic Warbler | [XC1011604](https://xeno-canto.org/1011604) | Marcus Östman | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Ashy-bellied White-eye | [XC292546](https://xeno-canto.org/292546) | Mike Nelson | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Asian Brown Flycatcher | [XC1070121](https://xeno-canto.org/1070121) | JJSUN | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Asian Dowitcher | [XC806613](https://xeno-canto.org/806613) | Sébastien Provost - Birding Mont-Saint-Michel | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Ashy-bellied White-eye | [XC204975](https://xeno-canto.org/204975) | Mike Nelson | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Asian Brown Flycatcher | [XC1070119](https://xeno-canto.org/1070119) | Albert Noorlander | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Asian Dowitcher | [XC349045](https://xeno-canto.org/349045) | funkerhunter | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Asian Emerald Dove | [XC692667](https://xeno-canto.org/692667) | 蔡明剛 | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Asian House-Martin | [XC486358](https://xeno-canto.org/486358) | Stanislas Wroza | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Asian Koel | [XC508693](https://xeno-canto.org/508693) | Tom Tarrant | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Asian House-Martin | [XC19567](https://xeno-canto.org/19567) | David Farrow | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
+| Asian Koel | [XC1069345](https://xeno-canto.org/1069345) | David Darrell-Lambert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Asian Stubtail | [XC767596](https://xeno-canto.org/767596) | Dave Guo | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Australasian Bittern | [XC165265](https://xeno-canto.org/165265) | John Graff | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
-| Australasian Fairy Tern | [XC326397](https://xeno-canto.org/326397) | Pieter de Groot Boersma | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Australasian Fairy Tern | [XC609299](https://xeno-canto.org/609299) | Drew Davison | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Australasian Gannet | [XC112823](https://xeno-canto.org/112823) | Chris Benesh | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
 | Australasian Grebe | [XC370757](https://xeno-canto.org/370757) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Australasian Shoveler | [XC900469](https://xeno-canto.org/900469) | Nick Talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Australasian Shoveler | [XC1135487](https://xeno-canto.org/1135487) | Zebedee Muller | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Australasian Swamphen | [XC1104850](https://xeno-canto.org/1104850) | Tom Cooney | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Australian Boobook | [XC864742](https://xeno-canto.org/864742) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Australian Boobook | [XC777794](https://xeno-canto.org/777794) | Zebedee Muller | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Australian Brushturkey | [XC517533](https://xeno-canto.org/517533) | James Lambert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Australian Bustard | [XC1170014](https://xeno-canto.org/1170014) | Mike Letnic | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Australian Crake | [XC1091487](https://xeno-canto.org/1091487) | Zebedee Muller | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Australian Crake | [XC771557](https://xeno-canto.org/771557) | Richard Boon | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Australian Darter | [XC1173657](https://xeno-canto.org/1173657) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Australian Golden Whistler | [XC1166261](https://xeno-canto.org/1166261) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Australian Golden Whistler | [XC1072326](https://xeno-canto.org/1072326) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Australian Hobby | [XC164977](https://xeno-canto.org/164977) | Nigel Jackett | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
 | Australian Kestrel | [XC396000](https://xeno-canto.org/396000) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Australian King Parrot | [XC1176849](https://xeno-canto.org/1176849) | Faustino Hollmann | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Australian Koel | [XC508693](https://xeno-canto.org/508693) | Tom Tarrant | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Australian King Parrot | [XC1072300](https://xeno-canto.org/1072300) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Australian Koel | [XC694102](https://xeno-canto.org/694102) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Australian Magpie | [XC729286](https://xeno-canto.org/729286) | Toby Esplin | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Australian Magpie-Lark | [XC572289](https://xeno-canto.org/572289) | James Lambert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Australian Masked Owl | [XC691928](https://xeno-canto.org/691928) | Ken Tay | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Australian Owlet-nightjar | [XC855078](https://xeno-canto.org/855078) | Raoul Beunen | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Australian Pelican | [XC1073374](https://xeno-canto.org/1073374) | Rob Nicholson | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Australian Masked Owl | [XC326933](https://xeno-canto.org/326933) | Pieter de Groot Boersma | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Australian Owlet-nightjar | [XC1173984](https://xeno-canto.org/1173984) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Australian Pipit | [XC1170152](https://xeno-canto.org/1170152) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Australian Pratincole | [XC426333](https://xeno-canto.org/426333) | Nigel Jackett | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Australian Pratincole | [XC815383](https://xeno-canto.org/815383) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Australian Raven | [XC368544](https://xeno-canto.org/368544) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Australian Reed-Warbler | [XC607040](https://xeno-canto.org/607040) | Liam Manderson | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Australian Ringneck | [XC605894](https://xeno-canto.org/605894) | Liam Manderson | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Australian Rufous Fantail | [XC621843](https://xeno-canto.org/621843) | András Schmidt | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Australian Shelduck | [XC183056](https://xeno-canto.org/183056) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Australian Spotted Crake | [XC1091487](https://xeno-canto.org/1091487) | Zebedee Muller | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Australian Shelduck | [XC1033572](https://xeno-canto.org/1033572) | Nick Talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Australian Spotted Crake | [XC771557](https://xeno-canto.org/771557) | Richard Boon | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Australian White Ibis | [XC313350](https://xeno-canto.org/313350) | Fraser Simpson | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Australian Wood Duck | [XC373657](https://xeno-canto.org/373657) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Azure Kingfisher | [XC669638](https://xeno-canto.org/669638) | Eddy Smith | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Baillon's Crake | [XC1011496](https://xeno-canto.org/1011496) | Damien COHEZ | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Baillon's Crake | [XC1185103](https://xeno-canto.org/1185103) | Sébastien Reeber | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Baird's Sandpiper | [XC744636](https://xeno-canto.org/744636) | Manuel Grosselet | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Banded Honeyeater | [XC165150](https://xeno-canto.org/165150) | Nigel Jackett | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
-| Banded Lapwing | [XC996953](https://xeno-canto.org/996953) | Nick Talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Banded Honeyeater | [XC478253](https://xeno-canto.org/478253) | Kakadu Nat Park, Australia, Fire Study 2018 | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Banded Lapwing | [XC570051](https://xeno-canto.org/570051) | Ramit Singal | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Bar-breasted Honeyeater | [XC815171](https://xeno-canto.org/815171) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Bar-shouldered Dove | [XC641031](https://xeno-canto.org/641031) | James Lambert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Bar-tailed Godwit | [XC1107762](https://xeno-canto.org/1107762) | Sonothèque ADVL | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | Barn Swallow | [XC1104148](https://xeno-canto.org/1104148) | Thierry THOMAS | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Bassian Thrush | [XC1045061](https://xeno-canto.org/1045061) | Andrew McCafferty | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Bassian Thrush | [XC687857](https://xeno-canto.org/687857) | Phil Gregory | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Baudin's Black-Cockatoo | [XC464401](https://xeno-canto.org/464401) | Barry Edmonston | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Beach Stone-curlew | [XC689833](https://xeno-canto.org/689833) | Mike FitzGerald | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Beautiful Firetail | [XC365973](https://xeno-canto.org/365973) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Bell Miner | [XC1169749](https://xeno-canto.org/1169749) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Black Bittern | [XC176330](https://xeno-canto.org/176330) | Tim Morris | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Black Bittern | [iNaturalist 416861568](https://www.inaturalist.org/observations/416861568) | Lynette Plenderleith | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
 | Black Butcherbird | [XC618071](https://xeno-canto.org/618071) | Phil Gregory | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Black Currawong | [XC864547](https://xeno-canto.org/864547) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Black Grasswren | [XC956110](https://xeno-canto.org/956110) | JACOB Hervé | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | Black Honeyeater | [XC426337](https://xeno-canto.org/426337) | Nigel Jackett | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Black Kite | [XC740444](https://xeno-canto.org/740444) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Black Kite | [XC1106027](https://xeno-canto.org/1106027) | Beatrix Saadi-Varchmin | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Black Swan | [XC188313](https://xeno-canto.org/188313) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Black Tern | [XC717429](https://xeno-canto.org/717429) | Santiago Caballero Carrera | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Black Tern | [XC918511](https://xeno-canto.org/918511) | Paul Coiffard | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Black-backed Butcherbird | [XC755658](https://xeno-canto.org/755658) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Black-bellied Plover | [XC1142864](https://xeno-canto.org/1142864) | Uku Paal | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Black-bellied Plover | [XC560193](https://xeno-canto.org/560193) | AUDEVARD Aurélien | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Black-breasted Buttonquail | [XC795616](https://xeno-canto.org/795616) | Tom Tarrant | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Black-breasted Buzzard | [XC802888](https://xeno-canto.org/802888) | Dan Ashdown | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Black-breasted Kite | [XC802888](https://xeno-canto.org/802888) | Dan Ashdown | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Black-browed Albatross | [XC1107091](https://xeno-canto.org/1107091) | Morgan Pickering | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Black-chinned Honeyeater | [XC670446](https://xeno-canto.org/670446) | Eddy Smith | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Black-chinned Honeyeater | [XC372853](https://xeno-canto.org/372853) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Black-crowned Night-Heron | [XC1177878](https://xeno-canto.org/1177878) | etienne.roland@gmail.com | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Black-eared Catbird | [XC958122](https://xeno-canto.org/958122) | George Wagner | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Black-eared Cuckoo | [XC355074](https://xeno-canto.org/355074) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
@@ -88,140 +87,141 @@ Thank you to the recordists below. Each clip is shared under the same licence as
 | Black-faced Cormorant | [XC181643](https://xeno-canto.org/181643) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Black-faced Cuckoo-shrike | [XC550680](https://xeno-canto.org/550680) | James Lambert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Black-faced Monarch | [XC1172481](https://xeno-canto.org/1172481) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Black-fronted Dotterel | [XC188603](https://xeno-canto.org/188603) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Black-headed Honeyeater | [XC716436](https://xeno-canto.org/716436) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Black-shouldered Kite | [XC387031](https://xeno-canto.org/387031) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Black-tailed Godwit | [XC236291](https://xeno-canto.org/236291) | Nigel Jackett | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Black-tailed Treecreeper | [XC480073](https://xeno-canto.org/480073) | Kakadu Nat Park: Fire Project (via Colin Trainor) | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Black-throated Finch | [XC758262](https://xeno-canto.org/758262) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Black-fronted Dotterel | [XC396838](https://xeno-canto.org/396838) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Black-headed Honeyeater | [XC564300](https://xeno-canto.org/564300) | Ramit Singal | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Black-shouldered Kite | [XC360671](https://xeno-canto.org/360671) | José Carlos Sires | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Black-tailed Godwit | [XC550184](https://xeno-canto.org/550184) | Jarek Matusiak | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Black-tailed Treecreeper | [XC924837](https://xeno-canto.org/924837) | Louis Masarei | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Black-throated Finch | [XC140149](https://xeno-canto.org/140149) | Phil Gregory | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
 | Black-winged Stilt | [XC986660](https://xeno-canto.org/986660) | Bram Piot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Blue Petrel | [XC590319](https://xeno-canto.org/590319) | cgemard | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Blue Petrel | [XC433198](https://xeno-canto.org/433198) | Omar Barroso | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Blue-billed Duck | [XC616992](https://xeno-canto.org/616992) | Ramit Singal | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Blue-breasted Fairywren | [XC463972](https://xeno-canto.org/463972) | Barry Edmonston | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Blue-breasted Quail | [XC1138985](https://xeno-canto.org/1138985) | Santiago Caballero Carrera | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Blue-breasted Quail | [XC1076265](https://xeno-canto.org/1076265) | Richard E. Webster | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Blue-faced Honeyeater | [XC1074096](https://xeno-canto.org/1074096) | Étienne Leroy | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Blue-faced Parrotfinch | [XC354961](https://xeno-canto.org/354961) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Blue-winged Parrot | [XC1095971](https://xeno-canto.org/1095971) | Mike Letnic | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Blue-faced Parrotfinch | [XC409174](https://xeno-canto.org/409174) | Rolf A. de By | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Blue-winged Parrot | [XC288006](https://xeno-canto.org/288006) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Blue-winged Pitta | [XC415612](https://xeno-canto.org/415612) | Somkiat Pakapinyo (Chai) | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Bourke's Parrot | [XC1056529](https://xeno-canto.org/1056529) | Louis Masarei | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Bourke's Parrot | [XC195090](https://xeno-canto.org/195090) | Tom Tarrant | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Bower's Shrikethrush | [XC641704](https://xeno-canto.org/641704) | Meena Haribal | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Brahminy Kite | [XC430881](https://xeno-canto.org/430881) | Nigel Jackett | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Bridled Honeyeater | [XC960346](https://xeno-canto.org/960346) | Phil Gregory | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Bridled Tern | [XC612658](https://xeno-canto.org/612658) | Drew Davison | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Broad-billed Flycatcher | [XC1189373](https://xeno-canto.org/1189373) | Untung Sarmawi | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Bridled Honeyeater | [XC980660](https://xeno-canto.org/980660) | Andrew McCafferty | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Bridled Tern | [XC612657](https://xeno-canto.org/612657) | Drew Davison | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Broad-billed Flycatcher | [XC177483](https://xeno-canto.org/177483) | Stijn Cooleman | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Broad-billed Sandpiper | [XC731273](https://xeno-canto.org/731273) | Lars Edenius | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Brolga | [XC777821](https://xeno-canto.org/777821) | Zebedee Muller | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Brown Booby | [XC739064](https://xeno-canto.org/739064) | David Darrell-Lambert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Brown Booby | [XC335793](https://xeno-canto.org/335793) | Manuel Grosselet | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Brown Cuckoo-Dove | [XC354646](https://xeno-canto.org/354646) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Brown Falcon | [XC372248](https://xeno-canto.org/372248) | Martin Cake | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Brown Goshawk | [XC597340](https://xeno-canto.org/597340) | James Lambert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Brown Honeyeater | [XC326237](https://xeno-canto.org/326237) | Pieter de Groot Boersma | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Brown Goshawk | [XC593946](https://xeno-canto.org/593946) | James Lambert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Brown Honeyeater | [XC1198555](https://xeno-canto.org/1198555) | Stephen Matthews | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Brown Quail | [XC621984](https://xeno-canto.org/621984) | András Schmidt | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Brown Shrike | [XC805166](https://xeno-canto.org/805166) | Bo Shunqi 薄顺奇 | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Brown Shrike | [XC936412](https://xeno-canto.org/936412) | Greg Irving | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Brown Skua | [XC396135](https://xeno-canto.org/396135) | Sander Lagerveld | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Brown Songlark | [XC354247](https://xeno-canto.org/354247) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Brown Treecreeper | [XC660504](https://xeno-canto.org/660504) | Liam Murphy | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Brown-backed Honeyeater | [XC1074076](https://xeno-canto.org/1074076) | Étienne Leroy | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Brown-headed Honeyeater | [XC1041368](https://xeno-canto.org/1041368) | Zebedee Muller | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Brown Treecreeper | [XC384528](https://xeno-canto.org/384528) | Frank Antram | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Brown-backed Honeyeater | [XC582474](https://xeno-canto.org/582474) | Ken Behrens | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
+| Brown-headed Honeyeater | [XC393384](https://xeno-canto.org/393384) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Brush Bronzewing | [XC603329](https://xeno-canto.org/603329) | Iain Woxvold | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Budgerigar | [XC690349](https://xeno-canto.org/690349) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Buff-banded Rail | [XC840744](https://xeno-canto.org/840744) | Sreekar | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Buff-banded Rail | [iNaturalist 408868003](https://www.inaturalist.org/observations/408868003) | Kate Gillespie | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
 | Buff-breasted Sandpiper | [iNaturalist 415337787](https://www.inaturalist.org/observations/415337787) | Alex Lowe-Massi | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
-| Buller's Albatross | [XC424845](https://xeno-canto.org/424845) | David Boyle | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Buller's Albatross | [XC926685](https://xeno-canto.org/926685) | David Boyle | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Buller's Shearwater | [iNaturalist 56562835](https://www.inaturalist.org/observations/56562835) | Spencer McIntyre | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Bush Stone-curlew | [XC1074100](https://xeno-canto.org/1074100) | Étienne Leroy | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Bush Thick-knee | [XC1074100](https://xeno-canto.org/1074100) | Étienne Leroy | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| California Quail | [XC475047](https://xeno-canto.org/475047) | Thomas ARMAND | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| California Quail | [XC810395](https://xeno-canto.org/810395) | Valentin Monnoy | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Canada Goose | [XC981815](https://xeno-canto.org/981815) | Will Scott | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Canary White-eye | [XC143268](https://xeno-canto.org/143268) | Dezmond Wells | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
+| Canary White-eye | [XC829622](https://xeno-canto.org/829622) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Cape Barren Goose | [XC736575](https://xeno-canto.org/736575) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Cape Gannet | [XC269557](https://xeno-canto.org/269557) | Daniel Danckwerts | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Cape Gannet | [XC1079085](https://xeno-canto.org/1079085) | JJSUN | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Cape Petrel | [XC293100](https://xeno-canto.org/293100) | Dan Lane | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Carnaby's Black-Cockatoo | [XC961292](https://xeno-canto.org/961292) | Sam Hambly | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Carpentarian Grasswren | [XC326238](https://xeno-canto.org/326238) | Pieter de Groot Boersma | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Carnaby's Black-Cockatoo | [XC1181653](https://xeno-canto.org/1181653) | Morgan Pickering | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Carpentarian Grasswren | [XC924100](https://xeno-canto.org/924100) | Louis Masarei | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Caspian Tern | [XC949372](https://xeno-canto.org/949372) | Paul Lynch | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Cattle Egret | [XC791098](https://xeno-canto.org/791098) | Manceau Lionel | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Channel-billed Cuckoo | [XC477853](https://xeno-canto.org/477853) | Kakadu Nat Park, Australia, Fire Study 2018 | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Chestnut Munia | [XC1076205](https://xeno-canto.org/1076205) | Richard E. Webster | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Chestnut Munia | [XC150792](https://xeno-canto.org/150792) | Mike Nelson | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
 | Chestnut Rail | [XC410634](https://xeno-canto.org/410634) | Bram Demeulemeester | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Chestnut Teal | [XC883158](https://xeno-canto.org/883158) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Chestnut-backed Buttonquail | [XC428475](https://xeno-canto.org/428475) | Nigel Jackett | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Chestnut-breasted Cuckoo | [XC842884](https://xeno-canto.org/842884) | Ken George | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Chestnut-breasted Mannikin | [XC396151](https://xeno-canto.org/396151) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Chestnut-backed Buttonquail | [XC479119](https://xeno-canto.org/479119) | Kakadu Nat Park: Fire Project (via Colin Trainor) | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Chestnut-breasted Cuckoo | [XC613917](https://xeno-canto.org/613917) | Phil Gregory | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Chestnut-breasted Mannikin | [XC568601](https://xeno-canto.org/568601) | James Lambert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Chestnut-quilled Rock-Pigeon | [XC1046170](https://xeno-canto.org/1046170) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Chestnut-rumped Heathwren | [XC288010](https://xeno-canto.org/288010) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Chestnut-winged Cuckoo | [XC236341](https://xeno-canto.org/236341) | Peter Ericsson | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Christmas Island Imperial-Pigeon | [XC583372](https://xeno-canto.org/583372) | Craig Robertson | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Cinnamon Bittern | [XC892170](https://xeno-canto.org/892170) | Bram Piot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Cinnamon Bittern | [XC644562](https://xeno-canto.org/644562) | Bram Piot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Citrine Wagtail | [XC804974](https://xeno-canto.org/804974) | Lars Edenius | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Clamorous Reed Warbler | [XC713228](https://xeno-canto.org/713228) | Guy Kirwan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Cockatiel | [XC502108](https://xeno-canto.org/502108) | Barry Edmonston | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Collared Sparrowhawk | [XC608516](https://xeno-canto.org/608516) | Martin Cake | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Comb-crested Jacana | [XC434097](https://xeno-canto.org/434097) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Collared Sparrowhawk | [XC299599](https://xeno-canto.org/299599) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Comb-crested Jacana | [iNaturalist 148498404](https://www.inaturalist.org/observations/148498404) | deborod | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
 | Common Bronzewing | [XC1085650](https://xeno-canto.org/1085650) | Marcin Przymencki | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Common Chaffinch | [XC1091731](https://xeno-canto.org/1091731) | Bird Voices Collection (BVC) | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Common Cuckoo | [XC1151608](https://xeno-canto.org/1151608) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Common Diving Petrel | [XC927070](https://xeno-canto.org/927070) | David Boyle | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Common Greenshank | [XC237529](https://xeno-canto.org/237529) | Nigel Jackett | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Common Myna | [XC509307](https://xeno-canto.org/509307) | James Ray | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Common Myna | [XC1173502](https://xeno-canto.org/1173502) | Filippo Ceccolini | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Common Noddy | [XC713908](https://xeno-canto.org/713908) | Alexander Schlatmann | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Common Ostrich | [XC845944](https://xeno-canto.org/845944) | Michael Chiappone | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Common Redshank | [XC1157128](https://xeno-canto.org/1157128) | Radek Grochowski | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Common Sandpiper | [XC1145317](https://xeno-canto.org/1145317) | Dag Österlund | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Common Starling | [XC522371](https://xeno-canto.org/522371) | James Ray | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Common Starling | [XC996281](https://xeno-canto.org/996281) | Johannes Worona | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Common Swift | [XC994426](https://xeno-canto.org/994426) | Francesco Sottile | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Cook's Petrel | [XC776936](https://xeno-canto.org/776936) | Nathan El | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Corn Crake | [XC1003983](https://xeno-canto.org/1003983) | bert de bruin | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Cotton Pygmy-Goose | [XC973066](https://xeno-canto.org/973066) | Greg Irving | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Crescent Honeyeater | [XC1072320](https://xeno-canto.org/1072320) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Crested Bellbird | [XC336013](https://xeno-canto.org/336013) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Crested Pigeon | [XC496697](https://xeno-canto.org/496697) | Peter Russell | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
-| Crimson Chat | [XC121704](https://xeno-canto.org/121704) | Tom Tarrant | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
-| Crimson Finch | [XC326377](https://xeno-canto.org/326377) | Pieter de Groot Boersma | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Crested Pigeon | [XC354626](https://xeno-canto.org/354626) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Crimson Finch | [XC582505](https://xeno-canto.org/582505) | Ken Behrens | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
 | Crimson Rosella | [XC1072331](https://xeno-canto.org/1072331) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Cryptic Honeyeater | [XC1096183](https://xeno-canto.org/1096183) | Étienne Leroy | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Curlew Sandpiper | [XC765445](https://xeno-canto.org/765445) | Stanislas Wroza | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Diamond Dove | [XC165147](https://xeno-canto.org/165147) | Nigel Jackett | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
-| Diamond Firetail | [XC200631](https://xeno-canto.org/200631) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Diamond Dove | [iNaturalist 381618467](https://www.inaturalist.org/observations/381618467) | Sarah Sun | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
+| Diamond Firetail | [XC188778](https://xeno-canto.org/188778) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Double-banded Plover | [XC403133](https://xeno-canto.org/403133) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Double-barred Finch | [XC140151](https://xeno-canto.org/140151) | Phil Gregory | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
-| Dunlin | [iNaturalist 413006015](https://www.inaturalist.org/observations/413006015) | Егор Тихоновский | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
-| Dusky Grasswren | [XC326379](https://xeno-canto.org/326379) | Pieter de Groot Boersma | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Double-barred Finch | [XC605828](https://xeno-canto.org/605828) | Liam Manderson | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Dunlin | [XC552749](https://xeno-canto.org/552749) | AUDEVARD Aurélien | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Dusky Grasswren | [XC642665](https://xeno-canto.org/642665) | Christopher Watson | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Dusky Honeyeater | [XC1091681](https://xeno-canto.org/1091681) | Étienne Leroy | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Dusky Moorhen | [XC183774](https://xeno-canto.org/183774) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Eastern Barn Owl | [XC712746](https://xeno-canto.org/712746) | Leigh Pieterse | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Eastern Bristlebird | [XC326383](https://xeno-canto.org/326383) | Pieter de Groot Boersma | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Eastern Crowned Warbler | [XC1090337](https://xeno-canto.org/1090337) | Tero Linjama | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Eastern Curlew | [XC1062830](https://xeno-canto.org/1062830) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Eastern Grass Owl | [XC428469](https://xeno-canto.org/428469) | Nigel Jackett | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Eastern Crowned Warbler | [XC992376](https://xeno-canto.org/992376) | Xavier Riera | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Eastern Curlew | [XC233203](https://xeno-canto.org/233203) | Nigel Jackett | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Eastern Grass Owl | [XC660216](https://xeno-canto.org/660216) | Liam Murphy | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Eastern Osprey | [XC327350](https://xeno-canto.org/327350) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Eastern Rosella | [XC366519](https://xeno-canto.org/366519) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Eastern Spinebill | [XC1173946](https://xeno-canto.org/1173946) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Eastern Yellow Robin | [XC1133245](https://xeno-canto.org/1133245) | Tom Cooney | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Eastern Yellow Robin | [XC1062628](https://xeno-canto.org/1062628) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Eastern Yellow Wagtail | [XC444130](https://xeno-canto.org/444130) | Nigel Jackett | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Eclectus Parrot | [XC754477](https://xeno-canto.org/754477) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Elegant Parrot | [XC755583](https://xeno-canto.org/755583) | Eddy Smith | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Emu | [XC326393](https://xeno-canto.org/326393) | Pieter de Groot Boersma | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Eungella Honeyeater | [XC957083](https://xeno-canto.org/957083) | Fernando del Valle | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Elegant Parrot | [iNaturalist 258775743](https://www.inaturalist.org/observations/258775743) | Tom Hunt | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
+| Emu | [XC577709](https://xeno-canto.org/577709) | Martin Cake | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Eungella Honeyeater | [iNaturalist 62871544](https://www.inaturalist.org/observations/62871544) | Marie Tarrant | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
 | Eurasian Blackbird | [XC506872](https://xeno-canto.org/506872) | Eddy Smith | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Eurasian Coot | [XC1184850](https://xeno-canto.org/1184850) | Morgan Pickering | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Eurasian Hobby | [XC747503](https://xeno-canto.org/747503) | Sergio Mazzotti | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Eurasian Marsh Harrier | [XC1133142](https://xeno-canto.org/1133142) | Lars Edenius | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Eurasian Skylark | [XC755797](https://xeno-canto.org/755797) | Eddy Smith | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Eurasian Tree Sparrow | [XC959240](https://xeno-canto.org/959240) | Filippo Ceccolini | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Eurasian Tree Sparrow | [XC1062520](https://xeno-canto.org/1062520) | János Schadl | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Eurasian Wigeon | [XC1071849](https://xeno-canto.org/1071849) | Greg Irving | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | European Goldfinch | [XC603278](https://xeno-canto.org/603278) | Iain Woxvold | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | European Greenfinch | [XC592316](https://xeno-canto.org/592316) | Ken Tay | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| European Roller | [XC1052187](https://xeno-canto.org/1052187) | Esperanza Poveda | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| European Roller | [XC924563](https://xeno-canto.org/924563) | Grzegorz Lorek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Eyrean Grasswren | [XC372229](https://xeno-canto.org/372229) | Martin Cake | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Fairy Martin | [XC214466](https://xeno-canto.org/214466) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Fairy Pitta | [XC726687](https://xeno-canto.org/726687) | Ray Tsu 诸仁 | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Fairy Prion | [XC293340](https://xeno-canto.org/293340) | Dan Lane | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Fairy Martin | [XC517603](https://xeno-canto.org/517603) | James Lambert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Fairy Pitta | [XC803866](https://xeno-canto.org/803866) | 小菜鸟 | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Fairy Prion | [XC293334](https://xeno-canto.org/293334) | Dan Lane | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Fan-tailed Cuckoo | [XC1173892](https://xeno-canto.org/1173892) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Far Eastern Curlew | [XC1062830](https://xeno-canto.org/1062830) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Far Eastern Curlew | [XC233203](https://xeno-canto.org/233203) | Nigel Jackett | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Fawn-breasted Bowerbird | [XC757389](https://xeno-canto.org/757389) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Forest Raven | [XC1088470](https://xeno-canto.org/1088470) | JJSUN | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Fork-tailed Swift | [XC902592](https://xeno-canto.org/902592) | Bram Piot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Franklin's Gull | [XC534303](https://xeno-canto.org/534303) | Dante Buzzetti | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Freckled Duck | [iNaturalist 37125084](https://www.inaturalist.org/observations/37125084) | deborod | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
+| Freckled Duck | [XC504654](https://xeno-canto.org/504654) | Ramit Singal | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Frill-necked Monarch | [XC1097708](https://xeno-canto.org/1097708) | Étienne Leroy | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Frilled Monarch | [XC409483](https://xeno-canto.org/409483) | Ross Gallardy | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Fuscous Honeyeater | [XC589239](https://xeno-canto.org/589239) | Craig Robertson | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
@@ -230,49 +230,49 @@ Thank you to the recordists below. Each clip is shared under the same licence as
 | Garganey | [XC737247](https://xeno-canto.org/737247) | Stein Ø. Nilsen | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Gilbert's Honeyeater | [XC409228](https://xeno-canto.org/409228) | Martin Cake | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Glossy Black-Cockatoo | [XC181650](https://xeno-canto.org/181650) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Glossy Ibis | [XC936840](https://xeno-canto.org/936840) | Nick Talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Glossy Ibis | [XC937008](https://xeno-canto.org/937008) | Nick Talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Glossy Swiftlet | [XC184765](https://xeno-canto.org/184765) | Todd Mark | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Golden Bowerbird | [XC170755](https://xeno-canto.org/170755) | Henk Krajenbrink | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
-| Golden-headed Cisticola | [XC593938](https://xeno-canto.org/593938) | James Lambert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Golden Bowerbird | [XC334919](https://xeno-canto.org/334919) | Phil Gregory | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Golden-headed Cisticola | [XC674427](https://xeno-canto.org/674427) | Jo Geddes | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Golden-shouldered Parrot | [XC900411](https://xeno-canto.org/900411) | Archie Brennan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Gouldian Finch | [XC960938](https://xeno-canto.org/960938) | Louis Masarei | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Graceful Honeyeater | [XC761960](https://xeno-canto.org/761960) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Gray Wagtail | [XC1084862](https://xeno-canto.org/1084862) | Thierry THOMAS | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Great Bowerbird | [XC502130](https://xeno-canto.org/502130) | Barry Edmonston | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Gray Wagtail | [XC198587](https://xeno-canto.org/198587) | Jarek Matusiak | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Great Bowerbird | [XC756159](https://xeno-canto.org/756159) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Great Cormorant | [XC381459](https://xeno-canto.org/381459) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Great Egret | [XC365950](https://xeno-canto.org/365950) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Great Egret | [XC591078](https://xeno-canto.org/591078) | Jarek Matusiak | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Great Frigatebird | [XC114014](https://xeno-canto.org/114014) | Eric DeFonso | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
 | Great Grebe | [XC712944](https://xeno-canto.org/712944) | Cristian Pinto Fernandez | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Great Knot | [XC118149](https://xeno-canto.org/118149) | Thijs Fijen | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
 | Great-billed Heron | [XC326729](https://xeno-canto.org/326729) | Pieter de Groot Boersma | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Great-winged Petrel | [XC477631](https://xeno-canto.org/477631) | Chris Harrison | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Great-winged Petrel | [XC1063222](https://xeno-canto.org/1063222) | Stewart Ford | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Greater Bluebonnet | [XC387526](https://xeno-canto.org/387526) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Greater Flamingo | [XC737280](https://xeno-canto.org/737280) | Justin Watts | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
-| Greater Sand Plover | [XC772590](https://xeno-canto.org/772590) | Mats Rellmar | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Green Catbird | [XC343753](https://xeno-canto.org/343753) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Greater Flamingo | [XC1139802](https://xeno-canto.org/1139802) | Leander Khil | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Greater Sand Plover | [XC982443](https://xeno-canto.org/982443) | Sven Normant | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Green Catbird | [XC470624](https://xeno-canto.org/470624) | Rolf A. de By | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Green Junglefowl | [XC268028](https://xeno-canto.org/268028) | Peter Ericsson | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Green Pygmy-Goose | [XC503285](https://xeno-canto.org/503285) | Björn Söderlund | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Green Rosella | [XC384095](https://xeno-canto.org/384095) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Green Pygmy-Goose | [XC756131](https://xeno-canto.org/756131) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Green Rosella | [XC496484](https://xeno-canto.org/496484) | Ramit Singal | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Green-backed Honeyeater | [XC188047](https://xeno-canto.org/188047) | Phil Gregory | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Green-winged Teal | [XC1080676](https://xeno-canto.org/1080676) | PAPIN Lilian | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Grey Butcherbird | [XC615692](https://xeno-canto.org/615692) | Geoff Rule | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Grey Butcherbird | [XC1166257](https://xeno-canto.org/1166257) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Grey Currawong | [XC1062828](https://xeno-canto.org/1062828) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Grey Fantail | [XC1133241](https://xeno-canto.org/1133241) | Tom Cooney | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Grey Goshawk | [XC121031](https://xeno-canto.org/121031) | Phil Gregory | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
-| Grey Grasswren | [XC924850](https://xeno-canto.org/924850) | Louis Masarei | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Grey Goshawk | [XC572085](https://xeno-canto.org/572085) | Ramit Singal | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Grey Grasswren | [iNaturalist 238926140](https://www.inaturalist.org/observations/238926140) | Tom Hunt | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
 | Grey Honeyeater | [XC184093](https://xeno-canto.org/184093) | John Graff | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Grey Nightjar | [XC356512](https://xeno-canto.org/356512) | Somkiat Pakapinyo (Chai) | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Grey Shrikethrush | [XC947050](https://xeno-canto.org/947050) | Mike FitzGerald | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Grey Teal | [XC602965](https://xeno-canto.org/602965) | Iain Woxvold | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Grey-crowned Babbler | [XC818733](https://xeno-canto.org/818733) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Grey-fronted Honeyeater | [XC924313](https://xeno-canto.org/924313) | Louis Masarei | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Grey-fronted Honeyeater | [XC924259](https://xeno-canto.org/924259) | Louis Masarei | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Grey-headed Albatross | [XC1078862](https://xeno-canto.org/1078862) | Santiago Imberti | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Grey-headed Honeyeater | [XC496422](https://xeno-canto.org/496422) | Peter Russell | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Grey-headed Honeyeater | [XC748636](https://xeno-canto.org/748636) | Tim Morris | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Grey-tailed Tattler | [XC403673](https://xeno-canto.org/403673) | Somkiat Pakapinyo (Chai) | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Ground Parrot | [XC140203](https://xeno-canto.org/140203) | Marc Anderson | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
+| Ground Parrot | [XC639481](https://xeno-canto.org/639481) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Helmeted Friarbird | [XC640530](https://xeno-canto.org/640530) | James Lambert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Helmeted Guineafowl | [XC574813](https://xeno-canto.org/574813) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Hooded Parrot | [XC818286](https://xeno-canto.org/818286) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Helmeted Guineafowl | [XC1059331](https://xeno-canto.org/1059331) | Yoann Blanchon | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Hooded Parrot | [iNaturalist 350223536](https://www.inaturalist.org/observations/350223536) | Ruby E Stephens | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
 | Hooded Pitta | [XC807417](https://xeno-canto.org/807417) | Bram Piot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Hooded Plover | [iNaturalist 144053741](https://www.inaturalist.org/observations/144053741) | libby hepburn | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
 | Hoopoe | [XC904236](https://xeno-canto.org/904236) | Thierry THOMAS | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
@@ -283,28 +283,28 @@ Thank you to the recordists below. Each clip is shared under the same licence as
 | Hudsonian Godwit | [XC738704](https://xeno-canto.org/738704) | Seth Beaudreault (Toolik Field Station) | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Indian Cuckoo | [XC716524](https://xeno-canto.org/716524) | lchunfai | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Indian Peafowl | [XC665320](https://xeno-canto.org/665320) | Sreekumar Chirukandoth | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Inland Dotterel | [XC1095974](https://xeno-canto.org/1095974) | Mike Letnic | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Island Imperial-Pigeon | [XC543552](https://xeno-canto.org/543552) | Iain Woxvold | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Jacky Winter | [XC372247](https://xeno-canto.org/372247) | Martin Cake | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Inland Dotterel | [XC326739](https://xeno-canto.org/326739) | Pieter de Groot Boersma | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Island Imperial-Pigeon | [XC32774](https://xeno-canto.org/32774) | Niels Krabbe | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
+| Jacky Winter | [XC811451](https://xeno-canto.org/811451) | Andrew Galbraith | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Japanese Sparrowhawk | [XC127892](https://xeno-canto.org/127892) | yann muzika | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
-| Java Sparrow | [iNaturalist 190869833](https://www.inaturalist.org/observations/190869833) | nature_jane | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
+| Java Sparrow | [iNaturalist 416701212](https://www.inaturalist.org/observations/416701212) | Sam Hambly | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Juan Fernandez Petrel | [XC927078](https://xeno-canto.org/927078) | David Boyle | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Kalkadoon Grasswren | [XC957684](https://xeno-canto.org/957684) | JACOB Hervé | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Kalkadoon Grasswren | [XC924852](https://xeno-canto.org/924852) | Louis Masarei | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Kelp Gull | [XC354400](https://xeno-canto.org/354400) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Kerguelen Petrel | [XC622677](https://xeno-canto.org/622677) | Hichem MACHOUK | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Kerguelen Shag | [XC555362](https://xeno-canto.org/555362) | Émile Brisson-Curadeau | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Kimberley Honeyeater | [XC924854](https://xeno-canto.org/924854) | Louis Masarei | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| King Quail | [XC1138985](https://xeno-canto.org/1138985) | Santiago Caballero Carrera | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Kerguelen Petrel | [XC622680](https://xeno-canto.org/622680) | Hichem MACHOUK | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Kerguelen Shag | [XC622663](https://xeno-canto.org/622663) | Hichem MACHOUK | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Kimberley Honeyeater | [XC924853](https://xeno-canto.org/924853) | Louis Masarei | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| King Quail | [XC1076265](https://xeno-canto.org/1076265) | Richard E. Webster | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Large-tailed Nightjar | [XC643413](https://xeno-canto.org/643413) | James Lambert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Latham's Snipe | [XC605794](https://xeno-canto.org/605794) | Liam Manderson | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Latham's Snipe | [XC1016803](https://xeno-canto.org/1016803) | Uku Paal | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Laughing Dove | [XC961155](https://xeno-canto.org/961155) | Sam Hambly | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Laughing Kookaburra | [XC935793](https://xeno-canto.org/935793) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Leaden Flycatcher | [XC1169836](https://xeno-canto.org/1169836) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Leaden Flycatcher | [XC818283](https://xeno-canto.org/818283) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Lesser Black-backed Gull | [XC1103860](https://xeno-canto.org/1103860) | Michael John O Mahony | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Lesser Coucal | [XC798013](https://xeno-canto.org/798013) | Paul Lenrumé | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Lesser Sand Plover | [XC381878](https://xeno-canto.org/381878) | Jarmo Pirhonen | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Lesser Sand Plover | [XC1101476](https://xeno-canto.org/1101476) | Bo Shunqi 薄顺奇 | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Letter-winged Kite | [XC924859](https://xeno-canto.org/924859) | Louis Masarei | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Lewin's Honeyeater | [XC621561](https://xeno-canto.org/621561) | András Schmidt | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Lewin's Honeyeater | [XC1172484](https://xeno-canto.org/1172484) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Lewin's Rail | [XC1029402](https://xeno-canto.org/1029402) | Nick Talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Little Black Cormorant | [XC138197](https://xeno-canto.org/138197) | Marc Anderson | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
 | Little Bronze-Cuckoo | [XC621703](https://xeno-canto.org/621703) | John Grant | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
@@ -312,87 +312,88 @@ Thank you to the recordists below. Each clip is shared under the same licence as
 | Little Corella | [XC541156](https://xeno-canto.org/541156) | Karen Wosilait | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Little Crow | [XC513390](https://xeno-canto.org/513390) | Nigel Jackett | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Little Curlew | [XC840495](https://xeno-canto.org/840495) | Nigel Jackett | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Little Eagle | [XC181333](https://xeno-canto.org/181333) | John Graff | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Little Eagle | [XC621121](https://xeno-canto.org/621121) | Iain Woxvold | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Little Egret | [XC1036555](https://xeno-canto.org/1036555) | Lionel FREDERIC | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Little Friarbird | [XC955979](https://xeno-canto.org/955979) | Lhacky | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Little Friarbird | [XC1050051](https://xeno-canto.org/1050051) | Richard White | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Little Grassbird | [XC331654](https://xeno-canto.org/331654) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Little Grebe | [XC1097326](https://xeno-canto.org/1097326) | Uku Paal | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Little Lorikeet | [XC587004](https://xeno-canto.org/587004) | James Lambert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Little Penguin | [XC981900](https://xeno-canto.org/981900) | Lifi | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Little Pied Cormorant | [iNaturalist 320740645](https://www.inaturalist.org/observations/320740645) | Rosalie Lawrence | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Little Penguin | [XC1064206](https://xeno-canto.org/1064206) | Dr Jennifer Lavers | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Little Pied Cormorant | [XC794988](https://xeno-canto.org/794988) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Little Raven | [XC935842](https://xeno-canto.org/935842) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Little Ringed Plover | [XC1107841](https://xeno-canto.org/1107841) | Sonothèque ADVL | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | Little Wattlebird | [XC935532](https://xeno-canto.org/935532) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Long-billed Corella | [XC953028](https://xeno-canto.org/953028) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Long-billed Dowitcher | [XC406405](https://xeno-canto.org/406405) | Patrik Åberg | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Long-tailed Finch | [XC184704](https://xeno-canto.org/184704) | Nigel Jackett | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Long-tailed Finch | [XC326920](https://xeno-canto.org/326920) | Pieter de Groot Boersma | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Long-tailed Koel | [XC467376](https://xeno-canto.org/467376) | Matt Slaymaker | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Long-toed Stint | [XC487757](https://xeno-canto.org/487757) | Jens Kirkeby | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Lord Howe Woodhen | [XC324197](https://xeno-canto.org/324197) | Todd Mark | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Lovely Fairywren | [XC746685](https://xeno-canto.org/746685) | Eddy Smith | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Macleay's Honeyeater | [XC384385](https://xeno-canto.org/384385) | Celia Hindmarsh | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Magpie Goose | [XC513346](https://xeno-canto.org/513346) | Eddy Smith | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Lovely Fairywren | [XC382053](https://xeno-canto.org/382053) | Jun MATSUI | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Macleay's Honeyeater | [XC175870](https://xeno-canto.org/175870) | Adrian Walsh | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Magpie Goose | [XC776090](https://xeno-canto.org/776090) | Nigel Jackett | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Malayan Night-Heron | [XC442542](https://xeno-canto.org/442542) | LIN Wen-Horn | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Mallard | [XC971975](https://xeno-canto.org/971975) | Susanne Kuijpers | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Mallee Emuwren | [XC863026](https://xeno-canto.org/863026) | Jack Armstrong | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Malleefowl | [iNaturalist 267625196](https://www.inaturalist.org/observations/267625196) | EcoNeighbour_ | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
 | Maned Duck | [XC373657](https://xeno-canto.org/373657) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Mangrove Fantail | [XC239863](https://xeno-canto.org/239863) | Nigel Jackett | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Mangrove Fantail | [XC430896](https://xeno-canto.org/430896) | Nigel Jackett | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Mangrove Honeyeater | [XC649217](https://xeno-canto.org/649217) | Arnoud B van den Berg | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Marbled Frogmouth | [XC395183](https://xeno-canto.org/395183) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Marsh Sandpiper | [XC648415](https://xeno-canto.org/648415) | Lars Edenius | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Marsh Sandpiper | [XC383287](https://xeno-canto.org/383287) | Stanislas Wroza | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Masked Booby | [XC730160](https://xeno-canto.org/730160) | Alán Palacios | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Masked Lapwing | [XC586999](https://xeno-canto.org/586999) | James Lambert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Mistletoebird | [XC758415](https://xeno-canto.org/758415) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Mistletoebird | [XC516484](https://xeno-canto.org/516484) | James Lambert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Mossy-nest Swiftlet | [XC509546](https://xeno-canto.org/509546) | eloisa matheu | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Mugimaki Flycatcher | [XC1089499](https://xeno-canto.org/1089499) | Tero Linjama | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Mugimaki Flycatcher | [XC486385](https://xeno-canto.org/486385) | Stanislas Wroza | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Mulga Parrot | [XC387046](https://xeno-canto.org/387046) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Musk Duck | [XC562545](https://xeno-canto.org/562545) | Timothée Bonnet | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Musk Duck | [XC660684](https://xeno-canto.org/660684) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Musk Lorikeet | [XC1073078](https://xeno-canto.org/1073078) | Nick Talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Mute Swan | [XC1104138](https://xeno-canto.org/1104138) | Radek Grochowski | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Nankeen Night Heron | [XC165153](https://xeno-canto.org/165153) | John Graff | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
-| Naretha Bluebonnet | [XC858836](https://xeno-canto.org/858836) | David Tattersley | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Naretha Bluebonnet | [XC387526](https://xeno-canto.org/387526) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Nazca Booby | [XC114153](https://xeno-canto.org/114153) | Eric DeFonso | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
-| New Holland Honeyeater | [XC669701](https://xeno-canto.org/669701) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| New Holland Honeyeater | [XC1062595](https://xeno-canto.org/1062595) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | New Zealand Pigeon | [XC283981](https://xeno-canto.org/283981) | Johannes Fischer | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| New Zealand Pipit | [XC927164](https://xeno-canto.org/927164) | David Boyle | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Night Parrot | [XC380403](https://xeno-canto.org/380403) | Nigel Jackett | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| New Zealand Pipit | [XC343597](https://xeno-canto.org/343597) | Dan Lane | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Newell's Shearwater | [XC416522](https://xeno-canto.org/416522) | Tim Holland | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Night Parrot | [XC352826](https://xeno-canto.org/352826) | Steve Murphy | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Noisy Friarbird | [XC440076](https://xeno-canto.org/440076) | Geri Doyle | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Noisy Miner | [XC1069593](https://xeno-canto.org/1069593) | Étienne Leroy | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Noisy Miner | [XC593937](https://xeno-canto.org/593937) | James Lambert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Noisy Pitta | [XC1070869](https://xeno-canto.org/1070869) | Étienne Leroy | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Noisy Scrub-bird | [XC924865](https://xeno-canto.org/924865) | Louis Masarei | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Norfolk Island Parakeet | [XC466789](https://xeno-canto.org/466789) | William Goulding | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Norfolk Island Parakeet | [iNaturalist 192258614](https://www.inaturalist.org/observations/192258614) | allieanders1 | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
 | Northern Fantail | [XC818735](https://xeno-canto.org/818735) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Northern Giant Petrel | [XC254064](https://xeno-canto.org/254064) | Andrew Spencer | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Northern Giant Petrel | [XC254065](https://xeno-canto.org/254065) | Andrew Spencer | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Northern Pintail | [iNaturalist 19476685](https://www.inaturalist.org/observations/19476685) | sea-kangaroo | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
 | Northern Rosella | [XC816617](https://xeno-canto.org/816617) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Northern Shoveler | [XC992768](https://xeno-canto.org/992768) | Uku Paal | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Northern Wheatear | [XC904594](https://xeno-canto.org/904594) | Niels Krabbe | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Opalton Grasswren | [XC956718](https://xeno-canto.org/956718) | JACOB Hervé | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
-| Orange Chat | [XC1095976](https://xeno-canto.org/1095976) | Mike Letnic | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Northern Wheatear | [XC838575](https://xeno-canto.org/838575) | Frode Falkenberg | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Opalton Grasswren | [XC956719](https://xeno-canto.org/956719) | JACOB Hervé | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Orange Chat | [iNaturalist 385882225](https://www.inaturalist.org/observations/385882225) | Sarah Sun | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
 | Orange-bellied Fruit-Dove | [XC142000](https://xeno-canto.org/142000) | Bas van Balen | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
 | Orange-footed Megapode | [XC733453](https://xeno-canto.org/733453) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Oriental Cuckoo | [XC624337](https://xeno-canto.org/624337) | Swetlana Meshcheryagina | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Oriental Darter | [XC190983](https://xeno-canto.org/190983) | Andrew Spencer | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Oriental Honey-buzzard | [XC477682](https://xeno-canto.org/477682) | Debdeep Pramanik | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Oriental Plover | [XC493329](https://xeno-canto.org/493329) | Philippe J. DUBOIS | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Oriental Plover | [XC493330](https://xeno-canto.org/493330) | Philippe J. DUBOIS | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Oriental Pratincole | [XC415709](https://xeno-canto.org/415709) | Somkiat Pakapinyo (Chai) | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Oriental Reed Warbler | [XC714000](https://xeno-canto.org/714000) | Kim Chuah Lim | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Oriental Turtle-Dove | [XC265902](https://xeno-canto.org/265902) | Mike Nelson | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Ornate Sunbird | [iNaturalist 418636726](https://www.inaturalist.org/observations/418636726) | Aga Kartawiria | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
-| Osprey | [XC327350](https://xeno-canto.org/327350) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Osprey | [XC689270](https://xeno-canto.org/689270) | Mike FitzGerald | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Pacific Baza | [XC564659](https://xeno-canto.org/564659) | James Lambert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Pacific Black Duck | [XC373659](https://xeno-canto.org/373659) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Pacific Black Duck | [XC495660](https://xeno-canto.org/495660) | Ramit Singal | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Pacific Emerald Dove | [XC354645](https://xeno-canto.org/354645) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Pacific Golden-Plover | [XC992548](https://xeno-canto.org/992548) | Feather V | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Pacific Gull | [XC326943](https://xeno-canto.org/326943) | Pieter de Groot Boersma | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Pacific Golden-Plover | [XC962866](https://xeno-canto.org/962866) | Peter Ericsson | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Pacific Gull | [XC826862](https://xeno-canto.org/826862) | Richard White | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Pacific Heron | [XC511022](https://xeno-canto.org/511022) | Mike FitzGerald | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Pacific Imperial-Pigeon | [XC110986](https://xeno-canto.org/110986) | Matthias Feuersenger | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
-| Pacific Koel | [XC508693](https://xeno-canto.org/508693) | Tom Tarrant | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Pacific Koel | [XC694102](https://xeno-canto.org/694102) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Pacific Reef-Heron | [XC1078391](https://xeno-canto.org/1078391) | Thet Zaw Naing | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Pacific Swift | [XC552672](https://xeno-canto.org/552672) | Joshua Bergmark | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Pacific Swift | [XC485667](https://xeno-canto.org/485667) | Stanislas Wroza | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Painted Buttonquail | [XC777803](https://xeno-canto.org/777803) | Zebedee Muller | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Painted Firetail | [XC184095](https://xeno-canto.org/184095) | John Graff | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Painted Firetail | [XC492735](https://xeno-canto.org/492735) | Mark Carter | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Painted Honeyeater | [XC326945](https://xeno-canto.org/326945) | Pieter de Groot Boersma | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Pale-headed Rosella | [XC555567](https://xeno-canto.org/555567) | James Lambert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Pale-vented Bush-hen | [XC451327](https://xeno-canto.org/451327) | Tom Tarrant | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
@@ -401,38 +402,39 @@ Thank you to the recordists below. Each clip is shared under the same licence as
 | Palm Cockatoo | [XC616078](https://xeno-canto.org/616078) | Andrew Galbraith | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Paperbark Flycatcher | [XC140186](https://xeno-canto.org/140186) | Marc Anderson | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
 | Papuan Frogmouth | [XC558617](https://xeno-canto.org/558617) | Iain Woxvold | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Papuan Pitta | [XC417006](https://xeno-canto.org/417006) | Ashley Banwell | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Papuan Spine-tailed Swift | [XC557698](https://xeno-canto.org/557698) | Iain Woxvold | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Papuan Pitta | [XC431056](https://xeno-canto.org/431056) | Eric S. J. Tan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Papuan Spine-tailed Swift | [XC413093](https://xeno-canto.org/413093) | Philippe Verbelen | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Paradise Shelduck | [XC424222](https://xeno-canto.org/424222) | David Welch | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Parasitic Jaeger | [XC479328](https://xeno-canto.org/479328) | Stanislas Wroza | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Peaceful Dove | [XC840798](https://xeno-canto.org/840798) | Craig Robertson | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Partridge Pigeon | [XC436981](https://xeno-canto.org/436981) | Colin Trainor | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Peaceful Dove | [XC331733](https://xeno-canto.org/331733) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Pechora Pipit | [XC654221](https://xeno-canto.org/654221) | Bo Shunqi 薄顺奇 | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Pectoral Sandpiper | [XC424286](https://xeno-canto.org/424286) | Ukolov Ilya | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Persian Shearwater | [XC142881](https://xeno-canto.org/142881) | Johannes Fischer | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
 | Pheasant Coucal | [XC1104894](https://xeno-canto.org/1104894) | Tom Cooney | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Pictorella Munia | [XC428472](https://xeno-canto.org/428472) | Nigel Jackett | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Pied Butcherbird | [XC580386](https://xeno-canto.org/580386) | James Lambert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Pied Cormorant | [XC900462](https://xeno-canto.org/900462) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Pied Cormorant | [iNaturalist 354713787](https://www.inaturalist.org/observations/354713787) | Saul Ward | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
 | Pied Currawong | [XC1069582](https://xeno-canto.org/1069582) | Étienne Leroy | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Pied Heron | [XC377237](https://xeno-canto.org/377237) | Philippe Verbelen | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Pied Honeyeater | [XC327162](https://xeno-canto.org/327162) | Pieter de Groot Boersma | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Pied Monarch | [XC198683](https://xeno-canto.org/198683) | Phil Gregory | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Pied Oystercatcher | [XC953015](https://xeno-canto.org/953015) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Pied Monarch | [iNaturalist 323781561](https://www.inaturalist.org/observations/323781561) | jimchurches | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Pied Oystercatcher | [XC567793](https://xeno-canto.org/567793) | Ramit Singal | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Pied Stilt | [XC609298](https://xeno-canto.org/609298) | Drew Davison | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Pin-tailed Snipe | [XC380968](https://xeno-canto.org/380968) | Lars Edenius | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Pink Cockatoo | [XC947049](https://xeno-canto.org/947049) | Mike FitzGerald | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Pink-eared Duck | [XC900460](https://xeno-canto.org/900460) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Pink Cockatoo | [XC386595](https://xeno-canto.org/386595) | Simon Stirrat | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Pink-eared Duck | [XC614562](https://xeno-canto.org/614562) | Drew Davison | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Pink-footed Shearwater | [XC380092](https://xeno-canto.org/380092) | Fabrice Schmitt | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Plains-wanderer | [XC1024916](https://xeno-canto.org/1024916) | Gregor Smith | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Plains-wanderer | [iNaturalist 385198612](https://www.inaturalist.org/observations/385198612) | Sarah Sun | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
 | Plum-headed Finch | [XC327166](https://xeno-canto.org/327166) | Pieter de Groot Boersma | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Plumed Egret | [XC810654](https://xeno-canto.org/810654) | GABRIEL LEITE | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Plumed Whistling-Duck | [XC836023](https://xeno-canto.org/836023) | Nigel Jackett | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Pomarine Jaeger | [XC211501](https://xeno-canto.org/211501) | Stewart Ford | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Pomarine Jaeger | [XC184383](https://xeno-canto.org/184383) | Andrew Spencer | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Princess Parrot | [XC488068](https://xeno-canto.org/488068) | Mark Carter | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Providence Petrel | [XC324195](https://xeno-canto.org/324195) | Todd Mark | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Purple Heron | [XC1075676](https://xeno-canto.org/1075676) | Richard E. Webster | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Purple-backed Fairywren | [XC938667](https://xeno-canto.org/938667) | Louis Masarei | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Purple-crowned Fairywren | [XC327167](https://xeno-canto.org/327167) | Pieter de Groot Boersma | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Purple-backed Fairywren | [iNaturalist 348011783](https://www.inaturalist.org/observations/348011783) | bkcw8 | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
+| Purple-crowned Fairywren | [XC126445](https://xeno-canto.org/126445) | Sandra V. Valderrama | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
 | Purple-crowned Lorikeet | [XC1135595](https://xeno-canto.org/1135595) | Nick Talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Purple-gaped Honeyeater | [XC750847](https://xeno-canto.org/750847) | Eddy Smith | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Radjah Shelduck | [XC612873](https://xeno-canto.org/612873) | András Schmidt | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
@@ -440,216 +442,219 @@ Thank you to the recordists below. Each clip is shared under the same licence as
 | Rainbow Pitta | [XC1170051](https://xeno-canto.org/1170051) | Richard White | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Red Collared-Dove | [XC596967](https://xeno-canto.org/596967) | Sunny Tseng | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Red Goshawk | [XC327170](https://xeno-canto.org/327170) | Pieter de Groot Boersma | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Red Knot | [XC744062](https://xeno-canto.org/744062) | Ricardo Hevia | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Red Wattlebird | [XC935870](https://xeno-canto.org/935870) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Red-backed Buttonquail | [XC1182637](https://xeno-canto.org/1182637) | Patrick Webster | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Red Knot | [XC1162054](https://xeno-canto.org/1162054) | Arend Wassink | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Red Wattlebird | [XC672982](https://xeno-canto.org/672982) | Nicholas Garside | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Red-backed Buttonquail | [XC841838](https://xeno-canto.org/841838) | Tom Tarrant | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Red-backed Fairywren | [XC351297](https://xeno-canto.org/351297) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Red-billed Tropicbird | [XC876607](https://xeno-canto.org/876607) | GOUMAND | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Red-browed Firetail | [XC368683](https://xeno-canto.org/368683) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Red-browed Firetail | [XC571127](https://xeno-canto.org/571127) | James Lambert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Red-browed Treecreeper | [iNaturalist 413238624](https://www.inaturalist.org/observations/413238624) | regan_scheuber | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
-| Red-capped Parrot | [XC329171](https://xeno-canto.org/329171) | Martin Cake | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Red-capped Flowerpecker | [XC141236](https://xeno-canto.org/141236) | Bas van Balen | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
+| Red-capped Parrot | [XC1006060](https://xeno-canto.org/1006060) | Dante Buzzetti | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Red-capped Plover | [XC395985](https://xeno-canto.org/395985) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Red-cheeked Parrot | [XC690345](https://xeno-canto.org/690345) | Phil Gregory | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Red-cheeked Parrot | [XC589035](https://xeno-canto.org/589035) | Scott Connop | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Red-chested Buttonquail | [XC687578](https://xeno-canto.org/687578) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Red-collared Lorikeet | [XC640481](https://xeno-canto.org/640481) | James Lambert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Red-crowned Parakeet | [XC975396](https://xeno-canto.org/975396) | David Boyle | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Red-eared Firetail | [XC871041](https://xeno-canto.org/871041) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Red-footed Booby | [XC332844](https://xeno-canto.org/332844) | Oscar Campbell | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Red-headed Honeyeater | [XC829667](https://xeno-canto.org/829667) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Red-kneed Dotterel | [XC177545](https://xeno-canto.org/177545) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Red-headed Honeyeater | [XC640532](https://xeno-canto.org/640532) | James Lambert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Red-kneed Dotterel | [iNaturalist 33581821](https://www.inaturalist.org/observations/33581821) | deborod | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
 | Red-necked Avocet | [XC996957](https://xeno-canto.org/996957) | Nick Talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Red-necked Crake | [XC938646](https://xeno-canto.org/938646) | Phil Gregory | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Red-necked Crake | [XC346424](https://xeno-canto.org/346424) | Phil Gregory | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Red-necked Phalarope | [XC1141525](https://xeno-canto.org/1141525) | Dag Österlund | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Red-necked Stint | [XC607356](https://xeno-canto.org/607356) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Red-rumped Parrot | [XC400595](https://xeno-canto.org/400595) | Niels Poul Dreyer | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Red-rumped Parrot | [iNaturalist 419800992](https://www.inaturalist.org/observations/419800992) | bkcw8 | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
 | Red-tailed Black-Cockatoo | [XC329179](https://xeno-canto.org/329179) | Martin Cake | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Red-tailed Tropicbird | [XC558994](https://xeno-canto.org/558994) | Ron Overholtz | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Red-throated Pipit | [XC1038536](https://xeno-canto.org/1038536) | Lars Edenius | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Red-vented Bulbul | [XC790394](https://xeno-canto.org/790394) | Greg Irving | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Red-whiskered Bulbul | [XC1176850](https://xeno-canto.org/1176850) | Faustino Hollmann | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Red-winged Fairywren | [XC365173](https://xeno-canto.org/365173) | Martin Cake | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Red-winged Parrot | [XC239866](https://xeno-canto.org/239866) | Nigel Jackett | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Regent Bowerbird | [XC522795](https://xeno-canto.org/522795) | Mike FitzGerald | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Red-winged Parrot | [XC641041](https://xeno-canto.org/641041) | James Lambert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Regent Bowerbird | [iNaturalist 308675593](https://www.inaturalist.org/observations/308675593) | Lucas Lennon | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
 | Regent Honeyeater | [XC659921](https://xeno-canto.org/659921) | Liam Murphy | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Regent Parrot | [XC638864](https://xeno-canto.org/638864) | Drew Davison | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Restless Flycatcher | [XC415092](https://xeno-canto.org/415092) | Tom Tarrant | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Ring-necked Pheasant | [XC1029545](https://xeno-canto.org/1029545) | Esperanza Poveda | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Rock Parrot | [XC943939](https://xeno-canto.org/943939) | JACOB Hervé | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | Rock Pigeon | [XC757059](https://xeno-canto.org/757059) | Lars Lachmann | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Rose-crowned Fruit-Dove | [XC513702](https://xeno-canto.org/513702) | Eddy Smith | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Royal Spoonbill | [XC1006599](https://xeno-canto.org/1006599) | malcolm rutherford | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Rose-crowned Fruit-Dove | [XC380727](https://xeno-canto.org/380727) | Phil Gregory | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Royal Spoonbill | [iNaturalist 214751485](https://www.inaturalist.org/observations/214751485) | M Rutherford | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
 | Ruddy Turnstone | [XC928112](https://xeno-canto.org/928112) | FREDERIC Lionel | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Ruff | [XC385930](https://xeno-canto.org/385930) | Stanislas Wroza | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Ruff | [XC233522](https://xeno-canto.org/233522) | Jarek Matusiak | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Rufous Bristlebird | [XC935844](https://xeno-canto.org/935844) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Rufous Grasswren | [XC1025634](https://xeno-canto.org/1025634) | Louis Masarei | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Rufous Night Heron | [XC165153](https://xeno-canto.org/165153) | John Graff | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
-| Rufous Scrub-bird | [XC884279](https://xeno-canto.org/884279) | Remco Hofland | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Rufous Scrub-bird | [XC767760](https://xeno-canto.org/767760) | Mike FitzGerald | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Rufous Shrikethrush | [XC516487](https://xeno-canto.org/516487) | James Lambert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Rufous Songlark | [XC1191572](https://xeno-canto.org/1191572) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Rufous Treecreeper | [XC577688](https://xeno-canto.org/577688) | Martin Cake | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Rufous-banded Honeyeater | [XC640538](https://xeno-canto.org/640538) | James Lambert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Rufous-crowned Emuwren | [XC561451](https://xeno-canto.org/561451) | Mark Carter | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Rufous-throated Honeyeater | [XC776291](https://xeno-canto.org/776291) | Nigel Jackett | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Sahul Brush Cuckoo | [XC1177078](https://xeno-canto.org/1177078) | Stephen Matthews | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Rufous-throated Honeyeater | [XC428855](https://xeno-canto.org/428855) | Nigel Jackett | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Sahul Brush Cuckoo | [XC1104906](https://xeno-canto.org/1104906) | Tom Cooney | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Sahul Sunbird | [iNaturalist 196712741](https://www.inaturalist.org/observations/196712741) | kellymcqld | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
 | Salvin's Albatross | [XC502551](https://xeno-canto.org/502551) | Cristian Pinto | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Sanderling | [XC1064467](https://xeno-canto.org/1064467) | Stanislas Wroza | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Sandstone Shrikethrush | [XC815813](https://xeno-canto.org/815813) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Sarus Crane | [XC617830](https://xeno-canto.org/617830) | Somkiat Pakapinyo (Chai) | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Satin Bowerbird | [XC854454](https://xeno-canto.org/854454) | Marta Celej | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Satin Flycatcher | [XC1051964](https://xeno-canto.org/1051964) | Trevor Speirs | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Satin Flycatcher | [XC177571](https://xeno-canto.org/177571) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Savanna Nightjar | [XC295869](https://xeno-canto.org/295869) | Ross Gallardy | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Scaly-breasted Lorikeet | [XC588151](https://xeno-canto.org/588151) | James Lambert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Scaly-breasted Lorikeet | [XC663438](https://xeno-canto.org/663438) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Scaly-breasted Munia | [XC598943](https://xeno-canto.org/598943) | Mandar Bhagat | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Scarlet Honeyeater | [XC354405](https://xeno-canto.org/354405) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Scarlet Myzomela | [XC354405](https://xeno-canto.org/354405) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Scarlet-chested Parrot | [XC924873](https://xeno-canto.org/924873) | Louis Masarei | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Scarlet-chested Parrot | [XC781747](https://xeno-canto.org/781747) | Eddy Smith | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Schrenck's Bittern | [XC910902](https://xeno-canto.org/910902) | Shuangqi Liu | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Semipalmated Plover | [XC667364](https://xeno-canto.org/667364) | Nick Komar | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Sharp-tailed Sandpiper | [XC396683](https://xeno-canto.org/396683) | Sunny | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Shining Bronze-Cuckoo | [XC1069581](https://xeno-canto.org/1069581) | Étienne Leroy | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Shining Flycatcher | [XC754468](https://xeno-canto.org/754468) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Short-billed Dowitcher | [XC460723](https://xeno-canto.org/460723) | Paul Marvin | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Short-tailed Grasswren | [XC327192](https://xeno-canto.org/327192) | Pieter de Groot Boersma | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Shy Albatross | [XC1007463](https://xeno-canto.org/1007463) | Chi-Hsuan Shao | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Siberian Blue Robin | [XC1089502](https://xeno-canto.org/1089502) | Tero Linjama | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Sharp-tailed Sandpiper | [XC424284](https://xeno-canto.org/424284) | Ukolov Ilya | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Shining Bronze-Cuckoo | [XC335998](https://xeno-canto.org/335998) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Shining Flycatcher | [XC641042](https://xeno-canto.org/641042) | James Lambert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Short-billed Dowitcher | [XC651127](https://xeno-canto.org/651127) | Paul Driver | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Short-tailed Grasswren | [iNaturalist 398642908](https://www.inaturalist.org/observations/398642908) | jimchurches | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Shy Albatross | [XC1107149](https://xeno-canto.org/1107149) | Morgan Pickering | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Siberian Blue Robin | [XC975563](https://xeno-canto.org/975563) | Shuangqi Liu | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Siberian Rubythroat | [XC1106819](https://xeno-canto.org/1106819) | Bo Shunqi 薄顺奇 | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Siberian Sand Plover | [XC381878](https://xeno-canto.org/381878) | Jarmo Pirhonen | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Siberian Sand Plover | [XC1101476](https://xeno-canto.org/1101476) | Bo Shunqi 薄顺奇 | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Siberian Thrush | [XC422315](https://xeno-canto.org/422315) | Aleksey Antonov | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Silver Gull | [XC724132](https://xeno-canto.org/724132) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Silver Gull | [XC495759](https://xeno-canto.org/495759) | Ramit Singal | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Silver-backed Butcherbird | [XC391098](https://xeno-canto.org/391098) | Nigel Young | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Silver-crowned Friarbird | [XC501969](https://xeno-canto.org/501969) | Barry Edmonston | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Silver-crowned Friarbird | [XC818988](https://xeno-canto.org/818988) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Silvereye | [XC604702](https://xeno-canto.org/604702) | James Lambert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Singing Honeyeater | [XC393375](https://xeno-canto.org/393375) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Slaty-backed Gull | [XC294815](https://xeno-canto.org/294815) | Ross Gallardy | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Slaty-backed Gull | [XC283474](https://xeno-canto.org/283474) | Antony Schubert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Slender-billed Prion | [XC863031](https://xeno-canto.org/863031) | Kevin Guille | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Slender-billed White-eye | [XC497081](https://xeno-canto.org/497081) | Alexandra Nance | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Soft-plumaged Petrel | [XC927149](https://xeno-canto.org/927149) | David Boyle | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Slender-billed White-eye | [XC431052](https://xeno-canto.org/431052) | Eric S. J. Tan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Soft-plumaged Petrel | [XC927144](https://xeno-canto.org/927144) | David Boyle | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Song Thrush | [XC1084483](https://xeno-canto.org/1084483) | Kalle Nibbenhagen | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Sooty Oystercatcher | [XC366796](https://xeno-canto.org/366796) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Southern Cassowary | [XC276905](https://xeno-canto.org/276905) | Phil Gregory | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Southern Emuwren | [XC1169633](https://xeno-canto.org/1169633) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Southern Emuwren | [XC1169639](https://xeno-canto.org/1169639) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Southern Royal Albatross | [XC395983](https://xeno-canto.org/395983) | Sander Lagerveld | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Spangled Drongo | [XC640485](https://xeno-canto.org/640485) | James Lambert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Spectacled Monarch | [XC211791](https://xeno-canto.org/211791) | Adrian Walsh | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Spinifex Pigeon | [XC816185](https://xeno-canto.org/816185) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Spinifexbird | [iNaturalist 403412797](https://www.inaturalist.org/observations/403412797) | Tom Hunt | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
-| Spiny-cheeked Honeyeater | [XC643292](https://xeno-canto.org/643292) | Christopher Watson | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Splendid Fairywren | [XC331560](https://xeno-canto.org/331560) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Spinifexbird | [iNaturalist 389181986](https://www.inaturalist.org/observations/389181986) | Ollie Scully | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
+| Spiny-cheeked Honeyeater | [XC729346](https://xeno-canto.org/729346) | Toby Esplin | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Splendid Fairywren | [XC613902](https://xeno-canto.org/613902) | Drew Davison | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Spotless Crake | [XC127745](https://xeno-canto.org/127745) | Nigel Jackett | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
-| Spotted Bowerbird | [XC634316](https://xeno-canto.org/634316) | Meena Haribal | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Spotted Bowerbird | [XC327269](https://xeno-canto.org/327269) | Pieter de Groot Boersma | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Spotted Catbird | [XC587096](https://xeno-canto.org/587096) | Denise Wight | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Spotted Dove | [XC521272](https://xeno-canto.org/521272) | James Lambert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Spotted Dove | [XC877988](https://xeno-canto.org/877988) | 小菜鸟 | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Spotted Nightjar | [XC336499](https://xeno-canto.org/336499) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Spotted Shag | [XC664263](https://xeno-canto.org/664263) | David Boyle | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Spotted Whistling-Duck | [XC615755](https://xeno-canto.org/615755) | Phil Gregory | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Square-tailed Kite | [XC574553](https://xeno-canto.org/574553) | Tom Tarrant | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Spotted Shag | [XC664172](https://xeno-canto.org/664172) | David Boyle | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Spotted Whistling-Duck | [XC388886](https://xeno-canto.org/388886) | Phil Gregory | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Square-tailed Kite | [XC494230](https://xeno-canto.org/494230) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Squatter Pigeon | [XC196947](https://xeno-canto.org/196947) | Phil Gregory | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Star Finch | [XC184096](https://xeno-canto.org/184096) | John Graff | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Stephan's Dove | [XC1106210](https://xeno-canto.org/1106210) | Jan-Uwe Schmidt | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Stilt Sandpiper | [iNaturalist 370975497](https://www.inaturalist.org/observations/370975497) | Cameron Eckert | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
+| Stephan's Dove | [XC543534](https://xeno-canto.org/543534) | Iain Woxvold | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Stilt Sandpiper | [XC145914](https://xeno-canto.org/145914) | Paul Marvin | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
 | Straw-necked Ibis | [XC184702](https://xeno-canto.org/184702) | Nigel Jackett | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Striated Grasswren | [XC759755](https://xeno-canto.org/759755) | Eddy Smith | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Striated Heron | [XC354401](https://xeno-canto.org/354401) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Striped Honeyeater | [XC884568](https://xeno-canto.org/884568) | Remco Hofland | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Strong-billed Honeyeater | [XC1007465](https://xeno-canto.org/1007465) | Chi-Hsuan Shao | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Striated Grasswren | [XC760358](https://xeno-canto.org/760358) | Eddy Smith | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Striated Heron | [XC1150327](https://xeno-canto.org/1150327) | Tristan Guillebot de Nerville | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Striped Honeyeater | [XC781836](https://xeno-canto.org/781836) | Eddy Smith | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Strong-billed Honeyeater | [XC572509](https://xeno-canto.org/572509) | Ramit Singal | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Stubble Quail | [XC605784](https://xeno-canto.org/605784) | Liam Manderson | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Subantarctic Shearwater | [XC583627](https://xeno-canto.org/583627) | David Boyle | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Sulphur-crested Cockatoo | [XC1173884](https://xeno-canto.org/1173884) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Superb Fairywren | [XC1173642](https://xeno-canto.org/1173642) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Superb Fruit-Dove | [XC516479](https://xeno-canto.org/516479) | James Lambert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Superb Fruit-Dove | [XC1072815](https://xeno-canto.org/1072815) | Étienne Leroy | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Superb Lyrebird | [XC1103945](https://xeno-canto.org/1103945) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Superb Parrot | [XC317999](https://xeno-canto.org/317999) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Swamp Harrier | [XC395980](https://xeno-canto.org/395980) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Swamp Harrier | [XC503668](https://xeno-canto.org/503668) | Ramit Singal | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Swift Parrot | [XC471154](https://xeno-canto.org/471154) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Swinhoe's Snipe | [XC376535](https://xeno-canto.org/376535) | Lars Edenius | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Swinhoe's Storm-Petrel | [XC1008513](https://xeno-canto.org/1008513) | Shuangqi Liu | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Tasmanian Nativehen | [XC864329](https://xeno-canto.org/864329) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Tawny Frogmouth | [XC1062544](https://xeno-canto.org/1062544) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Swinhoe's Storm-Petrel | [XC755168](https://xeno-canto.org/755168) | Haemin Seo | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Tasmanian Nativehen | [XC503539](https://xeno-canto.org/503539) | Ramit Singal | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Tawny Frogmouth | [XC697079](https://xeno-canto.org/697079) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Tawny Grassbird | [XC522354](https://xeno-canto.org/522354) | James Lambert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Tawny-breasted Honeyeater | [XC1097712](https://xeno-canto.org/1097712) | Étienne Leroy | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Tawny-crowned Honeyeater | [XC464011](https://xeno-canto.org/464011) | Barry Edmonston | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Tawny-crowned Honeyeater | [XC166675](https://xeno-canto.org/166675) | John Graff | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
 | Terek Sandpiper | [XC675754](https://xeno-canto.org/675754) | Alexander Hellquist | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Thick-billed Grasswren | [XC923908](https://xeno-canto.org/923908) | Mike Letnic | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Thick-billed Grasswren | [iNaturalist 384837229](https://www.inaturalist.org/observations/384837229) | Sam Gordon | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Tiger Shrike | [XC661929](https://xeno-canto.org/661929) | Wonseok Jang | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Tooth-billed Bowerbird | [XC1042814](https://xeno-canto.org/1042814) | Andrew McCafferty | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Torresian Crow | [XC352291](https://xeno-canto.org/352291) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Torresian Imperial-Pigeon | [XC140188](https://xeno-canto.org/140188) | Marc Anderson | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
-| Tree Martin | [XC187885](https://xeno-canto.org/187885) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Tree Martin | [XC200632](https://xeno-canto.org/200632) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Tree Pipit | [XC1154627](https://xeno-canto.org/1154627) | Tom Cooney | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Tufted Duck | [XC644396](https://xeno-canto.org/644396) | Lars Edenius | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Turquoise Parrot | [XC365310](https://xeno-canto.org/365310) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Uniform Swiftlet | [XC412947](https://xeno-canto.org/412947) | Philippe Verbelen | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Varied Honeyeater | [XC1070743](https://xeno-canto.org/1070743) | Étienne Leroy | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Varied Lorikeet | [XC1170104](https://xeno-canto.org/1170104) | Richard White | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Varied Lorikeet | [XC287809](https://xeno-canto.org/287809) | Phil Gregory | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Variegated Fairywren | [XC676313](https://xeno-canto.org/676313) | Mike FitzGerald | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Wandering Albatross | [XC623847](https://xeno-canto.org/623847) | Hichem MACHOUK | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Wandering Tattler | [XC940491](https://xeno-canto.org/940491) | Seth Beaudreault (Toolik Field Station) | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Wandering Whistling-Duck | [XC776295](https://xeno-canto.org/776295) | Nigel Jackett | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Wedge-tailed Eagle | [XC165139](https://xeno-canto.org/165139) | Nigel Jackett | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
+| Wedge-tailed Eagle | [iNaturalist 267797844](https://www.inaturalist.org/observations/267797844) | Kate McWhirter | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
 | Weka | [XC925502](https://xeno-canto.org/925502) | David Boyle | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Welcome Swallow | [XC960341](https://xeno-canto.org/960341) | Phil Gregory | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Western Bowerbird | [XC758064](https://xeno-canto.org/758064) | Phil Gregory | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Welcome Swallow | [XC640432](https://xeno-canto.org/640432) | James Lambert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Western Bowerbird | [iNaturalist 292338125](https://www.inaturalist.org/observations/292338125) | vidashe | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
 | Western Bristlebird | [XC834323](https://xeno-canto.org/834323) | Carlos Bocos | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Western Corella | [XC165225](https://xeno-canto.org/165225) | Nigel Jackett | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
-| Western Grasswren | [XC440165](https://xeno-canto.org/440165) | Mark Carter | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Western Grasswren | [iNaturalist 384837229](https://www.inaturalist.org/observations/384837229) | Sam Gordon | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Western Reef-Heron | [XC469554](https://xeno-canto.org/469554) | Bram Piot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Western Rosella | [XC178540](https://xeno-canto.org/178540) | John Graff | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Western Spinebill | [XC165262](https://xeno-canto.org/165262) | John Graff | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
+| Western Rosella | [iNaturalist 379306770](https://www.inaturalist.org/observations/379306770) | Jas | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
+| Western Spinebill | [iNaturalist 327944919](https://www.inaturalist.org/observations/327944919) | cyndastorm | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
 | Western Wattlebird | [XC435732](https://xeno-canto.org/435732) | Murray Christian | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Western Yellow Robin | [XC165017](https://xeno-canto.org/165017) | Stewart Ford | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
-| Westland Petrel | [XC671247](https://xeno-canto.org/671247) | David Boyle | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Western Yellow Robin | [iNaturalist 417394848](https://www.inaturalist.org/observations/417394848) | cyndastorm | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
+| Westland Petrel | [XC666563](https://xeno-canto.org/666563) | David Boyle | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Whimbrel | [XC236556](https://xeno-canto.org/236556) | Nigel Jackett | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Whistling Kite | [XC513345](https://xeno-canto.org/513345) | Eddy Smith | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Whistling Kite | [XC351219](https://xeno-canto.org/351219) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | White Wagtail | [XC1088882](https://xeno-canto.org/1088882) | Thierry THOMAS | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | White-backed Swallow | [XC843044](https://xeno-canto.org/843044) | Zebedee Muller | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | White-bellied Sea Eagle | [XC355558](https://xeno-canto.org/355558) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| White-browed Crake | [XC1005892](https://xeno-canto.org/1005892) | Greg Irving | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| White-browed Crake | [XC1200392](https://xeno-canto.org/1200392) | Kim Chuah Lim | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | White-browed Treecreeper | [XC501832](https://xeno-canto.org/501832) | Mark Carter | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | White-capped Albatross | [iNaturalist 267397509](https://www.inaturalist.org/observations/267397509) | Richard Littauer | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | White-cheeked Honeyeater | [XC1169806](https://xeno-canto.org/1169806) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| White-chinned Petrel | [XC863988](https://xeno-canto.org/863988) | Kevin Guille | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| White-chinned Petrel | [XC555376](https://xeno-canto.org/555376) | Émile Brisson-Curadeau | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | White-eared Honeyeater | [XC1069736](https://xeno-canto.org/1069736) | Étienne Leroy | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | White-faced Heron | [XC1062829](https://xeno-canto.org/1062829) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| White-faced Storm-Petrel | [XC565370](https://xeno-canto.org/565370) | Rinse van der Vliet | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| White-fronted Chat | [XC1150915](https://xeno-canto.org/1150915) | Morgan Pickering | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| White-faced Storm-Petrel | [XC1083184](https://xeno-canto.org/1083184) | David Boyle | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| White-fronted Chat | [XC1199717](https://xeno-canto.org/1199717) | Morgan Pickering | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | White-fronted Honeyeater | [XC1058881](https://xeno-canto.org/1058881) | Richard Boon | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | White-gaped Honeyeater | [XC327378](https://xeno-canto.org/327378) | Pieter de Groot Boersma | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| White-headed Petrel | [XC555371](https://xeno-canto.org/555371) | Émile Brisson-Curadeau | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| White-headed Petrel | [XC623803](https://xeno-canto.org/623803) | Hichem MACHOUK | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | White-headed Pigeon | [XC351946](https://xeno-canto.org/351946) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | White-lined Honeyeater | [XC327379](https://xeno-canto.org/327379) | Pieter de Groot Boersma | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | White-naped Honeyeater | [XC1173644](https://xeno-canto.org/1173644) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | White-necked Heron | [XC511022](https://xeno-canto.org/511022) | Mike FitzGerald | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | White-nest Swiftlet | [XC236322](https://xeno-canto.org/236322) | Paulo Alves | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| White-plumed Honeyeater | [XC953368](https://xeno-canto.org/953368) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| White-plumed Honeyeater | [XC1197939](https://xeno-canto.org/1197939) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | White-quilled Rock-Pigeon | [XC1188103](https://xeno-canto.org/1188103) | 黄世桂shigui huang | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | White-rumped Sandpiper | [XC460709](https://xeno-canto.org/460709) | Paul Marvin | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | White-streaked Honeyeater | [XC755946](https://xeno-canto.org/755946) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| White-tailed Tropicbird | [XC506355](https://xeno-canto.org/506355) | Oscar Campbell | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| White-tailed Tropicbird | [XC403982](https://xeno-canto.org/403982) | Ross Gallardy | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | White-throated Grasswren | [XC577277](https://xeno-canto.org/577277) | Joshua Bergmark | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| White-throated Honeyeater | [XC1080953](https://xeno-canto.org/1080953) | Étienne Leroy | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| White-throated Needletail | [XC997216](https://xeno-canto.org/997216) | Zebedee Muller | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| White-throated Honeyeater | [XC935474](https://xeno-canto.org/935474) | Richard White | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| White-throated Needletail | [XC383403](https://xeno-canto.org/383403) | Murtaza Khalil Hassan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | White-throated Nightjar | [XC541976](https://xeno-canto.org/541976) | Mike FitzGerald | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | White-throated Treecreeper | [XC1133251](https://xeno-canto.org/1133251) | Tom Cooney | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | White-winged Chough | [XC620789](https://xeno-canto.org/620789) | Yvonne Phillips | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | White-winged Fairywren | [XC643290](https://xeno-canto.org/643290) | Christopher Watson | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Wild Turkey | [XC991221](https://xeno-canto.org/991221) | Olivier SWIFT, Hélène CARTAUD | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Willie Wagtail | [XC503282](https://xeno-canto.org/503282) | Björn Söderlund | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Wilson's Phalarope | [XC294469](https://xeno-canto.org/294469) | Paul Marvin | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Willie Wagtail | [XC1170176](https://xeno-canto.org/1170176) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Wilson's Phalarope | [XC877030](https://xeno-canto.org/877030) | Skyler Bol | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Wompoo Fruit-Dove | [XC1070866](https://xeno-canto.org/1070866) | Étienne Leroy | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Wonga Pigeon | [XC621100](https://xeno-canto.org/621100) | Iain Woxvold | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Wood Sandpiper | [XC1139846](https://xeno-canto.org/1139846) | Hans Norelius | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Yellow Bittern | [XC663562](https://xeno-canto.org/663562) | Bram Piot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Yellow Chat | [XC422698](https://xeno-canto.org/422698) | Nigel Jackett | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Yellow Honeyeater | [XC616421](https://xeno-canto.org/616421) | Phil Gregory | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Yellow Honeyeater | [XC405165](https://xeno-canto.org/405165) | Albert Vrielink  | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Yellow Rosella | [XC1072331](https://xeno-canto.org/1072331) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Yellow Wattlebird | [XC716177](https://xeno-canto.org/716177) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Yellow-billed Spoonbill | [XC896224](https://xeno-canto.org/896224) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Yellow-billed Spoonbill | [XC1091480](https://xeno-canto.org/1091480) | Zebedee Muller | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Yellow-faced Honeyeater | [XC935523](https://xeno-canto.org/935523) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Yellow-plumed Honeyeater | [XC355028](https://xeno-canto.org/355028) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Yellow-plumed Honeyeater | [iNaturalist 343957454](https://www.inaturalist.org/observations/343957454) | bkcw8 | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
 | Yellow-spotted Honeyeater | [XC1096184](https://xeno-canto.org/1096184) | Étienne Leroy | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Yellow-tailed Black-Cockatoo | [XC1166624](https://xeno-canto.org/1166624) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Yellow-throated Honeyeater | [XC748920](https://xeno-canto.org/748920) | Eddy Smith | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Yellow-throated Miner | [XC241050](https://xeno-canto.org/241050) | Henk Krajenbrink | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Yellow-tinted Honeyeater | [XC601966](https://xeno-canto.org/601966) | Iain Woxvold | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Yellow-tailed Black-Cockatoo | [XC1072249](https://xeno-canto.org/1072249) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Yellow-throated Honeyeater | [XC564673](https://xeno-canto.org/564673) | Ramit Singal | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Yellow-throated Miner | [XC355092](https://xeno-canto.org/355092) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Yellow-tinted Honeyeater | [XC601963](https://xeno-canto.org/601963) | Iain Woxvold | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Yellow-tufted Honeyeater | [XC382239](https://xeno-canto.org/382239) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Zebra Finch | [iNaturalist 195311065](https://www.inaturalist.org/observations/195311065) | Vermilingua_pygmaeus | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
 | Zitting Cisticola | [XC403539](https://xeno-canto.org/403539) | Nigel Jackett | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
