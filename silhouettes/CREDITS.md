@@ -174,6 +174,7 @@ Most silhouettes are traced from photos shared on [iNaturalist](https://www.inat
 | Dusky Grasswren | [(c) Peter Jacobs, some rights reserved (CC BY-SA)](https://www.inaturalist.org/photos/5078924) | CC BY-SA |
 | Dusky Honeyeater | [(c) Allan Lugg, some rights reserved (CC BY-NC), uploaded by Allan Lugg](https://www.inaturalist.org/photos/210519316) | CC BY-NC |
 | Dusky Moorhen | [(c) Michael Long, some rights reserved (CC BY-NC), uploaded by Michael Long](https://www.inaturalist.org/photos/417900601) | CC BY-NC |
+| Dusky Woodswallow | [(c) patrickkavanagh, some rights reserved (CC BY)](https://www.inaturalist.org/photos/177293327) | CC BY |
 | Eastern Barn Owl | [(c) Indra Bone, some rights reserved (CC BY-NC), uploaded by Indra Bone](https://www.inaturalist.org/photos/388849682) | CC BY-NC |
 | Eastern Bristlebird | [(c) David Cook, some rights reserved (CC BY-NC)](https://www.inaturalist.org/photos/103157) | CC BY-NC |
 | Eastern Crowned Warbler | [(c) Hiyashi Haka, some rights reserved (CC BY-NC-SA)](https://www.inaturalist.org/photos/224009) | CC BY-NC-SA |
