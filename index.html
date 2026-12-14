@@ -892,7 +892,7 @@
         <li>Common multiplier: <strong>4</strong></li>
         <li>Very common multiplier: <strong>1</strong></li>
         <li>If your post is a species already posted before → <strong>50%</strong> points (repeat penalty = 0.5)</li>
-        <li>Weekly bounty: first to add a photo of that week's bounty birb → <strong>+10</strong> points (bounty photos stay in the bounty, not the post wall)</li>
+        <li>Weekly bounty: first to add a photo of that week's bounty birb wins its points, <strong>10 to 30</strong> a week. Unclaimed points roll over into the next week (bounty photos stay in the bounty, not the post wall)</li>
         <li>No ratings yet → that post contributes <strong>0</strong> points</li>
         <li>Total points = sum of all your post points</li>
       </ul>
@@ -1466,10 +1466,18 @@
   // ---------- Weekly bounty ----------
   // Each Monday the flock gets a bounty birb: always a very common bird around
   // Adelaide. Bounty photos live in the challenge, not on the post wall: the
-  // first one of the week wins BOUNTY_POINTS on the leaderboard. The Cloud
+  // first one of the week wins that week's points on the leaderboard. The Cloud
   // Function weeklyBounty makes the same pick to send Monday's push.
   const BOUNTY_FIRST_MONDAY = keyToDay("2026-12-14");
-  const BOUNTY_POINTS = 10;
+  // Each week's own reward: 10 to 30 points in steps of 5 (the first week was
+  // announced as 10). Unclaimed weeks roll their points into the next one.
+  // Keep in step with bountyBase()/bountyWorth() in functions/flock.js.
+  function bountyBase(monday) {
+    const week = Math.round((monday - BOUNTY_FIRST_MONDAY) / 7);
+    if (week < 0) return 0;
+    if (week === 0) return 10;
+    return 10 + 5 * (hashString(`bounty-points:${week}`) % 5);
+  }
   // The "very common" species in species-au.json that iNaturalist users have
   // recorded at least 300 times within 30 km of Adelaide.
   // A fun fact and where to look around Adelaide, for each bounty bird.
@@ -1555,11 +1563,15 @@
     const memoKey = `${bountyVersion}:${thisMonday}`;
     if (bountyMemo?.key === memoKey) return bountyMemo.weeks;
     const weeks = [];
+    let carry = 0;
     for (let m = BOUNTY_FIRST_MONDAY; m <= thisMonday; m += 7) {
       const b = pickBounty(m);
       const week = dayKey(m);
       const entries = bountyEntries.filter((e) => e.data.week === week);
-      weeks.push({ monday: m, week, start: dayStartMs(m), end: dayStartMs(m + 7), ...b, entries, claim: entries[0] || null });
+      const base = bountyBase(m);
+      const claim = entries[0] || null;
+      weeks.push({ monday: m, week, start: dayStartMs(m), end: dayStartMs(m + 7), ...b, entries, claim, base, carried: carry, worth: base + carry });
+      carry = claim ? 0 : base + carry;
     }
     bountyMemo = { key: memoKey, weeks };
     return weeks;
@@ -1569,13 +1581,14 @@
     const last = w[w.length - 1];
     return last && last.monday === mondayOf(today()) ? last : null;
   }
-  // Leaderboard bonus: name -> number of bounties won (optionally in one year).
+  // Leaderboard bonus: name -> { wins, points } from bounties (optionally in one year).
   function bountyWins(year) {
     const wins = new Map();
     for (const w of bountyWeeks()) {
       if (!w.claim || (year && !w.week.startsWith(`${year}-`))) continue;
       const who = (w.claim.data.uploadedBy || "").trim() || "Unknown";
-      wins.set(who, (wins.get(who) || 0) + 1);
+      const cur = wins.get(who) || { wins: 0, points: 0 };
+      wins.set(who, { wins: cur.wins + 1, points: cur.points + w.worth });
     }
     return wins;
   }
@@ -1593,7 +1606,7 @@
     // Someone else just claimed this week's bounty while the app was open.
     if (bountyEntriesLoaded && !hadClaim && now?.claim && !isMyEntry(now.claim.data)) {
       const who = (now.claim.data.uploadedBy || "Someone").trim();
-      showToast(`🎯 ${who} claimed this week's bounty: ${now.name}!`, { duration: 6000, onClick: openBounty });
+      showToast(`🎯 ${who} claimed this week's bounty: ${now.name} (+${now.worth} pts)!`, { duration: 6000, onClick: openBounty });
     }
     bountyEntriesLoaded = true;
     claimMyOldEntries();
@@ -1685,6 +1698,7 @@
         el("bountyRowValue").textContent = "";
       }
       el("bountyRowChip").hidden = Boolean(bounty.claim);
+      el("bountyRowChip").textContent = `${bounty.carried ? "🔥 " : "+"}${bounty.worth} pts`;
       el("bountyRowDot").hidden = flockSeen.bounty === weekKey;
     }
 
@@ -1961,7 +1975,7 @@
       </div>` : "";
     const past = weeks.filter((w) => w.monday !== b.monday).reverse();
     const fact = BOUNTY_FACTS[b.name] || null;
-    const tally = [...bountyWins()].sort((x, y) => y[1] - x[1] || x[0].localeCompare(y[0]));
+    const tally = [...bountyWins()].sort((x, y) => y[1].points - x[1].points || y[1].wins - x[1].wins || x[0].localeCompare(y[0]));
     bountyBody.innerHTML = `
       <div class="bounty-hero">
         ${art}
@@ -1978,11 +1992,11 @@
       ${draft}
       ${entries}
       ${fact ? `<div class="bounty-facts"><p><strong>Did you know?</strong> ${escapeHtml(fact[0])}</p><p><strong>Where to look:</strong> ${escapeHtml(fact[1])}</p></div>` : ""}
-      <p class="bounty-rule">First photo of the week wins <strong>+${BOUNTY_POINTS} points</strong>.</p>
-      ${tally.length ? `<div class="bounty-history"><h4>Bounty winners</h4><div class="bounty-tally">${tally.map(([who, n]) => `<span>${n === 1 ? "🎯" : "🏆"} ${escapeHtml(who)} × ${n}</span>`).join("")}</div></div>` : ""}
+      <p class="bounty-rule">First photo of the week wins <strong>+${b.worth} points</strong>${b.carried ? ` (${b.base} this week + ${b.carried} rolled over from unclaimed weeks 🔥)` : ""}. Nobody claims it? The points roll into next week.</p>
+      ${tally.length ? `<div class="bounty-history"><h4>Bounty winners</h4><div class="bounty-tally">${tally.map(([who, t]) => `<span>${t.wins === 1 ? "🎯" : "🏆"} ${escapeHtml(who)} × ${t.wins} · ${t.points} pts</span>`).join("")}</div></div>` : ""}
       ${past.length ? `<div class="bounty-history"><h4>Past bounties</h4><div class="bounty-past-list">${past.map((w) => w.claim ? `
-        <button type="button" class="bounty-past" data-full="${escapeHtml(w.claim.data.imageUrl || "")}"><span>${escapeHtml(w.name)}</span><span>${escapeHtml(entryName(w.claim))} ✓ · ${escapeHtml(shortDate(w.start))}</span></button>` : `
-        <div class="bounty-past"><span>${escapeHtml(w.name)}</span><span>Unclaimed · ${escapeHtml(shortDate(w.start))}</span></div>`).join("")}</div></div>` : ""}`;
+        <button type="button" class="bounty-past" data-full="${escapeHtml(w.claim.data.imageUrl || "")}"><span>${escapeHtml(w.name)}</span><span>${escapeHtml(entryName(w.claim))} ✓ +${w.worth} · ${escapeHtml(shortDate(w.start))}</span></button>` : `
+        <div class="bounty-past"><span>${escapeHtml(w.name)}</span><span>${w.worth} pts rolled over · ${escapeHtml(shortDate(w.start))}</span></div>`).join("")}</div></div>` : ""}`;
   }
   function clearBountyDraft() {
     if (bountyDraft) URL.revokeObjectURL(bountyDraft.url);
@@ -2046,10 +2060,11 @@
       });
       if (!storedUploader) setStoredUploader(uploadedBy);
       clearBountyDraft();
-      const claim = currentBounty()?.claim;
+      const claimWeek = currentBounty();
+      const claim = claimWeek?.claim;
       if (claim && isMyEntry(claim.data)) {
         launchConfetti();
-        showToast(`🎯 Bounty claimed! +${BOUNTY_POINTS} points.`, { duration: 6000 });
+        showToast(`🎯 Bounty claimed! +${claimWeek?.worth ?? ""} points.`, { duration: 6000 });
       } else {
         showToast("📸 Added to this week's bounty.", { duration: 3500 });
       }
@@ -4684,9 +4699,9 @@
       map.set(uploader, curr);
     }
     // Winning a weekly bounty is worth a flat bonus.
-    for (const [name, wins] of bountyWins(year)) {
+    for (const [name, won] of bountyWins(year)) {
       const curr = map.get(name) || { uploads: 0, points: 0 };
-      curr.points += wins * BOUNTY_POINTS;
+      curr.points += won.points;
       map.set(name, curr);
     }
     const rows = Array.from(map.entries()).map(([name, v]) => ({ name, ...v }));

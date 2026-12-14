@@ -83,6 +83,25 @@ function pickBounty(monday) {
   return { key: nameKey(name), name };
 }
 
+// Each week's own reward: 10 to 30 points in steps of 5 (the first week was
+// announced as 10). Keep in step with bountyBase() in index.html.
+function bountyBase(monday) {
+  const week = Math.round((monday - BOUNTY_FIRST_MONDAY) / 7);
+  if (week < 0) return 0;
+  if (week === 0) return 10;
+  return 10 + 5 * (hashString(`bounty-points:${week}`) % 5);
+}
+// What a week is worth: its own reward plus everything that went unclaimed
+// in the weeks straight before it. claimedWeeks: Set of week keys (YYYY-MM-DD).
+function bountyWorth(monday, claimedWeeks) {
+  let worth = 0;
+  for (let m = BOUNTY_FIRST_MONDAY; m <= monday; m += 7) {
+    worth = bountyBase(m) + worth;
+    if (m < monday && claimedWeeks.has(dayKey(m))) worth = 0;
+  }
+  return worth;
+}
+
 // Every post's species and time, oldest first (the same order the app uses).
 async function flockTimeline(db) {
   const snap = await db.collection("birdPhotos").select("birdName", "createdAt").get();
@@ -101,5 +120,5 @@ async function flockTimeline(db) {
 }
 
 module.exports = {
-  FLOCK_TZ, BOUNTY_BIRDS, nameKey, dayNumberOf, dayKey, mondayOf, dayStartMs, pickBounty, flockTimeline
+  FLOCK_TZ, BOUNTY_BIRDS, nameKey, dayNumberOf, dayKey, mondayOf, dayStartMs, keyToDay, pickBounty, bountyBase, bountyWorth, flockTimeline
 };

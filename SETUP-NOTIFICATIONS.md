@@ -187,7 +187,7 @@ These live in the **The flock** card under "Add a sighting". Nothing to set up.
   surprise until someone posts one); tap one to hear its call.
 - **🎯 Weekly bounty**: each Monday a very common Adelaide bird becomes the
   bounty. Add your photo of it in the bounty pop-up (it stays there, not on
-  the post wall); the first one of the week wins **+10 points**.
+  the post wall); the first one of the week wins that week's points (10 to 30, and unclaimed weeks roll over into the next).
 - **🎧 Daily Birdle**: one bird call a day, the same for everyone. Pick the
   bird from four of the flock's photos; fewer guesses is better. Scores show
   up for the whole flock and there's a share button for the group chat.
