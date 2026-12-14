@@ -13,14 +13,17 @@
 //   node tools/bird-silhouettes/build.mjs          # build everything
 //   node tools/bird-silhouettes/build.mjs --fresh  # forget cached lookups first
 //
-// Writes silhouettes/<id>.png (black on transparent, at most 192px) and
-// silhouettes/silhouettes.json, which maps each species name to its file.
+// Writes one sprite sheet, silhouettes/sprite-<hash>.png (every silhouette in a
+// square cell, black on transparent), and silhouettes/silhouettes.json, which
+// maps each species name to its cell. One file instead of hundreds, so phones
+// make a single request rather than a burst the host may refuse.
 // Species names that need a different search name reuse the "as" entries in
 // tools/bird-sounds/overrides.json. A silhouette that doesn't read well as a
 // bird can be skipped in tools/bird-silhouettes/overrides.json.
 
 import { readFile, writeFile, mkdir, rm, readdir, stat } from "node:fs/promises";
 import { existsSync } from "node:fs";
+import { createHash } from "node:crypto";
 import { execFile } from "node:child_process";
 import { promisify } from "node:util";
 import os from "node:os";
@@ -139,6 +142,7 @@ async function silhouetteForTaxon(name) {
   return out.length ? out : null;
 }
 
+const CELL = 128;   // px per sprite cell
 async function toPng(url, dest) {
   const src = path.join(WORK, `${path.basename(dest)}.src.png`);
   const res = await fetch(url, { headers: { "User-Agent": UA } });
@@ -146,7 +150,7 @@ async function toPng(url, dest) {
   await writeFile(src, Buffer.from(await res.arrayBuffer()));
   // Fit inside SIZE x SIZE, keep only the shape (grey + alpha) to stay tiny.
   await run("ffmpeg", ["-y", "-loglevel", "error", "-i", src,
-    "-vf", `scale=w=${SIZE}:h=${SIZE}:force_original_aspect_ratio=decrease:flags=lanczos,format=ya8`,
+    "-vf", `scale=w=${CELL - 8}:h=${CELL - 8}:force_original_aspect_ratio=decrease:flags=lanczos,format=rgba,pad=${CELL}:${CELL}:(ow-iw)/2:(oh-ih)/2:color=0x00000000`,
     "-frames:v", "1", dest]);
 }
 
@@ -212,17 +216,33 @@ async function main() {
     files[name] = used.get(pick.id).file;
   }
 
-  // Rebuild the folder from scratch so retired silhouettes don't linger.
-  for (const f of await readdir(OUT_DIR)) if (f.endsWith(".png")) await rm(path.join(OUT_DIR, f));
-  log(`Saving ${used.size} silhouettes…`);
-  await pool([...used.values()], 4, (u) => toPng(u.url, path.join(OUT_DIR, u.file)));
-  const genericFile = used.get(generic.id)?.file || `${generic.id.slice(0, 8)}.png`;
-  if (!used.has(generic.id)) await toPng(generic.url, path.join(OUT_DIR, genericFile));
+  // Every silhouette goes in one sprite sheet, generic first.
+  const cells = [generic, ...[...used.values()].filter((u) => u.id !== generic.id)];
+  const index = new Map(cells.map((c, i) => [c.id, i]));
+  const tiles = path.join(WORK, "tiles");
+  await rm(tiles, { recursive: true, force: true });
+  await mkdir(tiles, { recursive: true });
+  log(`Drawing ${cells.length} silhouettes…`);
+  await pool(cells.map((c, i) => ({ c, i })), 4, ({ c, i }) => toPng(c.url, path.join(tiles, `t${String(i).padStart(4, "0")}.png`)));
+  const cols = 16, rows = Math.ceil(cells.length / cols);
+  const sheet = path.join(WORK, "sprite.png");
+  await run("ffmpeg", ["-y", "-loglevel", "error", "-framerate", "1", "-i", path.join(tiles, "t%04d.png"),
+    "-vf", `tile=${cols}x${rows}:color=0x00000000,format=ya8`, "-frames:v", "1", sheet]);
+  const buf = await readFile(sheet);
+  const spriteName = `sprite-${createHash("sha1").update(buf).digest("hex").slice(0, 8)}.png`;
 
+  // Rebuild the folder from scratch so retired files don't linger.
+  for (const f of await readdir(OUT_DIR)) if (f.endsWith(".png")) await rm(path.join(OUT_DIR, f));
+  await writeFile(path.join(OUT_DIR, spriteName), buf);
+  const cellOf = {};
+  for (const [name, file] of Object.entries(files)) {
+    const u = [...used.values()].find((x) => x.file === file);
+    cellOf[name] = index.get(u.id);
+  }
   await writeFile(path.join(OUT_DIR, "silhouettes.json"), JSON.stringify({
     about: "Mystery silhouettes for the Birbdex, from PhyloPic (public domain). Built by tools/bird-silhouettes/build.mjs.",
-    generic: genericFile,
-    files
+    sprite: spriteName, cols, rows, generic: 0,
+    files: cellOf
   }));
   let bytes = 0;
   for (const f of await readdir(OUT_DIR)) bytes += (await stat(path.join(OUT_DIR, f))).size;
