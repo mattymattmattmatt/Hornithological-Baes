@@ -10,8 +10,8 @@
   },
   "Osprey": {
     "as": "Eastern Osprey",
-    "xc": 689270,
-    "start": 17.9
+    "xc": 573483,
+    "start": 0.0
   },
   "Hooded Plover": {
     "as": "Hooded Dotterel"
@@ -446,8 +446,8 @@
     "start": 2.9
   },
   "Greater Flamingo": {
-    "xc": 1139802,
-    "start": 35.9
+    "xc": 412013,
+    "start": 0.0
   },
   "Greater Sand Plover": {
     "xc": 982443,
@@ -710,8 +710,8 @@
     "start": 6.9
   },
   "Red-capped Parrot": {
-    "xc": 1006060,
-    "start": 5.9
+    "xc": 329176,
+    "start": 6.9
   },
   "Red-capped Plover": {
     "xc": 395985,
@@ -1103,5 +1103,41 @@
   "Chestnut-rumped Heathwren": {
     "xc": 288010,
     "start": 0.0
+  },
+  "Gouldian Finch": {
+    "xc": 125548,
+    "start": 3.9
+  },
+  "Laughing Kookaburra": {
+    "xc": 937217,
+    "start": 0.9
+  },
+  "Little Grassbird": {
+    "xc": 684506,
+    "start": 23.9
+  },
+  "Rufous Shrikethrush": {
+    "xc": 601353,
+    "start": 19.9
+  },
+  "Sarus Crane": {
+    "xc": 641688,
+    "start": 0.0
+  },
+  "Tawny Grassbird": {
+    "xc": 343552,
+    "start": 2.9
+  },
+  "Thick-billed Grasswren": {
+    "xc": 1024919,
+    "start": 1.9
+  },
+  "White-winged Chough": {
+    "xc": 1137103,
+    "start": 0.0
+  },
+  "Dusky Woodswallow": {
+    "xc": 365193,
+    "start": 26.9
   }
 }
