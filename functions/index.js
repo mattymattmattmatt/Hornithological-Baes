@@ -34,8 +34,6 @@ const DEAD_TOKEN_CODES = new Set([
 
 const { nameKey } = flock;
 
-// Must match BOUNTY_POINTS in index.html.
-const BOUNTY_POINTS = 10;
 
 // Flatten one or more fcmTokens query snapshots into a de-duped token → docRef map.
 function collectTokens(snaps, skip = () => false) {
@@ -210,21 +208,26 @@ exports.weeklyBounty = onSchedule({ schedule: "0 8 * * 1", timeZone: flock.FLOCK
   const pick = flock.pickBounty(monday);
   if (!pick) return;
   const species = pick.name;
+  // Unclaimed weeks roll their points into this one.
+  const entries = await db.collection("bountyEntries").select("week").get();
+  const claimed = new Set(entries.docs.map((d) => (d.get("week") || "").toString()));
+  const worth = flock.bountyWorth(monday, claimed);
+  const rolled = worth > flock.bountyBase(monday);
 
   const tokensSnap = await db.collection("fcmTokens").get();
   const refByToken = collectTokens([tokensSnap]);
   if (!refByToken.size) return;
   const { sent, total, pruned } = await sendToTokens(refByToken, {
     data: {
-      title: "🎯 This week's bounty",
-      body: `First to snap ${/^[aeiou]/i.test(species) ? "an" : "a"} ${species} by Sunday night wins ${BOUNTY_POINTS} points.`,
+      title: rolled ? `🎯 Bounty jackpot: ${worth} points!` : "🎯 This week's bounty",
+      body: `First to snap ${/^[aeiou]/i.test(species) ? "an" : "a"} ${species} by Sunday night wins ${worth} points${rolled ? " (last week's went unclaimed)" : ""}.`,
       tag: `bounty-${week}`,
       url: "./?open=bounty",
       open: "bounty"
     },
     webpush: { headers: { Urgency: "normal", TTL: "86400" } }
   });
-  console.log(`Bounty for ${week}: ${species}. Delivered ${sent}/${total}, pruned ${pruned}.`);
+  console.log(`Bounty for ${week}: ${species}, ${worth} pts. Delivered ${sent}/${total}, pruned ${pruned}.`);
 });
 
 // When someone is first to add a photo to this week's bounty, tell everyone else.
@@ -260,10 +263,14 @@ exports.notifyBountyClaim = onDocumentCreated("bountyEntries/{entryId}", async (
 
   const who = (entry.uploadedBy || "Someone").toString().trim();
   const what = (entry.species || "bounty birb").toString().trim();
+  const claimed = new Set();
+  const allEntries = await db.collection("bountyEntries").select("week").get();
+  allEntries.docs.forEach((d) => { const w = (d.get("week") || "").toString(); if (w !== week) claimed.add(w); });
+  const worth = /^\d{4}-\d{2}-\d{2}$/.test(week) ? flock.bountyWorth(flock.keyToDay(week), claimed) : 0;
   const { sent, total, pruned } = await sendToTokens(refByToken, {
     data: {
       title: "🎯 Bounty claimed!",
-      body: `${who} snapped this week's ${what} first.`,
+      body: `${who} snapped this week's ${what} first${worth ? ` and wins ${worth} points` : ""}.`,
       tag: `bounty-claim-${week}`,
       url: "./?open=bounty",
       open: "bounty",
