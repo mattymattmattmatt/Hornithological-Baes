@@ -51,7 +51,7 @@ def norm(s): return re.sub(r"[^a-z]", "", (s or "").lower())
 def taxon_photos(name, sci):
     # The English name first (matched against iNaturalist's main name only): some scientific names
     # in our list are out of date and now mean another bird (e.g. Trichoglossus haematodus).
-    for q, fields in [(name, ("preferred_common_name",)), (sci, ("name", "matched_term"))]:
+    for q, fields in [(name, ("preferred_common_name",)), (sci, ("name", "matched_term")), (name, ("matched_term",))]:
         if not q: continue
         j = get("https://api.inaturalist.org/v1/taxa?" + urllib.parse.urlencode({"q": q, "taxon_id": 3, "per_page": 10}))
         t = next((r for r in j.get("results", []) if r.get("rank") in ("species", "subspecies")

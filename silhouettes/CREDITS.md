@@ -310,7 +310,7 @@ Most silhouettes are traced from photos shared on [iNaturalist](https://www.inat
 | Musk Duck | [(c) Leo, some rights reserved (CC BY-NC-SA)](https://www.inaturalist.org/photos/69800) | CC BY-NC-SA |
 | Musk Lorikeet | [(c) patrickkavanagh, some rights reserved (CC BY)](https://www.inaturalist.org/photos/159048583) | CC BY |
 | Nankeen Night Heron | [(c) David McCorquodale, some rights reserved (CC BY-NC), uploaded by David McCorquodale](https://www.inaturalist.org/photos/29852321) | CC BY-NC |
-| Naretha Bluebonnet | [(c) Tim Bawden, some rights reserved (CC BY-NC), uploaded by Tim Bawden](https://www.inaturalist.org/photos/96432358) | CC BY-NC |
+| Naretha Bluebonnet | [(c) Ray Turnbull, some rights reserved (CC BY-NC), uploaded by Ray Turnbull](https://www.inaturalist.org/photos/43489988) | CC BY-NC |
 | New Holland Honeyeater | [(c) Anna Lanigan, some rights reserved (CC BY-NC-SA), uploaded by Anna Lanigan](https://www.inaturalist.org/photos/39719856) | CC BY-NC-SA |
 | New Zealand Pigeon | [(c) Andrew Townsend, some rights reserved (CC BY-NC), uploaded by Andrew Townsend](https://www.inaturalist.org/photos/119067934) | CC BY-NC |
 | New Zealand Pipit | [(c) Saryu Mae 前 朝琉, some rights reserved (CC BY), uploaded by Saryu Mae 前 朝琉](https://www.inaturalist.org/photos/412538283) | CC BY |
@@ -385,7 +385,7 @@ Most silhouettes are traced from photos shared on [iNaturalist](https://www.inat
 | Purple-crowned Lorikeet | [(c) Julius Simonelli, some rights reserved (CC BY-NC), uploaded by Julius Simonelli](https://www.inaturalist.org/photos/12304472) | CC BY-NC |
 | Purple-gaped Honeyeater | [(c) dawnborchardt, some rights reserved (CC BY-NC)](https://www.inaturalist.org/photos/346983378) | CC BY-NC |
 | Radjah Shelduck | [(c) Alec Karcz, some rights reserved (CC BY-NC), uploaded by Alec Karcz](https://www.inaturalist.org/photos/349964646) | CC BY-NC |
-| Rainbow Lorikeet | [(c) Rolf Lawrenz, some rights reserved (CC BY), uploaded by Rolf Lawrenz](https://www.inaturalist.org/photos/25878825) | CC BY |
+| Rainbow Lorikeet | [(c) lrathbone, some rights reserved (CC BY-NC)](https://www.inaturalist.org/photos/183374670) | CC BY-NC |
 | Rainbow Pitta | [(c) jo2023, some rights reserved (CC BY-NC)](https://www.inaturalist.org/photos/427041011) | CC BY-NC |
 | Red Collared-Dove | [(c) Catalina Tong, some rights reserved (CC BY-NC), uploaded by Catalina Tong](https://www.inaturalist.org/photos/11787373) | CC BY-NC |
 | Red Goshawk | [(c) Jason Searle, some rights reserved (CC BY-NC), uploaded by Jason Searle](https://www.inaturalist.org/photos/402722802) | CC BY-NC |
@@ -427,7 +427,7 @@ Most silhouettes are traced from photos shared on [iNaturalist](https://www.inat
 | Rufous Grasswren | [(c) lancelot239, bazı hakları saklıdır (CC BY-NC), yükleyen: lancelot239](https://www.inaturalist.org/photos/247496006) | CC BY-NC |
 | Rufous Night Heron | [(c) David McCorquodale, some rights reserved (CC BY-NC), uploaded by David McCorquodale](https://www.inaturalist.org/photos/29852321) | CC BY-NC |
 | Rufous Scrub-bird | [(c) Indra Bone, some rights reserved (CC BY-NC), uploaded by Indra Bone](https://www.inaturalist.org/photos/616274092) | CC BY-NC |
-| Rufous Shrikethrush | [(c) thewyldbornes, some rights reserved (CC BY-NC)](https://www.inaturalist.org/photos/444196600) | CC BY-NC |
+| Rufous Shrikethrush | [(c) Graham Winterflood, some rights reserved (CC BY-SA)](https://www.inaturalist.org/photos/587212560) | CC BY-SA |
 | Rufous Songlark | [(c) Ric Raftis, some rights reserved (CC BY-NC), uploaded by Ric Raftis](https://www.inaturalist.org/photos/163977472) | CC BY-NC |
 | Rufous Treecreeper | [(c) cressgil, some rights reserved (CC BY-NC)](https://www.inaturalist.org/photos/152656290) | CC BY-NC |
 | Rufous-banded Honeyeater | [(c) Mitch Rose, some rights reserved (CC BY-NC), uploaded by Mitch Rose](https://www.inaturalist.org/photos/257678658) | CC BY-NC |
@@ -539,6 +539,7 @@ Most silhouettes are traced from photos shared on [iNaturalist](https://www.inat
 | White-bellied Storm-Petrel | [(c) Marie Tarrant,  זכויות יוצרים חלקיות (CC BY-NC), הועלה על ידי Marie Tarrant](https://www.inaturalist.org/photos/177089890) | CC BY-NC |
 | White-browed Crake | [(c) Yovie Jehabut, some rights reserved (CC BY-NC), uploaded by Yovie Jehabut](https://www.inaturalist.org/photos/28900723) | CC BY-NC |
 | White-browed Treecreeper | [(c) Tom Tarrant, some rights reserved (CC BY-NC)](https://www.inaturalist.org/photos/565425) | CC BY-NC |
+| White-capped Albatross | [(c) cliffdorse, some rights reserved (CC BY-NC), uploaded by cliffdorse](https://www.inaturalist.org/photos/165371719) | CC BY-NC |
 | White-cheeked Honeyeater | [(c) lancelot239, some rights reserved (CC BY-NC), uploaded by lancelot239](https://www.inaturalist.org/photos/366406044) | CC BY-NC |
 | White-eared Honeyeater | [(c) Paul George, some rights reserved (CC BY-NC-SA), uploaded by Paul George](https://www.inaturalist.org/photos/32510906) | CC BY-NC-SA |
 | White-faced Heron | [(c) Caiden, some rights reserved (CC BY-NC), uploaded by Caiden](https://www.inaturalist.org/photos/463499188) | CC BY-NC |
