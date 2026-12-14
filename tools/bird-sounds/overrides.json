@@ -1139,5 +1139,25 @@
   "Dusky Woodswallow": {
     "xc": 365193,
     "start": 26.9
+  },
+  "White-browed Woodswallow": {
+    "xc": 393405,
+    "start": 28.9
+  },
+  "Masked Woodswallow": {
+    "xc": 924260,
+    "start": 24.9
+  },
+  "Black-faced Woodswallow": {
+    "xc": 428464,
+    "start": 28.9
+  },
+  "White-breasted Woodswallow": {
+    "xc": 351234,
+    "start": 33.9
+  },
+  "Little Woodswallow": {
+    "xc": 820502,
+    "start": 9.9
   }
 }

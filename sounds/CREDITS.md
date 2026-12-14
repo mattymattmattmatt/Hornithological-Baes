@@ -87,6 +87,7 @@ Thank you to the recordists below. Each clip is shared under the same licence as
 | Black-faced Cormorant | [XC181643](https://xeno-canto.org/181643) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Black-faced Cuckoo-shrike | [XC550680](https://xeno-canto.org/550680) | James Lambert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Black-faced Monarch | [XC1172481](https://xeno-canto.org/1172481) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Black-faced Woodswallow | [XC428464](https://xeno-canto.org/428464) | Nigel Jackett | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Black-fronted Dotterel | [XC396838](https://xeno-canto.org/396838) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Black-headed Honeyeater | [XC564300](https://xeno-canto.org/564300) | Ramit Singal | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Black-shouldered Kite | [XC360671](https://xeno-canto.org/360671) | José Carlos Sires | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
@@ -324,6 +325,7 @@ Thank you to the recordists below. Each clip is shared under the same licence as
 | Little Raven | [XC935842](https://xeno-canto.org/935842) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Little Ringed Plover | [XC1107841](https://xeno-canto.org/1107841) | Sonothèque ADVL | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | Little Wattlebird | [XC935532](https://xeno-canto.org/935532) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Little Woodswallow | [XC820502](https://xeno-canto.org/820502) | nick talbot | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Long-billed Corella | [XC953028](https://xeno-canto.org/953028) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Long-billed Dowitcher | [XC406405](https://xeno-canto.org/406405) | Patrik Åberg | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Long-tailed Finch | [XC326920](https://xeno-canto.org/326920) | Pieter de Groot Boersma | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
@@ -344,6 +346,7 @@ Thank you to the recordists below. Each clip is shared under the same licence as
 | Marsh Sandpiper | [XC383287](https://xeno-canto.org/383287) | Stanislas Wroza | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Masked Booby | [XC730160](https://xeno-canto.org/730160) | Alán Palacios | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Masked Lapwing | [XC586999](https://xeno-canto.org/586999) | James Lambert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Masked Woodswallow | [XC924260](https://xeno-canto.org/924260) | Louis Masarei | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Mistletoebird | [XC516484](https://xeno-canto.org/516484) | James Lambert | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Mossy-nest Swiftlet | [XC509546](https://xeno-canto.org/509546) | eloisa matheu | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Mugimaki Flycatcher | [XC486385](https://xeno-canto.org/486385) | Stanislas Wroza | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
@@ -608,8 +611,10 @@ Thank you to the recordists below. Each clip is shared under the same licence as
 | White Wagtail | [XC1088882](https://xeno-canto.org/1088882) | Thierry THOMAS | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | White-backed Swallow | [XC843044](https://xeno-canto.org/843044) | Zebedee Muller | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | White-bellied Sea Eagle | [XC355558](https://xeno-canto.org/355558) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| White-breasted Woodswallow | [XC351234](https://xeno-canto.org/351234) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | White-browed Crake | [XC1200392](https://xeno-canto.org/1200392) | Kim Chuah Lim | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | White-browed Treecreeper | [XC501832](https://xeno-canto.org/501832) | Mark Carter | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| White-browed Woodswallow | [XC393405](https://xeno-canto.org/393405) | Greg McLachlan | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | White-capped Albatross | [iNaturalist 267397509](https://www.inaturalist.org/observations/267397509) | Richard Littauer | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | White-cheeked Honeyeater | [XC1169806](https://xeno-canto.org/1169806) | Romuald Mikusek | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | White-chinned Petrel | [XC555376](https://xeno-canto.org/555376) | Émile Brisson-Curadeau | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
