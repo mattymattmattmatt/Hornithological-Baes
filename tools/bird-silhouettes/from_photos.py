@@ -49,12 +49,13 @@ def get(url, binary=False):
 def norm(s): return re.sub(r"[^a-z]", "", (s or "").lower())
 
 def taxon_photos(name, sci):
-    for q in [sci, name]:
+    # The English name first (matched against iNaturalist's main name only): some scientific names
+    # in our list are out of date and now mean another bird (e.g. Trichoglossus haematodus).
+    for q, fields in [(name, ("preferred_common_name",)), (sci, ("name", "matched_term"))]:
         if not q: continue
         j = get("https://api.inaturalist.org/v1/taxa?" + urllib.parse.urlencode({"q": q, "taxon_id": 3, "per_page": 10}))
         t = next((r for r in j.get("results", []) if r.get("rank") in ("species", "subspecies")
-                  and (norm(r.get("name")) == norm(q) or norm(r.get("matched_term")) == norm(q)
-                       or norm(r.get("preferred_common_name")) == norm(q))), None)
+                  and any(norm(r.get(f)) == norm(q) for f in fields)), None)
         if t:
             full = get(f"https://api.inaturalist.org/v1/taxa/{t['id']}")["results"][0]
             photos = [p["photo"] for p in full.get("taxon_photos", []) if (p["photo"].get("license_code") or "") in OK]

@@ -201,19 +201,21 @@ def current_names(name, sci):
     """The scientific name(s) to search under. iNaturalist's match for the common name wins:
     birds get moved and split (Rainbow Lorikeet was Trichoglossus haematodus, which now means
     the Coconut Lorikeet; Yellow-tailed Black-Cockatoo is now Zanda funerea)."""
-    def lookup(q):
+    def lookup(q, fields):
         try:
             j = json.loads(get("https://api.inaturalist.org/v1/taxa?" + urllib.parse.urlencode(
                 {"q": q, "taxon_id": 3, "rank": "species", "per_page": 10})))
         except Exception:
             return None
         for r in j.get("results", []):
-            if norm(q) in (norm(r.get("matched_term")), norm(r.get("name")), norm(r.get("preferred_common_name"))):
+            if norm(q) in (norm(r.get(f)) for f in fields):
                 return r["name"]
-    by_name = lookup(name)
+    # Only the bird's main English name counts: old or foreign alternative names can point
+    # elsewhere (iNaturalist lists "Brown Treecreeper" as another name for the American Brown Creeper).
+    by_name = lookup(name, ("preferred_common_name",))
     if by_name: return [by_name]
     names = [sci]
-    alt = lookup(sci)
+    alt = lookup(sci, ("matched_term", "name"))
     if alt and alt != sci: names.append(alt)
     return names
 
