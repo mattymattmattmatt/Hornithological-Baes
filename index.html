@@ -443,7 +443,7 @@
     .dex-tile.is-missing:disabled:hover{border-color:var(--border-subtle)}
     .dex-tile.is-missing .dex-art{background:transparent}
     .mystery{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none}
-    .mystery-sil{position:absolute;top:12%;left:14%;width:72%;height:76%;object-fit:contain;filter:brightness(0) invert(1);opacity:.2}
+    .mystery-sil{position:absolute;left:50%;top:50%;height:86%;aspect-ratio:1;transform:translate(-50%,-50%);background-repeat:no-repeat;filter:brightness(0) invert(1);opacity:.2}
     html[data-theme="morning"] .mystery-sil,html[data-theme="day"] .mystery-sil,html[data-theme="afternoon"] .mystery-sil{filter:brightness(0);opacity:.16}
     .mystery-q{position:relative;font-size:1.9rem;font-weight:800;line-height:1;color:var(--accent);text-shadow:0 1px 0 var(--bg-panel),0 0 12px var(--bg-panel)}
     .dex-tile.is-missing .dex-name{color:var(--text-muted);font-weight:500}
@@ -454,7 +454,7 @@
     .bounty-photo{appearance:none;padding:0;position:relative;width:84px;height:84px;border-radius:14px;overflow:hidden;border:1px solid var(--border-subtle);flex:none;background:var(--bg-panel);cursor:pointer}
     .bounty-photo img{width:100%;height:100%;object-fit:cover;display:block}
     .bounty-photo.is-mystery{cursor:default;border-style:dashed;background:transparent}
-    .bounty-photo.is-mystery .mystery-sil{opacity:.3;top:10%;left:10%;width:80%;height:80%;object-fit:contain}
+    .bounty-photo.is-mystery .mystery-sil{opacity:.3;height:92%}
     .bounty-in{font-size:.8rem;color:var(--text-muted);align-self:center}
     .bounty-draft{display:flex;gap:12px;align-items:flex-start;margin-top:12px;padding:10px;border-radius:14px;border:1px solid var(--border-subtle);background:var(--bg-panel)}
     .bounty-draft img{width:96px;height:96px;border-radius:10px;object-fit:cover;flex:none}
@@ -1749,34 +1749,49 @@
   // surprise until someone posts one. silhouettes/silhouettes.json maps each
   // species to the closest silhouette (built by tools/bird-silhouettes/build.mjs).
   const silhouettes = (() => {
-    const FALLBACK = "d42be981.png"; // a generic perched bird, if the list can't load
-    let files = null, generic = null, loading = null, failed = false;
+    let sheet = null, loading = null;
+    // Loads an image, retrying a couple of times on a flaky connection.
+    const preload = (url, tries = 3) => new Promise((resolve) => {
+      const img = new Image();
+      img.onload = () => resolve(true);
+      img.onerror = () => (tries > 1 ? setTimeout(() => preload(url, tries - 1).then(resolve), 1500) : resolve(false));
+      img.src = url;
+    });
     return {
       load() {
-        if (files) return Promise.resolve(true);
+        if (sheet) return Promise.resolve(true);
         if (!loading) {
           loading = fetch("silhouettes/silhouettes.json")
             .then((r) => (r.ok ? r.json() : null))
-            .then((j) => {
-              if (!j) return false;
-              files = new Map(Object.entries(j.files || {}).map(([name, f]) => [normalizeName(name), f]));
-              generic = j.generic || null;
+            .then(async (j) => {
+              if (!j || !/^[\w.-]+\.png$/.test(j.sprite || "")) return false;
+              const url = `silhouettes/${j.sprite}`;
+              if (!(await preload(url))) return false;
+              sheet = {
+                url, cols: j.cols, rows: j.rows, generic: j.generic || 0,
+                cells: new Map(Object.entries(j.files || {}).map(([name, n]) => [normalizeName(name), n]))
+              };
               return true;
             })
             .catch(() => false)
-            .then((ok) => { if (!ok) { loading = null; failed = true; } return true; });
+            .then((ok) => { if (!ok) loading = null; return ok; });
         }
         return loading;
       },
-      urlFor(name) {
-        const f = files?.get(normalizeName(name)) || generic || (failed ? FALLBACK : null);
-        return f && /^[\w.-]+$/.test(f) ? `silhouettes/${f}` : null;
+      // CSS for one species' cell of the sprite sheet, or null before it loads.
+      styleFor(name) {
+        if (!sheet) return null;
+        const n = Number(sheet.cells.get(normalizeName(name)) ?? sheet.generic);
+        const col = n % sheet.cols, row = Math.floor(n / sheet.cols);
+        const x = sheet.cols > 1 ? (col / (sheet.cols - 1)) * 100 : 0;
+        const y = sheet.rows > 1 ? (row / (sheet.rows - 1)) * 100 : 0;
+        return `background-image:url('${sheet.url}');background-size:${sheet.cols * 100}% ${sheet.rows * 100}%;background-position:${x.toFixed(4)}% ${y.toFixed(4)}%`;
       }
     };
   })();
   function mysteryArt(name, { question = true } = {}) {
-    const url = silhouettes.urlFor(name);
-    return `<span class="mystery" aria-hidden="true">${url ? `<img class="mystery-sil" src="${escapeHtml(url)}" alt="" loading="lazy" decoding="async" />` : ""}${question ? `<span class="mystery-q">?</span>` : ""}</span>`;
+    const style = silhouettes.styleFor(name);
+    return `<span class="mystery" aria-hidden="true">${style ? `<span class="mystery-sil" style="${style}"></span>` : ""}${question ? `<span class="mystery-q">?</span>` : ""}</span>`;
   }
 
   // ---------- Birbdex ----------
