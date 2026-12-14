@@ -4,10 +4,14 @@
     "as": "Magpie-lark"
   },
   "Australian Koel": {
-    "as": "Pacific Koel"
+    "as": "Pacific Koel",
+    "xc": 694102,
+    "start": 0.9
   },
   "Osprey": {
-    "as": "Eastern Osprey"
+    "as": "Eastern Osprey",
+    "xc": 573483,
+    "start": 0.0
   },
   "Hooded Plover": {
     "as": "Hooded Dotterel"
@@ -36,7 +40,9 @@
   "White-headed Pigeon": {
     "avoid": [
       "XC1169801 voice"
-    ]
+    ],
+    "xc": 351946,
+    "start": 7.9
   },
   "Common Bronzewing": {
     "avoid": [
@@ -50,13 +56,1108 @@
   },
   "Australian Pelican": {
     "avoid": [
-      "XC185637 voice"
+      "XC185637 voice",
+      "XC1073374 sounds like a European Turtle-Dove"
     ]
   },
   "Dusky Honeyeater": {
     "avoid": [
       "XC1096192 voice",
       "XC1072778 voice"
+    ],
+    "xc": 1091681,
+    "start": 14.9
+  },
+  "Albert's Lyrebird": {
+    "xc": 573817,
+    "start": 6.9
+  },
+  "Amur Falcon": {
+    "xc": 326869,
+    "start": 38.9
+  },
+  "Antarctic Prion": {
+    "xc": 622658,
+    "start": 28.9
+  },
+  "Arafura Shrikethrush": {
+    "xc": 118399,
+    "start": 8.9
+  },
+  "Ashy-bellied White-eye": {
+    "xc": 204975,
+    "start": 20.9
+  },
+  "Asian Dowitcher": {
+    "xc": 349045,
+    "start": 25.9
+  },
+  "Asian House-Martin": {
+    "xc": 19567,
+    "start": 3.9
+  },
+  "Asian Koel": {
+    "xc": 1069345,
+    "start": 1.9
+  },
+  "Australasian Fairy Tern": {
+    "xc": 609299,
+    "start": 8.9
+  },
+  "Australasian Shoveler": {
+    "xc": 1135487,
+    "start": 2.9
+  },
+  "Australian Boobook": {
+    "xc": 777794,
+    "start": 5.9
+  },
+  "Australian Bustard": {
+    "xc": 1170014,
+    "start": 84.9
+  },
+  "Australian Crake": {
+    "xc": 771557,
+    "start": 52.9
+  },
+  "Australian Golden Whistler": {
+    "xc": 1072326,
+    "start": 0.9
+  },
+  "Australian King Parrot": {
+    "xc": 1072300,
+    "start": 4.9
+  },
+  "Australian Masked Owl": {
+    "xc": 326933,
+    "start": 0.0
+  },
+  "Australian Owlet-nightjar": {
+    "xc": 1173984,
+    "start": 15.9
+  },
+  "Australian Pratincole": {
+    "xc": 815383,
+    "start": 14.9
+  },
+  "Australian Shelduck": {
+    "xc": 1033572,
+    "start": 7.9
+  },
+  "Australian Spotted Crake": {
+    "xc": 771557,
+    "start": 52.9
+  },
+  "Banded Honeyeater": {
+    "xc": 478253,
+    "start": 0.0
+  },
+  "Banded Lapwing": {
+    "xc": 570051,
+    "start": 14.9
+  },
+  "Bassian Thrush": {
+    "xc": 687857,
+    "start": 47.9
+  },
+  "Black Kite": {
+    "xc": 1106027,
+    "start": 0.0
+  },
+  "Black Tern": {
+    "xc": 918511,
+    "start": 0.0
+  },
+  "Black-bellied Plover": {
+    "xc": 560193,
+    "start": 0.9
+  },
+  "Black-breasted Buttonquail": {
+    "xc": 795616,
+    "start": 48.9
+  },
+  "Black-breasted Buzzard": {
+    "xc": 802888,
+    "start": 20.9
+  },
+  "Black-breasted Kite": {
+    "xc": 802888,
+    "start": 20.9
+  },
+  "Black-chinned Honeyeater": {
+    "xc": 372853,
+    "start": 0.0
+  },
+  "Black-eared Miner": {
+    "xc": 372256,
+    "start": 3.9
+  },
+  "Black-fronted Dotterel": {
+    "xc": 396838,
+    "start": 7.9
+  },
+  "Black-headed Honeyeater": {
+    "xc": 564300,
+    "start": 22.9
+  },
+  "Black-shouldered Kite": {
+    "xc": 360671,
+    "start": 0.0
+  },
+  "Black-tailed Godwit": {
+    "xc": 550184,
+    "start": 1.9
+  },
+  "Black-tailed Treecreeper": {
+    "xc": 924837,
+    "start": 9.9
+  },
+  "Black-throated Finch": {
+    "xc": 140149,
+    "start": 7.9
+  },
+  "Blue Petrel": {
+    "xc": 433198,
+    "start": 38.9
+  },
+  "Blue-breasted Quail": {
+    "xc": 1076265,
+    "start": 53.9
+  },
+  "Blue-faced Parrotfinch": {
+    "xc": 409174,
+    "start": 42.9
+  },
+  "Blue-winged Parrot": {
+    "xc": 288006,
+    "start": 0.9
+  },
+  "Bourke's Parrot": {
+    "xc": 195090,
+    "start": 0.0
+  },
+  "Bower's Shrikethrush": {
+    "xc": 641704,
+    "start": 29.9
+  },
+  "Brahminy Kite": {
+    "xc": 430881,
+    "start": 26.9
+  },
+  "Bridled Honeyeater": {
+    "xc": 980660,
+    "start": 2.9
+  },
+  "Bridled Tern": {
+    "xc": 612657,
+    "start": 3.9
+  },
+  "Broad-billed Flycatcher": {
+    "xc": 177483,
+    "start": 10.9
+  },
+  "Brown Booby": {
+    "xc": 335793,
+    "start": 5.9
+  },
+  "Brown Goshawk": {
+    "xc": 593946,
+    "start": 2.9
+  },
+  "Brown Honeyeater": {
+    "xc": 1198555,
+    "start": 6.9
+  },
+  "Brown Shrike": {
+    "xc": 936412,
+    "start": 1.9
+  },
+  "Brown Treecreeper": {
+    "xc": 384528,
+    "start": 0.0
+  },
+  "Brown-backed Honeyeater": {
+    "xc": 582474,
+    "start": 0.0
+  },
+  "Brown-headed Honeyeater": {
+    "xc": 393384,
+    "start": 4.9
+  },
+  "Budgerigar": {
+    "xc": 690349,
+    "start": 1.9
+  },
+  "Buller's Albatross": {
+    "xc": 926685,
+    "start": 34.9
+  },
+  "California Quail": {
+    "xc": 810395,
+    "start": 6.9
+  },
+  "Canary White-eye": {
+    "xc": 829622,
+    "start": 0.0
+  },
+  "Cape Gannet": {
+    "xc": 1079085,
+    "start": 28.9
+  },
+  "Carpentarian Grasswren": {
+    "xc": 924100,
+    "start": 68.9
+  },
+  "Chestnut Munia": {
+    "xc": 150792,
+    "start": 4.9
+  },
+  "Chestnut-backed Buttonquail": {
+    "xc": 479119,
+    "start": 14.9
+  },
+  "Chestnut-breasted Cuckoo": {
+    "xc": 613917,
+    "start": 69.9
+  },
+  "Chestnut-breasted Mannikin": {
+    "xc": 568601,
+    "start": 22.9
+  },
+  "Cinnamon Bittern": {
+    "xc": 644562,
+    "start": 34.9
+  },
+  "Collared Sparrowhawk": {
+    "xc": 299599,
+    "start": 8.9
+  },
+  "Common Myna": {
+    "xc": 1173502,
+    "start": 0.0
+  },
+  "Common Starling": {
+    "xc": 996281,
+    "start": 0.0
+  },
+  "Crested Pigeon": {
+    "xc": 354626,
+    "start": 4.9
+  },
+  "Crimson Chat": {
+    "avoid": [
+      "XC121704 sounds like a Singing Honeyeater"
     ]
+  },
+  "Crimson Finch": {
+    "xc": 582505,
+    "start": 17.9
+  },
+  "Diamond Firetail": {
+    "xc": 188778,
+    "start": 0.9
+  },
+  "Dunlin": {
+    "xc": 552749,
+    "start": 0.9
+  },
+  "Dusky Grasswren": {
+    "xc": 642665,
+    "start": 55.9
+  },
+  "Eastern Crowned Warbler": {
+    "xc": 992376,
+    "start": 0.9
+  },
+  "Eastern Curlew": {
+    "xc": 233203,
+    "start": 10.9
+  },
+  "Eastern Grass Owl": {
+    "xc": 660216,
+    "start": 4.9
+  },
+  "Eastern Rosella": {
+    "xc": 366519,
+    "start": 13.9
+  },
+  "Eastern Yellow Robin": {
+    "xc": 1062628,
+    "start": 0.0
+  },
+  "Emu": {
+    "xc": 577709,
+    "start": 6.9
+  },
+  "Eurasian Tree Sparrow": {
+    "xc": 1062520,
+    "start": 8.9
+  },
+  "European Roller": {
+    "xc": 924563,
+    "start": 0.9
+  },
+  "Fairy Martin": {
+    "xc": 517603,
+    "start": 41.9
+  },
+  "Fairy Pitta": {
+    "xc": 803866,
+    "start": 0.0
+  },
+  "Fairy Prion": {
+    "xc": 293334,
+    "start": 10.9
+  },
+  "Far Eastern Curlew": {
+    "xc": 233203,
+    "start": 10.9
+  },
+  "Fawn-breasted Bowerbird": {
+    "xc": 757389,
+    "start": 31.9
+  },
+  "Freckled Duck": {
+    "xc": 504654,
+    "start": 5.9
+  },
+  "Glossy Ibis": {
+    "xc": 937008,
+    "start": 2.9
+  },
+  "Golden-headed Cisticola": {
+    "xc": 674427,
+    "start": 55.9
+  },
+  "Gray Wagtail": {
+    "xc": 198587,
+    "start": 0.0
+  },
+  "Great Bowerbird": {
+    "xc": 756159,
+    "start": 9.9
+  },
+  "Great Egret": {
+    "xc": 591078,
+    "start": 0.0
+  },
+  "Great-winged Petrel": {
+    "xc": 1063222,
+    "start": 2.9
+  },
+  "Greater Flamingo": {
+    "xc": 412013,
+    "start": 0.0
+  },
+  "Greater Sand Plover": {
+    "xc": 982443,
+    "start": 0.0
+  },
+  "Green Catbird": {
+    "xc": 470624,
+    "start": 6.9
+  },
+  "Green Pygmy-Goose": {
+    "xc": 756131,
+    "start": 3.9
+  },
+  "Green Rosella": {
+    "xc": 496484,
+    "start": 0.9
+  },
+  "Grey Butcherbird": {
+    "xc": 1166257,
+    "start": 0.9
+  },
+  "Grey Goshawk": {
+    "xc": 572085,
+    "start": 35.9
+  },
+  "Grey-fronted Honeyeater": {
+    "xc": 924259,
+    "start": 44.9
+  },
+  "Grey-headed Albatross": {
+    "xc": 1078862,
+    "start": 53.9
+  },
+  "Grey-headed Honeyeater": {
+    "xc": 748636,
+    "start": 16.9
+  },
+  "Ground Parrot": {
+    "xc": 639481,
+    "start": 5.9
+  },
+  "Helmeted Guineafowl": {
+    "xc": 1059331,
+    "start": 0.9
+  },
+  "Inland Dotterel": {
+    "xc": 326739,
+    "start": 4.9
+  },
+  "Island Imperial-Pigeon": {
+    "xc": 32774,
+    "start": 57.9
+  },
+  "Jacky Winter": {
+    "xc": 811451,
+    "start": 16.9
+  },
+  "Juan Fernandez Petrel": {
+    "xc": 927078,
+    "start": 5.9
+  },
+  "Kalkadoon Grasswren": {
+    "xc": 924852,
+    "start": 27.9
+  },
+  "Kerguelen Petrel": {
+    "xc": 622680,
+    "start": 0.0
+  },
+  "Kerguelen Shag": {
+    "xc": 622663,
+    "start": 0.0
+  },
+  "Kimberley Honeyeater": {
+    "xc": 924853,
+    "start": 16.9
+  },
+  "King Quail": {
+    "xc": 1076265,
+    "start": 53.9
+  },
+  "Latham's Snipe": {
+    "xc": 1016803,
+    "start": 55.9
+  },
+  "Leaden Flycatcher": {
+    "xc": 818283,
+    "start": 7.9
+  },
+  "Lesser Sand Plover": {
+    "xc": 1101476,
+    "start": 0.9
+  },
+  "Lewin's Honeyeater": {
+    "xc": 1172484,
+    "start": 2.9
+  },
+  "Little Eagle": {
+    "xc": 621121,
+    "start": 4.9
+  },
+  "Little Friarbird": {
+    "xc": 1050051,
+    "start": 0.0
+  },
+  "Little Penguin": {
+    "xc": 1064206,
+    "start": 6.9
+  },
+  "Little Pied Cormorant": {
+    "xc": 794988,
+    "start": 0.0
+  },
+  "Long-tailed Finch": {
+    "xc": 326920,
+    "start": 4.9
+  },
+  "Lovely Fairywren": {
+    "xc": 382053,
+    "start": 17.9
+  },
+  "Macleay's Honeyeater": {
+    "xc": 175870,
+    "start": 0.0
+  },
+  "Magpie Goose": {
+    "xc": 776090,
+    "start": 1.9
+  },
+  "Mangrove Fantail": {
+    "xc": 430896,
+    "start": 6.9
+  },
+  "Marsh Sandpiper": {
+    "xc": 383287,
+    "start": 2.9
+  },
+  "Mistletoebird": {
+    "xc": 516484,
+    "start": 8.9
+  },
+  "Mugimaki Flycatcher": {
+    "xc": 486385,
+    "start": 0.0
+  },
+  "Musk Duck": {
+    "xc": 660684,
+    "start": 6.9
+  },
+  "Naretha Bluebonnet": {
+    "xc": 387526,
+    "start": 0.0
+  },
+  "New Holland Honeyeater": {
+    "xc": 1062595,
+    "start": 2.9
+  },
+  "New Zealand Pipit": {
+    "xc": 343597,
+    "start": 0.0
+  },
+  "Night Parrot": {
+    "xc": 352826,
+    "start": 0.0
+  },
+  "Noisy Miner": {
+    "xc": 593937,
+    "start": 0.9
+  },
+  "Northern Giant Petrel": {
+    "xc": 254065,
+    "start": 1.9
+  },
+  "Northern Wheatear": {
+    "xc": 838575,
+    "start": 0.0
+  },
+  "Opalton Grasswren": {
+    "xc": 956719,
+    "start": 15.9
+  },
+  "Oriental Plover": {
+    "xc": 493330,
+    "start": 9.9
+  },
+  "Pacific Black Duck": {
+    "xc": 495660,
+    "start": 5.9
+  },
+  "Pacific Golden-Plover": {
+    "xc": 962866,
+    "start": 1.9
+  },
+  "Pacific Gull": {
+    "xc": 826862,
+    "start": 1.9
+  },
+  "Pacific Koel": {
+    "xc": 694102,
+    "start": 0.9
+  },
+  "Pacific Swift": {
+    "xc": 485667,
+    "start": 30.9
+  },
+  "Painted Firetail": {
+    "xc": 492735,
+    "start": 2.9
+  },
+  "Papuan Spine-tailed Swift": {
+    "xc": 413093,
+    "start": 4.9
+  },
+  "Peaceful Dove": {
+    "xc": 331733,
+    "start": 0.0
+  },
+  "Pied Oystercatcher": {
+    "xc": 567793,
+    "start": 2.9
+  },
+  "Pink Cockatoo": {
+    "xc": 386595,
+    "start": 10.9
+  },
+  "Pink-eared Duck": {
+    "xc": 614562,
+    "start": 13.9
+  },
+  "Pomarine Jaeger": {
+    "xc": 184383,
+    "start": 0.0
+  },
+  "Princess Parrot": {
+    "xc": 488068,
+    "start": 82.9
+  },
+  "Purple-crowned Fairywren": {
+    "xc": 126445,
+    "start": 2.9
+  },
+  "Rainbow Pitta": {
+    "xc": 1170051,
+    "start": 13.9
+  },
+  "Red Knot": {
+    "xc": 1162054,
+    "start": 7.9
+  },
+  "Red Wattlebird": {
+    "xc": 672982,
+    "start": 1.9
+  },
+  "Red-backed Buttonquail": {
+    "xc": 841838,
+    "start": 4.9
+  },
+  "Red-browed Firetail": {
+    "xc": 571127,
+    "start": 6.9
+  },
+  "Red-capped Parrot": {
+    "xc": 329176,
+    "start": 6.9
+  },
+  "Red-capped Plover": {
+    "xc": 395985,
+    "start": 4.9
+  },
+  "Red-cheeked Parrot": {
+    "xc": 589035,
+    "start": 10.9
+  },
+  "Red-collared Lorikeet": {
+    "xc": 640481,
+    "start": 2.9
+  },
+  "Red-eared Firetail": {
+    "xc": 871041,
+    "start": 0.9
+  },
+  "Red-headed Honeyeater": {
+    "xc": 640532,
+    "start": 2.9
+  },
+  "Red-necked Crake": {
+    "xc": 346424,
+    "start": 65.9
+  },
+  "Red-winged Parrot": {
+    "xc": 641041,
+    "start": 0.0
+  },
+  "Regent Honeyeater": {
+    "xc": 659921,
+    "start": 0.0
+  },
+  "Rock Parrot": {
+    "xc": 943939,
+    "start": 2.9
+  },
+  "Rose-crowned Fruit-Dove": {
+    "xc": 380727,
+    "start": 3.9
+  },
+  "Ruff": {
+    "xc": 233522,
+    "start": 0.0
+  },
+  "Rufous Scrub-bird": {
+    "xc": 767760,
+    "start": 0.9
+  },
+  "Rufous-throated Honeyeater": {
+    "xc": 428855,
+    "start": 76.9
+  },
+  "Sahul Brush Cuckoo": {
+    "xc": 1104906,
+    "start": 2.9
+  },
+  "Satin Flycatcher": {
+    "xc": 177571,
+    "start": 2.9
+  },
+  "Scaly-breasted Lorikeet": {
+    "xc": 663438,
+    "start": 8.9
+  },
+  "Scarlet-chested Parrot": {
+    "xc": 781747,
+    "start": 26.9
+  },
+  "Sharp-tailed Sandpiper": {
+    "xc": 424284,
+    "start": 0.0
+  },
+  "Shining Bronze-Cuckoo": {
+    "xc": 335998,
+    "start": 0.0
+  },
+  "Shining Flycatcher": {
+    "xc": 641042,
+    "start": 43.9
+  },
+  "Short-billed Dowitcher": {
+    "xc": 651127,
+    "start": 0.0
+  },
+  "Shy Albatross": {
+    "xc": 1107149,
+    "start": 24.9
+  },
+  "Siberian Sand Plover": {
+    "xc": 1101476,
+    "start": 0.9
+  },
+  "Silver Gull": {
+    "xc": 495759,
+    "start": 8.9
+  },
+  "Silver-crowned Friarbird": {
+    "xc": 818988,
+    "start": 0.0
+  },
+  "Slaty-backed Gull": {
+    "xc": 283474,
+    "start": 46.9
+  },
+  "Slender-billed Prion": {
+    "xc": 863031,
+    "start": 6.9
+  },
+  "Slender-billed White-eye": {
+    "xc": 431052,
+    "start": 8.9
+  },
+  "Soft-plumaged Petrel": {
+    "xc": 927144,
+    "start": 39.9
+  },
+  "Southern Cassowary": {
+    "xc": 276905,
+    "start": 16.9
+  },
+  "Southern Emuwren": {
+    "xc": 1169639,
+    "start": 4.9
+  },
+  "Southern Royal Albatross": {
+    "xc": 395983,
+    "start": 65.9
+  },
+  "Spinifex Pigeon": {
+    "xc": 816185,
+    "start": 28.9
+  },
+  "Spiny-cheeked Honeyeater": {
+    "xc": 729346,
+    "start": 14.9
+  },
+  "Splendid Fairywren": {
+    "xc": 613902,
+    "start": 0.0
+  },
+  "Spotted Bowerbird": {
+    "xc": 327269,
+    "start": 7.9
+  },
+  "Spotted Dove": {
+    "xc": 877988,
+    "start": 2.9
+  },
+  "Spotted Shag": {
+    "xc": 664172,
+    "start": 97.9
+  },
+  "Spotted Whistling-Duck": {
+    "xc": 388886,
+    "start": 20.9
+  },
+  "Square-tailed Kite": {
+    "xc": 494230,
+    "start": 9.9
+  },
+  "Stephan's Dove": {
+    "xc": 543534,
+    "start": 29.9
+  },
+  "Striated Grasswren": {
+    "xc": 760358,
+    "start": 14.9
+  },
+  "Striated Heron": {
+    "xc": 1150327,
+    "start": 0.0
+  },
+  "Striped Honeyeater": {
+    "xc": 781836,
+    "start": 3.9
+  },
+  "Strong-billed Honeyeater": {
+    "xc": 572509,
+    "start": 3.9
+  },
+  "Subantarctic Shearwater": {
+    "xc": 583627,
+    "start": 17.9
+  },
+  "Superb Fruit-Dove": {
+    "xc": 1072815,
+    "start": 2.9
+  },
+  "Swamp Harrier": {
+    "xc": 503668,
+    "start": 3.9
+  },
+  "Tawny Frogmouth": {
+    "xc": 697079,
+    "start": 10.9
+  },
+  "Tawny-crowned Honeyeater": {
+    "xc": 166675,
+    "start": 36.9
+  },
+  "Tree Martin": {
+    "xc": 200632,
+    "start": 8.9
+  },
+  "Uniform Swiftlet": {
+    "xc": 412947,
+    "start": 6.9
+  },
+  "Varied Lorikeet": {
+    "xc": 287809,
+    "start": 15.9
+  },
+  "Wandering Albatross": {
+    "xc": 623847,
+    "start": 0.9
+  },
+  "Welcome Swallow": {
+    "xc": 640432,
+    "start": 0.9
+  },
+  "Westland Petrel": {
+    "xc": 666563,
+    "start": 78.9
+  },
+  "Whistling Kite": {
+    "xc": 351219,
+    "start": 0.0
+  },
+  "White-chinned Petrel": {
+    "xc": 555376,
+    "start": 9.9
+  },
+  "White-faced Storm-Petrel": {
+    "xc": 1083184,
+    "start": 27.9
+  },
+  "White-fronted Chat": {
+    "xc": 1199717,
+    "start": 7.9
+  },
+  "White-headed Petrel": {
+    "xc": 623803,
+    "start": 31.9
+  },
+  "White-plumed Honeyeater": {
+    "xc": 1197939,
+    "start": 0.9
+  },
+  "White-tailed Tropicbird": {
+    "xc": 403982,
+    "start": 3.9
+  },
+  "White-throated Honeyeater": {
+    "xc": 935474,
+    "start": 13.9
+  },
+  "White-throated Needletail": {
+    "xc": 383403,
+    "start": 8.9
+  },
+  "Willie Wagtail": {
+    "xc": 1170176,
+    "start": 0.0
+  },
+  "Wilson's Phalarope": {
+    "xc": 877030,
+    "start": 0.0
+  },
+  "Wompoo Fruit-Dove": {
+    "xc": 1070866,
+    "start": 23.9
+  },
+  "Yellow Honeyeater": {
+    "xc": 405165,
+    "start": 0.0
+  },
+  "Yellow-billed Spoonbill": {
+    "xc": 1091480,
+    "start": 7.9
+  },
+  "Yellow-tailed Black-Cockatoo": {
+    "avoid": [
+      "XC1166624 sounds like a Morepork"
+    ],
+    "xc": 1072249,
+    "start": 1.9
+  },
+  "Yellow-throated Honeyeater": {
+    "xc": 564673,
+    "start": 17.9
+  },
+  "Yellow-throated Miner": {
+    "xc": 355092,
+    "start": 1.9
+  },
+  "Yellow-tinted Honeyeater": {
+    "xc": 601963,
+    "start": 33.9
+  },
+  "Yellow-tufted Honeyeater": {
+    "xc": 382239,
+    "start": 35.9
+  },
+  "Blue-billed Duck": {
+    "xc": 616992,
+    "start": 18.9
+  },
+  "Chestnut-quilled Rock-Pigeon": {
+    "xc": 1046170,
+    "start": 1.9
+  },
+  "Newell's Shearwater": {
+    "xc": 416522,
+    "start": 13.9
+  },
+  "Partridge Pigeon": {
+    "xc": 436981,
+    "start": 72.9
+  },
+  "Red-capped Flowerpecker": {
+    "xc": 141236,
+    "start": 1.9
+  },
+  "Sanderling": {
+    "xc": 1064467,
+    "start": 0.0
+  },
+  "Squatter Pigeon": {
+    "xc": 196947,
+    "start": 0.0
+  },
+  "Asian Brown Flycatcher": {
+    "xc": 1070119,
+    "start": 0.0
+  },
+  "Baillon's Crake": {
+    "xc": 1185103,
+    "start": 0.0
+  },
+  "Carnaby's Black-Cockatoo": {
+    "xc": 1181653,
+    "start": 2.9
+  },
+  "Double-barred Finch": {
+    "xc": 605828,
+    "start": 0.0
+  },
+  "Golden Bowerbird": {
+    "xc": 334919,
+    "start": 1.9
+  },
+  "Papuan Pitta": {
+    "xc": 431056,
+    "start": 22.9
+  },
+  "Siberian Blue Robin": {
+    "xc": 975563,
+    "start": 8.9
+  },
+  "Stilt Sandpiper": {
+    "xc": 145914,
+    "start": 0.9
+  },
+  "Swinhoe's Storm-Petrel": {
+    "xc": 755168,
+    "start": 29.9
+  },
+  "Tasmanian Nativehen": {
+    "xc": 503539,
+    "start": 1.9
+  },
+  "White-browed Crake": {
+    "xc": 1200392,
+    "start": 3.9
+  },
+  "Black Butcherbird": {
+    "xc": 744336,
+    "start": 28.9
+  },
+  "Brolga": {
+    "xc": 602967,
+    "start": 2.9
+  },
+  "Cattle Egret": {
+    "xc": 800987,
+    "start": 7.9
+  },
+  "Chestnut-rumped Heathwren": {
+    "xc": 288010,
+    "start": 0.0
+  },
+  "Gouldian Finch": {
+    "xc": 125548,
+    "start": 3.9
+  },
+  "Laughing Kookaburra": {
+    "xc": 937217,
+    "start": 0.9
+  },
+  "Little Grassbird": {
+    "xc": 684506,
+    "start": 23.9
+  },
+  "Rufous Shrikethrush": {
+    "xc": 601353,
+    "start": 19.9
+  },
+  "Sarus Crane": {
+    "xc": 641688,
+    "start": 0.0
+  },
+  "Tawny Grassbird": {
+    "xc": 343552,
+    "start": 2.9
+  },
+  "Thick-billed Grasswren": {
+    "xc": 1024919,
+    "start": 1.9
+  },
+  "White-winged Chough": {
+    "xc": 1137103,
+    "start": 0.0
+  },
+  "Dusky Woodswallow": {
+    "xc": 365193,
+    "start": 26.9
+  },
+  "White-browed Woodswallow": {
+    "xc": 393405,
+    "start": 28.9
+  },
+  "Masked Woodswallow": {
+    "xc": 924260,
+    "start": 24.9
+  },
+  "Black-faced Woodswallow": {
+    "xc": 428464,
+    "start": 28.9
+  },
+  "White-breasted Woodswallow": {
+    "xc": 351234,
+    "start": 33.9
+  },
+  "Little Woodswallow": {
+    "xc": 820502,
+    "start": 9.9
   }
 }

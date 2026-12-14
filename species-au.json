@@ -117,14 +117,6 @@
       "rarity": "common"
     },
     {
-      "name": "Australian Golden-faced Honeyeater",
-      "rarity": "common"
-    },
-    {
-      "name": "Australian Grasswren",
-      "rarity": "uncommon"
-    },
-    {
       "name": "Australian Hobby",
       "rarity": "common"
     },
@@ -197,10 +189,6 @@
       "rarity": "uncommon"
     },
     {
-      "name": "Australian Spotted Owlet-nightjar",
-      "rarity": "common"
-    },
-    {
       "name": "Australian Swiftlet",
       "rarity": "common"
     },
@@ -213,12 +201,28 @@
       "rarity": "very_common"
     },
     {
-      "name": "Australian Wood Owl",
+      "name": "Dusky Woodswallow",
       "rarity": "common"
     },
     {
-      "name": "Australian Woodswallow",
+      "name": "White-browed Woodswallow",
       "rarity": "common"
+    },
+    {
+      "name": "Masked Woodswallow",
+      "rarity": "common"
+    },
+    {
+      "name": "Black-faced Woodswallow",
+      "rarity": "common"
+    },
+    {
+      "name": "White-breasted Woodswallow",
+      "rarity": "common"
+    },
+    {
+      "name": "Little Woodswallow",
+      "rarity": "uncommon"
     },
     {
       "name": "Azure Kingfisher",
@@ -726,10 +730,6 @@
     },
     {
       "name": "Common Swift",
-      "rarity": "common"
-    },
-    {
-      "name": "Common Swiftlet",
       "rarity": "common"
     },
     {

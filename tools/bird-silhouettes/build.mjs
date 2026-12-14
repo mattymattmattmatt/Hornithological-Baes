@@ -17,6 +17,8 @@
 // square cell, black on transparent), and silhouettes/silhouettes.json, which
 // maps each species name to its cell. One file instead of hundreds, so phones
 // make a single request rather than a burst the host may refuse.
+// Then run from_photos.py to give the species PhyloPic didn't draw a shape of
+// their own, cut from an iNaturalist photo.
 // Species names that need a different search name reuse the "as" entries in
 // tools/bird-sounds/overrides.json. A silhouette that doesn't read well as a
 // bird can be skipped in tools/bird-silhouettes/overrides.json.
@@ -201,6 +203,7 @@ async function main() {
   if (!generic) throw new Error("PhyloPic has no public-domain bird silhouette; can't continue.");
 
   const files = {};
+  const exact = [];   // species PhyloPic drew themselves
   const levels = { species: 0, genus: 0, family: 0, order: 0, generic: 0 };
   const used = new Map();   // image id -> file name
   for (const name of species) {
@@ -212,6 +215,7 @@ async function main() {
     }
     pick = pick || generic;
     levels[level]++;
+    if (level === "species") exact.push(name);
     if (!used.has(pick.id)) used.set(pick.id, { file: `${pick.id.slice(0, 8)}.png`, ...pick });
     files[name] = used.get(pick.id).file;
   }
@@ -241,7 +245,7 @@ async function main() {
   }
   await writeFile(path.join(OUT_DIR, "silhouettes.json"), JSON.stringify({
     about: "Mystery silhouettes for the Birbdex, from PhyloPic (public domain). Built by tools/bird-silhouettes/build.mjs.",
-    sprite: spriteName, cols, rows, generic: 0,
+    sprite: spriteName, cols, rows, generic: 0, exact,
     files: cellOf
   }));
   let bytes = 0;

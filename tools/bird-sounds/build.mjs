@@ -14,6 +14,10 @@
 //   node tools/bird-sounds/build.mjs                   # add clips that are missing
 //   node tools/bird-sounds/build.mjs --only "Galah"    # rebuild one or more species (comma-separated)
 //   node tools/bird-sounds/build.mjs --force           # rebuild every clip
+//   node tools/bird-sounds/build.mjs --credits-only    # just rewrite CREDITS.md
+//
+// tools/bird-sounds/birdnet_pick.py re-picks clips with BirdNET listening, so
+// each one really is its bird; run it after this script.
 //
 // Don't like a clip? Edit tools/bird-sounds/overrides.json, e.g.
 //   "Galah":                  { "xc": 123456, "start": 2.5 }   pin a xeno-canto recording
@@ -519,6 +523,7 @@ async function main() {
   let manifest = { clips: {} };
   try { manifest = JSON.parse(await readFile(MANIFEST, "utf8")); } catch {}
   const clips = manifest.clips || {};
+  if (args["credits-only"]) return finish(clips);   // after birdnet_pick.py
 
   const only = typeof args.only === "string"
     ? new Set(args.only.split(",").map((s) => normName(s)).filter(Boolean))
