@@ -1087,5 +1087,21 @@
   "White-browed Crake": {
     "xc": 1200392,
     "start": 3.9
+  },
+  "Black Butcherbird": {
+    "xc": 744336,
+    "start": 28.9
+  },
+  "Brolga": {
+    "xc": 602967,
+    "start": 2.9
+  },
+  "Cattle Egret": {
+    "xc": 800987,
+    "start": 7.9
+  },
+  "Chestnut-rumped Heathwren": {
+    "xc": 288010,
+    "start": 0.0
   }
 }
