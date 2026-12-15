@@ -544,6 +544,56 @@
     .wrapped-card{width:100%;max-width:270px;border-radius:14px;border:1px solid var(--border-subtle);box-shadow:0 14px 34px rgba(0,0,0,.3)}
     .wrapped-nav{display:flex;justify-content:space-between;align-items:center;padding:0 14px 14px;gap:8px}
     .wrapped-nav .birdle-note{flex:1;text-align:center}
+
+    /* ---------- Badges ---------- */
+    .rankings-name{appearance:none;border:0;background:none;padding:0;font:inherit;color:inherit;cursor:pointer;text-decoration:underline dotted;text-underline-offset:3px}
+    .name-pins{display:inline-flex;align-items:center;gap:2px;vertical-align:middle;margin-left:3px}
+    .name-pin{width:20px;height:20px;object-fit:contain;filter:drop-shadow(0 1px 1px rgba(0,0,0,.35))}
+    .name-streak{font-size:.72rem;font-weight:700;color:#f97316;margin-left:2px}
+    .trophy-people{display:flex;gap:6px;overflow-x:auto;padding:2px 0 8px;scrollbar-width:thin}
+    .trophy-person{flex:none;appearance:none;border:1px solid var(--border-subtle);background:var(--bg-elevated);color:var(--text-main);border-radius:999px;padding:5px 11px;font:inherit;font-size:.8rem;cursor:pointer}
+    .trophy-person.is-on{background:var(--accent);border-color:var(--accent);color:#fff}
+    .trophy-body{max-height:min(70vh,620px);overflow-y:auto;padding-right:2px}
+    .trophy-section{margin:10px 0 4px;font-size:.78rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--text-muted)}
+    .trophy-month{display:flex;gap:12px;align-items:center;padding:10px;border-radius:14px;background:var(--accent-soft);border:1px solid var(--accent-strong);margin-bottom:6px}
+    .trophy-month img{width:64px;height:64px;flex:none}
+    .trophy-month small{color:var(--text-muted)}
+    .trophy-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px}
+    .trophy-tile{appearance:none;border:1px solid var(--border-subtle);background:var(--bg-elevated);color:var(--text-main);border-radius:14px;padding:8px 6px 7px;font:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center}
+    .trophy-tile img{width:64px;height:64px;object-fit:contain;transition:transform .2s ease}
+    .trophy-tile:hover img{transform:scale(1.06) rotate(-3deg)}
+    .trophy-tile .t-name{font-size:.72rem;font-weight:600;line-height:1.15}
+    .trophy-tile .t-sub{font-size:.66rem;color:var(--text-muted);line-height:1.15}
+    .trophy-tile.is-locked img{filter:grayscale(1) brightness(.75);opacity:.35}
+    html[data-theme="morning"] .trophy-tile.is-locked img,html[data-theme="day"] .trophy-tile.is-locked img,html[data-theme="afternoon"] .trophy-tile.is-locked img{filter:grayscale(1);opacity:.4}
+    .trophy-tile.is-held{border-color:#f5c542;box-shadow:0 0 0 1px #f5c54255,0 0 16px #f5c54233}
+    .trophy-tile.is-shame{border-color:#9ca3af88}
+    .badge-reveal{position:fixed;inset:0;z-index:2000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;background:radial-gradient(circle at 50% 40%,rgba(40,32,90,.97),rgba(3,4,14,.99) 70%);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;opacity:0;transition:opacity .45s ease;overflow:hidden;padding:16px}
+    .badge-reveal.show{opacity:1}
+    .badge-reveal[hidden]{display:none}
+    .badge-reveal-rays{position:absolute;left:50%;top:40%;width:160vmax;height:160vmax;transform:translate(-50%,-50%);background:repeating-conic-gradient(from 0deg,rgba(255,214,102,.13) 0deg 7deg,transparent 7deg 22deg);mask-image:radial-gradient(circle,#000 0,transparent 55%);-webkit-mask-image:radial-gradient(circle,#000 0,transparent 55%);animation:rays-spin 26s linear infinite;pointer-events:none}
+    @keyframes rays-spin{to{transform:translate(-50%,-50%) rotate(360deg)}}
+    .badge-reveal-stage{position:relative;width:min(78vw,380px);aspect-ratio:1;transform:scale(.2) translateY(60px);opacity:0;transition:transform 1.1s cubic-bezier(.17,1.2,.35,1),opacity .6s ease}
+    .badge-reveal.show .badge-reveal-stage{transform:none;opacity:1}
+    .badge-reveal-stage::before{content:"";position:absolute;inset:12%;border-radius:50%;background:radial-gradient(circle,rgba(255,220,120,.55),rgba(255,180,60,.12) 55%,transparent 70%);filter:blur(10px);animation:glow-pulse 2.4s ease-in-out infinite}
+    @keyframes glow-pulse{50%{transform:scale(1.12);opacity:.7}}
+    .badge-reveal-stage model-viewer{position:absolute;inset:0;width:100%;height:100%;background:transparent;--poster-color:transparent;--progress-bar-height:0}
+    .badge-reveal-stage .spin-img{position:absolute;inset:8%;width:84%;height:84%;object-fit:contain;animation:coin-spin 6s linear infinite}
+    @keyframes coin-spin{0%{transform:perspective(900px) rotateY(0)}100%{transform:perspective(900px) rotateY(360deg)}}
+    .badge-reveal-stage .sheen{position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.38) 48%,transparent 60%);background-size:250% 100%;mix-blend-mode:screen;animation:sheen 3.2s ease-in-out infinite;-webkit-mask:radial-gradient(circle,#000 38%,transparent 42%);mask:radial-gradient(circle,#000 38%,transparent 42%)}
+    @keyframes sheen{0%{background-position:140% 0}60%,100%{background-position:-60% 0}}
+    .badge-reveal-sparkles{position:absolute;inset:0;pointer-events:none}
+    .badge-reveal-sparkles i{position:absolute;width:var(--s,10px);height:var(--s,10px);background:radial-gradient(circle,#fff 0,#ffe08a 35%,transparent 70%);clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);opacity:0;animation:twinkle var(--d,2.4s) ease-in-out var(--w,0s) infinite}
+    @keyframes twinkle{0%,100%{opacity:0;transform:scale(.3) rotate(0)}50%{opacity:1;transform:scale(1) rotate(90deg)}}
+    .badge-reveal-sparkles b{position:absolute;left:50%;top:40%;width:8px;height:8px;border-radius:2px;opacity:0;animation:burst 1.6s cubic-bezier(.1,.8,.3,1) var(--w,.5s) forwards}
+    @keyframes burst{0%{opacity:1;transform:translate(-50%,-50%)}100%{opacity:0;transform:translate(calc(-50% + var(--x)),calc(-50% + var(--y))) rotate(var(--r))}}
+    .badge-reveal-text{position:relative;text-align:center;max-width:420px;transform:translateY(20px);opacity:0;transition:all .6s ease .7s}
+    .badge-reveal.show .badge-reveal-text{transform:none;opacity:1}
+    .badge-reveal-kicker{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:#ffd666;font-weight:700}
+    .badge-reveal-name{font-size:1.6rem;font-weight:800;margin:4px 0;background:linear-gradient(90deg,#fff3c4,#ffd666,#fff3c4);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .badge-reveal-how{font-size:.88rem;color:#d1d5db;margin-bottom:14px}
+    .badge-reveal-text button{appearance:none;border:0;border-radius:999px;padding:10px 30px;font:inherit;font-weight:700;font-size:.95rem;color:#2a1a00;background:linear-gradient(180deg,#ffe08a,#f5b83d);box-shadow:0 6px 20px rgba(245,184,61,.35);cursor:pointer}
+    @media (prefers-reduced-motion: reduce){.badge-reveal-rays,.badge-reveal-stage .spin-img,.badge-reveal-sparkles i,.badge-reveal-stage .sheen{animation:none}}
   </style>
 </head>
 <body>
@@ -658,6 +708,14 @@
             <span class="flock-sub">Your year with the flock</span>
           </span>
           <span class="flock-end"><span class="flock-dot" id="wrappedRowDot" hidden></span></span>
+        </button>
+        <button type="button" class="flock-row" id="trophyRow">
+          <span class="flock-icon" aria-hidden="true">🏅</span>
+          <span class="flock-text">
+            <span class="flock-label">Trophies</span>
+            <span class="flock-sub" id="trophyRowSub">Badges, crowns and this month's pin</span>
+          </span>
+          <span class="flock-end"><span class="flock-dot" id="trophyRowDot" hidden></span><span id="trophyRowValue"></span></span>
         </button>
       </div>
     </section>
@@ -849,6 +907,32 @@
         <button id="commentSend" class="comment-send">Post Chirp</button>
       </div>
     </div>
+  </div>
+</div>
+
+<div id="trophyModalBackdrop" class="modal-backdrop">
+  <div class="modal modal-wide" role="dialog" aria-modal="true" aria-labelledby="trophyTitle">
+    <div class="modal-header">
+      <div>
+        <h3 id="trophyTitle">Trophies</h3>
+        <small id="trophySub"></small>
+      </div>
+      <button id="trophyClose" class="modal-cancel" type="button">Close</button>
+    </div>
+    <div id="trophyPeople" class="trophy-people"></div>
+    <div id="trophyBody" class="trophy-body"></div>
+  </div>
+</div>
+
+<div id="badgeReveal" class="badge-reveal" hidden>
+  <div class="badge-reveal-rays" aria-hidden="true"></div>
+  <div class="badge-reveal-sparkles" id="badgeRevealSparkles" aria-hidden="true"></div>
+  <div class="badge-reveal-stage" id="badgeRevealStage"></div>
+  <div class="badge-reveal-text">
+    <div class="badge-reveal-kicker" id="badgeRevealKicker">Badge unlocked</div>
+    <div class="badge-reveal-name" id="badgeRevealName"></div>
+    <div class="badge-reveal-how" id="badgeRevealHow"></div>
+    <button type="button" class="modal-accent" id="badgeRevealOk">Nice!</button>
   </div>
 </div>
 
@@ -1111,7 +1195,28 @@
   let speciesLoaded = false;
   let speciesLoadError = false;
 
-  const normalizeName = (s) => (s || "").trim().toLowerCase().replace(/[’‘]/g, "'").replace(/[–—]/g, "-").replace(/\s+/g, " ");
+  // Birds that were in the list twice under two names: posts under the old name count as the kept one.
+  // Keep in step with NAME_ALIASES in functions/flock.js.
+  const NAME_ALIASES = {
+    "australian crake": "australian spotted crake",
+    "australian koel": "pacific koel",
+    "black-breasted kite": "black-breasted buzzard",
+    "black-winged stilt": "pied stilt",
+    "blue-breasted quail": "king quail",
+    "bush thick-knee": "bush stone-curlew",
+    "clamorous reed warbler": "australian reed-warbler",
+    "eastern osprey": "osprey",
+    "far eastern curlew": "eastern curlew",
+    "maned duck": "australian wood duck",
+    "pacific heron": "white-necked heron",
+    "pacific swift": "fork-tailed swift",
+    "rufous night heron": "nankeen night heron",
+    "scarlet myzomela": "scarlet honeyeater"
+  };
+  const normalizeName = (s) => {
+    const k = (s || "").trim().toLowerCase().replace(/[’‘]/g, "'").replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return NAME_ALIASES[k] || k;
+  };
 
   function normalizeRarity(r) {
     const v = (r || "").toString().trim().toLowerCase();
@@ -1674,6 +1779,356 @@
     return null;
   }
 
+  // ---------- Badges ----------
+  // Worked out on every phone from the posts and bounty entries, so nothing new
+  // is stored. Crowns and shame badges belong to one person at a time and move
+  // as people post; the rest are kept once earned. Art: badges/<id>.png (the
+  // small pin) and badges/<id>.glb (the 3D model for the unlock moment), made
+  // by tools/badges.
+  const MONTH_NAMES = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+  const BOTM_BIRDS = ["Australian Pelican", "Red-necked Avocet", "Yellow-tailed Black-Cockatoo", "Laughing Kookaburra",
+    "Eastern Spinebill", "Tawny Frogmouth", "Crimson Rosella", "New Holland Honeyeater", "Superb Fairywren",
+    "Black-shouldered Kite", "Musk Lorikeet", "Australian Kestrel"];
+  const STREAK_TIERS = [4, 8, 12, 26, 52];
+  const DEX_TIERS = [10, 25, 50, 100, 150];
+  const DODO_DAYS = 30, DROUGHT_DAYS = 14, TWITCH_HOURS = 48;
+  const BADGES = [
+    { id: "golden-binoculars", kind: "crown", name: "Golden Binoculars", how: "Most sightings in the last 30 days. Anyone can take it off you." },
+    { id: "albatross-crown", kind: "crown", name: "The Albatross Crown", how: "Posted the rarest bird most recently. Match or beat its rarity to steal it." },
+    { id: "bounty-belt", kind: "crown", name: "Bounty Belt", how: "Won the latest weekly bounty. Held until someone else wins one." },
+    { id: "dodo", kind: "shame", name: "The Dodo", how: `No sighting for ${DODO_DAYS} days: gone extinct! Post a bird to come back.` },
+    { id: "wooden-spoon", kind: "shame", name: "Wooden Spoon", how: "Clear last place for sightings last month. Yours for the whole month." },
+    { id: "lazarus", kind: "earned", name: "Lazarus Bird", how: `Came back with a sighting after ${DODO_DAYS}+ days away.` },
+    { id: "drought-breaker", kind: "earned", name: "Drought Breaker", how: `First sighting after the whole flock went ${DROUGHT_DAYS} days without one.` },
+    { id: "flock-out", kind: "earned", name: "Flock Out", how: "You and a mate posted the same bird on the same day." },
+    { id: "twitch", kind: "earned", name: "Twitch!", how: `Chased a mate's bird: your first of a species within ${TWITCH_HOURS} hours of theirs.` },
+    ...STREAK_TIERS.map((n) => ({ id: `streak-${n}`, kind: "earned", name: `${n}-week streak`, how: `A sighting every week for ${n} weeks in a row.` })),
+    ...DEX_TIERS.map((n) => ({ id: `dex-${n}`, kind: "earned", name: `Birbdex ${n}`, how: `${n} different species of your own.` })),
+    ...BOTM_BIRDS.map((bird, i) => ({ id: `botm-${String(i + 1).padStart(2, "0")}`, kind: "month", month: i, bird,
+      name: `${MONTH_NAMES[i]}: ${bird}`, how: `Photograph a ${bird} during ${MONTH_NAMES[i]}. Miss it and wait a year.` }))
+  ];
+  const BADGE_BY_ID = new Map(BADGES.map((b) => [b.id, b]));
+  const badgeImg = (id) => `badges/${id}.png`;
+  const personKey = (name) => (name || "").trim().toLowerCase();
+  const monthOfDay = (day) => Number(dayKey(day).slice(5, 7)) - 1;
+  const monthIndexOfDay = (day) => { const k = dayKey(day); return Number(k.slice(0, 4)) * 12 + Number(k.slice(5, 7)) - 1; };
+  const placeKey = (loc) => (loc || "").split(",")[0].trim().toLowerCase();
+
+  let badgeMemo = null;
+  function flockBadges() {
+    const docs = currentPhotos;
+    const memoKey = `${bountyVersion}:${today()}:${SPECIES.length}`;
+    if (badgeMemo && badgeMemo.docs === docs && badgeMemo.key === memoKey) return badgeMemo.result;
+    const people = new Map();   // personKey -> { name, earned: Map(id -> ms), held: Set(id), streak, best, species }
+    const person = (name) => {
+      const k = personKey(name);
+      if (!k) return null;
+      if (!people.has(k)) people.set(k, { key: k, name: name.trim(), earned: new Map(), held: new Set(), streak: 0, best: 0, species: new Set(), posts: [] });
+      return people.get(k);
+    };
+    const earn = (p, id, t) => { if (p && !p.earned.has(id)) p.earned.set(id, t); };
+    const posts = docs
+      .map((d) => ({ id: d.id, data: d.data, t: photoTimeMs(d.data) }))
+      .filter((x) => personKey(x.data.uploadedBy))
+      .sort((a, b) => a.t - b.t || (a.id < b.id ? -1 : 1))
+      .map((x) => ({ ...x, who: person(x.data.uploadedBy), day: dayNumberOf(x.t), key: normalizeName(x.data.birdName) }));
+    const named = (x) => x.key && x.key !== "unknown birb";
+    const now = Date.now(), todayNum = today();
+    const crowns = {};
+
+    let prevFlock = null, albatross = null;
+    for (const x of posts) {
+      const p = x.who;
+      p.posts.push(x);
+      // Back from extinction, and breaking a flock-wide drought.
+      const prevMine = p.posts.length > 1 ? p.posts[p.posts.length - 2] : null;
+      if (prevMine && x.day - prevMine.day >= DODO_DAYS) earn(p, "lazarus", x.t);
+      if (prevFlock && x.day - prevFlock.day >= DROUGHT_DAYS) earn(p, "drought-breaker", x.t);
+      prevFlock = x;
+      if (!named(x)) continue;
+      // Twitch: your first of a species, within 48 h of a mate's.
+      if (!p.species.has(x.key) && posts.some((y) => y.who !== p && y.key === x.key && y.t <= x.t && x.t - y.t <= TWITCH_HOURS * 36e5)) earn(p, "twitch", x.t);
+      p.species.add(x.key);
+      for (const n of DEX_TIERS) if (p.species.size >= n) earn(p, `dex-${n}`, x.t);
+      // Bird of the Month.
+      const m = monthOfDay(x.day);
+      if (normalizeName(BOTM_BIRDS[m]) === x.key) earn(p, `botm-${String(m + 1).padStart(2, "0")}`, x.t);
+      // The Albatross Crown goes to anyone who matches or beats the holder's rarity.
+      const r = RARITY_ORDER.indexOf(getRarityForSpecies(x.data.birdName));
+      if (r >= 0 && (!albatross || r <= albatross.r)) albatross = { r, who: p, t: x.t };
+    }
+    if (albatross) crowns["albatross-crown"] = albatross.who;
+
+    // Flock Out: the same bird on the same day (and the same place, when both say).
+    const byDay = new Map();
+    for (const x of posts) if (named(x)) {
+      const k = `${x.day}|${x.key}`;
+      if (!byDay.has(k)) byDay.set(k, []);
+      byDay.get(k).push(x);
+    }
+    for (const group of byDay.values()) {
+      for (const x of group) {
+        const mate = group.find((y) => y.who !== x.who && (!placeKey(x.data.location) || !placeKey(y.data.location) || placeKey(x.data.location) === placeKey(y.data.location)));
+        if (mate) earn(x.who, "flock-out", Math.max(x.t, mate.t));
+      }
+    }
+
+    // Weekly streaks.
+    const thisMonday = mondayOf(todayNum);
+    for (const p of people.values()) {
+      const weeks = [...new Set(p.posts.map((x) => mondayOf(x.day)))].sort((a, b) => a - b);
+      let run = 0, last = null;
+      for (const w of weeks) {
+        run = last !== null && w - last === 7 ? run + 1 : 1;
+        last = w;
+        p.best = Math.max(p.best, run);
+        const at = p.posts.find((x) => mondayOf(x.day) === w).t;
+        for (const n of STREAK_TIERS) if (run >= n) earn(p, `streak-${n}`, at);
+      }
+      // Still alive if it reaches this week or last week (this week isn't over).
+      p.streak = last !== null && thisMonday - last <= 7 ? run : 0;
+      // The Dodo.
+      const lastPost = p.posts[p.posts.length - 1];
+      if (lastPost && todayNum - lastPost.day >= DODO_DAYS) p.held.add("dodo");
+    }
+
+    // Golden Binoculars: most sightings in the last 30 days; ties go to whoever got there first.
+    let gb = null;
+    for (const p of people.values()) {
+      const recent = p.posts.filter((x) => now - x.t <= 30 * 864e5);
+      if (!recent.length) continue;
+      const reached = recent[recent.length - 1].t;
+      if (!gb || recent.length > gb.n || (recent.length === gb.n && reached < gb.t)) gb = { n: recent.length, t: reached, who: p };
+    }
+    if (gb) crowns["golden-binoculars"] = gb.who;
+
+    // Bounty Belt: the latest bounty winner.
+    const won = bountyWeeks().filter((w) => w.claim);
+    if (won.length) {
+      const p = person(won[won.length - 1].claim.data.uploadedBy || "");
+      if (p) crowns["bounty-belt"] = p;
+    }
+
+    // Wooden Spoon: fewest sightings last month, among everyone who posted in the 6 months before.
+    const lastMonth = monthIndexOfDay(todayNum) - 1;
+    const counts = [...people.values()]
+      .filter((p) => p.posts.some((x) => { const mi = monthIndexOfDay(x.day); return mi <= lastMonth && mi > lastMonth - 6; }))
+      .map((p) => ({ p, n: p.posts.filter((x) => monthIndexOfDay(x.day) === lastMonth).length }));
+    if (counts.length >= 2) {
+      const min = Math.min(...counts.map((c) => c.n)), max = Math.max(...counts.map((c) => c.n));
+      const last = counts.filter((c) => c.n === min);
+      // One clear last place only: a tie at the bottom spares everyone.
+      if (min < max && last.length === 1) last[0].p.held.add("wooden-spoon");
+    }
+
+    for (const [id, p] of Object.entries(crowns)) p.held.add(id);
+    const result = { people, crowns };
+    badgeMemo = { docs, key: memoKey, result };
+    return result;
+  }
+
+  const badgesOf = (name) => flockBadges().people.get(personKey(name)) || null;
+
+  // Little pins after a name: crowns, shame badges and a live streak.
+  function namePinsHtml(name) {
+    const p = badgesOf(name);
+    if (!p) return "";
+    const pins = ["golden-binoculars", "albatross-crown", "bounty-belt", "dodo", "wooden-spoon"]
+      .filter((id) => p.held.has(id))
+      .map((id) => `<img class="name-pin" src="${badgeImg(id)}" alt="${escapeHtml(BADGE_BY_ID.get(id).name)}" title="${escapeHtml(BADGE_BY_ID.get(id).name)}" loading="lazy" onerror="this.remove()">`);
+    const streak = p.streak >= 2 ? `<span class="name-streak" title="${p.streak} weeks in a row">🔥${p.streak}</span>` : "";
+    return pins.length || streak ? `<span class="name-pins">${pins.join("")}${streak}</span>` : "";
+  }
+
+  // ---------- Trophy cabinet ----------
+  let trophyPerson = null;
+  function openTrophies(name) {
+    trophyPerson = personKey(name || storedUploader) || null;
+    renderTrophies();
+    el("trophyModalBackdrop").classList.add("show");
+  }
+  function closeTrophies() { el("trophyModalBackdrop").classList.remove("show"); }
+  el("trophyClose").addEventListener("click", closeTrophies);
+  el("trophyModalBackdrop").addEventListener("click", (e) => { if (e.target === el("trophyModalBackdrop")) closeTrophies(); });
+
+  function renderTrophies() {
+    const { people, crowns } = flockBadges();
+    const list = [...people.values()].sort((a, b) => b.earned.size + b.held.size - (a.earned.size + a.held.size) || a.name.localeCompare(b.name));
+    if (!trophyPerson || !people.has(trophyPerson)) trophyPerson = list[0]?.key || null;
+    el("trophyPeople").innerHTML = list.map((p) =>
+      `<button type="button" class="trophy-person${p.key === trophyPerson ? " is-on" : ""}" data-person="${escapeHtml(p.key)}">${escapeHtml(p.name)}${p.key === personKey(storedUploader) ? " (you)" : ""}</button>`).join("");
+    const p = people.get(trophyPerson);
+    if (!p) { el("trophyBody").innerHTML = `<p class="rankings-empty">Post a bird to start collecting.</p>`; return; }
+    const earnedCount = BADGES.filter((b) => b.kind !== "shame" && (p.earned.has(b.id) || p.held.has(b.id))).length;
+    el("trophySub").textContent = `${p.name}: ${earnedCount} of ${BADGES.filter((b) => b.kind !== "shame").length} badges`;
+    const tile = (b, extra = "") => {
+      const has = p.earned.has(b.id) || p.held.has(b.id);
+      const cls = has ? (b.kind === "shame" ? " is-shame" : b.kind === "crown" ? " is-held" : "") : " is-locked";
+      return `<button type="button" class="trophy-tile${cls}" data-badge="${b.id}" data-has="${has ? 1 : 0}">
+        <img src="${badgeImg(b.id)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
+        <span class="t-name">${escapeHtml(b.kind === "month" ? b.bird : b.name)}</span>
+        ${extra ? `<span class="t-sub">${escapeHtml(extra)}</span>` : ""}</button>`;
+    };
+    const m = monthOfDay(today());
+    const botm = BADGES.find((b) => b.kind === "month" && b.month === m);
+    const gotBotm = p.earned.has(botm.id);
+    el("trophyBody").innerHTML = `
+      <div class="trophy-month">
+        <img src="${badgeImg(botm.id)}" alt="" onerror="this.style.visibility='hidden'">
+        <div><strong>${MONTH_NAMES[m]}'s bird: ${escapeHtml(botm.bird)}</strong><br>
+        <small>${gotBotm ? "Got it ✓ This pin is in the cabinet." : `Snap one before ${MONTH_NAMES[m]} ends to earn this month's pin. It won't come round again until next year.`}</small></div>
+      </div>
+      <div class="trophy-section">Crowns: one holder, anyone can steal them</div>
+      <div class="trophy-grid">${BADGES.filter((b) => b.kind === "crown").map((b) => tile(b, crowns[b.id] ? `Held by ${crowns[b.id].name}` : "Up for grabs")).join("")}</div>
+      <div class="trophy-section">Badges</div>
+      <div class="trophy-grid">${BADGES.filter((b) => b.kind === "earned").map((b) => tile(b)).join("")}</div>
+      <div class="trophy-section">Bird of the Month pins</div>
+      <div class="trophy-grid">${BADGES.filter((b) => b.kind === "month").map((b) => tile(b, MONTH_NAMES[b.month])).join("")}</div>
+      <div class="trophy-section">Hall of shame</div>
+      <div class="trophy-grid">${BADGES.filter((b) => b.kind === "shame").map((b) => tile(b, p.held.has(b.id) ? "Wearing it" : "Not right now")).join("")}</div>`;
+  }
+  el("trophyPeople").addEventListener("click", (e) => {
+    const btn = e.target.closest("[data-person]");
+    if (!btn) return;
+    trophyPerson = btn.dataset.person;
+    renderTrophies();
+  });
+  el("trophyBody").addEventListener("click", (e) => {
+    const t = e.target.closest("[data-badge]");
+    if (!t) return;
+    const b = BADGE_BY_ID.get(t.dataset.badge);
+    if (t.dataset.has === "1") showBadgeReveal(b, { kicker: b.kind === "shame" ? "Hall of shame" : "In the cabinet" });
+    else showToast(`${b.name}: ${b.how}`, { duration: 6000 });
+  });
+  el("trophyRow").addEventListener("click", () => { el("trophyRowDot").hidden = true; openTrophies(); });
+
+  // ---------- The unlock moment ----------
+  let modelViewerReady = null;
+  function loadModelViewer() {
+    if (!modelViewerReady) {
+      modelViewerReady = new Promise((resolve) => {
+        if (customElements.get("model-viewer")) return resolve(true);
+        const s = document.createElement("script");
+        s.type = "module";
+        s.src = "https://cdn.jsdelivr.net/npm/@google/model-viewer@4.0.0/dist/model-viewer.min.js";
+        s.onerror = () => resolve(false);
+        document.head.appendChild(s);
+        customElements.whenDefined("model-viewer").then(() => resolve(true));
+        setTimeout(() => resolve(Boolean(customElements.get("model-viewer"))), 10000);
+      });
+    }
+    return modelViewerReady;
+  }
+  const revealQueue = [];
+  let revealOpen = false;
+  function showBadgeReveal(b, { kicker = "Badge unlocked", how = b.how } = {}) {
+    revealQueue.push({ b, kicker, how });
+    if (!revealOpen) nextReveal();
+  }
+  async function nextReveal() {
+    const item = revealQueue.shift();
+    const box = el("badgeReveal");
+    if (!item) { revealOpen = false; box.classList.remove("show"); setTimeout(() => { if (!revealOpen) { box.hidden = true; el("badgeRevealStage").innerHTML = ""; } }, 450); return; }
+    revealOpen = true;
+    const { b, kicker, how } = item;
+    el("badgeRevealKicker").textContent = kicker;
+    el("badgeRevealName").textContent = b.name;
+    el("badgeRevealHow").textContent = how;
+    const stage = el("badgeRevealStage");
+    const sparkles = el("badgeRevealSparkles");
+    sparkles.innerHTML = Array.from({ length: 26 }, () =>
+      `<i style="left:${(Math.random() * 100).toFixed(1)}%;top:${(Math.random() * 90).toFixed(1)}%;--s:${(6 + Math.random() * 16).toFixed(0)}px;--d:${(1.6 + Math.random() * 2).toFixed(2)}s;--w:${(Math.random() * 2).toFixed(2)}s"></i>`).join("")
+      + Array.from({ length: 34 }, (_, i) => {
+        const a = (i / 34) * Math.PI * 2, r = 120 + Math.random() * 200;
+        const c = ["#ffd666", "#fff3c4", "#f97316", "#a78bfa", "#38bdf8"][i % 5];
+        return `<b style="background:${c};--x:${(Math.cos(a) * r).toFixed(0)}px;--y:${(Math.sin(a) * r).toFixed(0)}px;--r:${Math.round(Math.random() * 720)}deg;--w:${(0.45 + Math.random() * 0.2).toFixed(2)}s"></b>`;
+      }).join("");
+    const fallback = `<img class="spin-img" src="${badgeImg(b.id)}" alt="">`;
+    stage.innerHTML = fallback + `<span class="sheen"></span>`;
+    box.hidden = false;
+    box.classList.remove("show");
+    void box.offsetWidth;
+    box.classList.add("show");
+    {
+      const ok = await loadModelViewer();
+      if (ok && revealOpen && el("badgeRevealName").textContent === b.name) {
+        const mv = document.createElement("model-viewer");
+        mv.setAttribute("src", `badges/${b.id}.glb`);
+        mv.setAttribute("alt", b.name);
+        mv.setAttribute("auto-rotate", "");
+        mv.setAttribute("auto-rotate-delay", "0");
+        mv.setAttribute("rotation-per-second", "40deg");
+        mv.setAttribute("camera-controls", "");
+        mv.setAttribute("disable-zoom", "");
+        mv.setAttribute("interaction-prompt", "none");
+        mv.setAttribute("camera-orbit", "-30deg 85deg auto");
+        mv.setAttribute("field-of-view", "22deg");
+        mv.setAttribute("environment-image", "neutral");
+        mv.setAttribute("exposure", "1.15");
+        mv.setAttribute("shadow-intensity", "0");
+        mv.style.opacity = "0";
+        mv.style.transition = "opacity .5s ease";
+        mv.addEventListener("load", () => {
+          mv.style.opacity = "1";
+          const img = stage.querySelector(".spin-img");
+          if (img) { img.style.transition = "opacity .4s ease"; img.style.opacity = "0"; }
+        }, { once: true });
+        stage.insertBefore(mv, stage.querySelector(".sheen"));
+      }
+    }
+  }
+  el("badgeRevealOk").addEventListener("click", () => nextReveal());
+
+  // New badges and crowns for whoever is using this phone, shown once each.
+  const BADGES_SEEN_KEY = "hb_badges_seen_v1";
+  function checkMyBadges() {
+    const me = badgesOf(storedUploader);
+    if (!me || !initialSnapshotHandled) return;
+    const seen = lsGet(BADGES_SEEN_KEY, null);
+    const nowHave = [...me.earned.keys(), ...[...me.held].filter((id) => BADGE_BY_ID.get(id).kind === "crown")];
+    if (!seen) {
+      // First time on this phone: celebrate up to three, the best first.
+      const best = nowHave.slice().sort((a, b) => BADGES.findIndex((x) => x.id === a) - BADGES.findIndex((x) => x.id === b)).slice(0, 3);
+      best.forEach((id) => { const b = BADGE_BY_ID.get(id); showBadgeReveal(b, b.kind === "crown" ? { kicker: "Crown claimed" } : {}); });
+      if (nowHave.length > 3) showToast(`…and ${nowHave.length - 3} more in your trophy cabinet 🏅`, { onClick: () => openTrophies() });
+      lsSet(BADGES_SEEN_KEY, { got: nowHave, crowns: [...me.held].filter((id) => BADGE_BY_ID.get(id).kind === "crown") });
+      return;
+    }
+    const fresh = nowHave.filter((id) => !seen.got.includes(id));
+    for (const id of fresh) {
+      const b = BADGE_BY_ID.get(id);
+      showBadgeReveal(b, b.kind === "crown" ? { kicker: "Crown claimed" } : {});
+    }
+    const crownsNow = [...me.held].filter((id) => BADGE_BY_ID.get(id).kind === "crown");
+    const { crowns } = flockBadges();
+    for (const id of seen.crowns || []) {
+      if (!crownsNow.includes(id) && crowns[id]) showToast(`👑 ${crowns[id].name} took the ${BADGE_BY_ID.get(id).name} off you. Get it back!`, { duration: 7000, onClick: () => openTrophies(crowns[id].name) });
+    }
+    // Crowns can be won again after losing them, so only remember the ones held now.
+    lsSet(BADGES_SEEN_KEY, { got: [...new Set([...seen.got.filter((id) => BADGE_BY_ID.get(id)?.kind !== "crown"), ...nowHave])], crowns: crownsNow });
+    el("trophyRowDot").hidden = !fresh.length;
+  }
+
+  function renderTrophyRow() {
+    const me = badgesOf(storedUploader);
+    const total = BADGES.filter((b) => b.kind !== "shame").length;
+    const m = monthOfDay(today());
+    const botm = BADGES.find((b) => b.kind === "month" && b.month === m);
+    if (me) {
+      const n = BADGES.filter((b) => b.kind !== "shame" && (me.earned.has(b.id) || me.held.has(b.id))).length;
+      const crownsHeld = [...me.held].filter((id) => BADGE_BY_ID.get(id).kind === "crown").length;
+      el("trophyRowSub").textContent = me.held.has("dodo")
+        ? "🦤 You've gone extinct. Post a bird to come back!"
+        : `${n} of ${total} badges${crownsHeld ? ` · 👑 ${crownsHeld}` : ""} · ${me.earned.has(botm.id) ? `${MONTH_NAMES[m]} pin ✓` : `${MONTH_NAMES[m]}'s bird: ${botm.bird}`}`;
+      el("trophyRowValue").textContent = me.streak >= 2 ? `🔥 ${me.streak}` : "";
+    } else {
+      el("trophyRowSub").textContent = `${MONTH_NAMES[m]}'s bird: ${botm.bird} · crowns up for grabs`;
+      el("trophyRowValue").textContent = "";
+    }
+    if (el("trophyModalBackdrop").classList.contains("show")) renderTrophies();
+    checkMyBadges();
+  }
+
   function renderFlockCard() {
     if (!initialSnapshotHandled) return;
     flockCard.hidden = false;
@@ -1724,6 +2179,7 @@
       el("wrappedRowLabel").textContent = `Birb Wrapped ${year}`;
       el("wrappedRowDot").hidden = flockSeen.wrapped === year;
     }
+    renderTrophyRow();
   }
 
   function timeLeft(endMs) {
@@ -4271,7 +4727,7 @@
         </div>
         <div class="photo-body">
           <div class="photo-title">${escapeHtml(birdName)}</div>
-          <div class="photo-uploaded-by">Uploaded by ${escapeHtml(uploadedBy)} ${leaderBadgeHtml}</div>
+          <div class="photo-uploaded-by">Uploaded by ${escapeHtml(uploadedBy)}${namePinsHtml(uploadedBy)} ${leaderBadgeHtml}</div>
           <div class="photo-location-row">
             <div class="photo-location">${escapeHtml(location)}</div>
             ${repeatTagHtml}
@@ -4716,10 +5172,14 @@
       return;
     }
     rows.forEach((r, i) => {
-      rankingsList.innerHTML += `<div class="rankings-row"><div>${i + 1}</div><div>${escapeHtml(r.name)}</div><div class="right">${r.uploads}</div><div class="right">${Number(r.points || 0).toFixed(1)}</div></div>`;
+      rankingsList.innerHTML += `<div class="rankings-row"><div>${i + 1}</div><div><button type="button" class="rankings-name" data-trophies="${escapeHtml(r.name)}" title="See their trophies">${escapeHtml(r.name)}</button>${namePinsHtml(r.name)}</div><div class="right">${r.uploads}</div><div class="right">${Number(r.points || 0).toFixed(1)}</div></div>`;
     });
   }
 
+  rankingsList.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-trophies]");
+    if (b) openTrophies(b.dataset.trophies);
+  });
   function openRankings(){
     rankingsModalBackdrop.classList.add("show");
     renderRankings(buildRankings(latestDocsForRankings));

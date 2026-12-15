@@ -1159,5 +1159,1033 @@
   "Little Woodswallow": {
     "xc": 820502,
     "start": 9.9
+  },
+  "Hodgson's Hawk-Cuckoo": {
+    "xc": 1188559,
+    "start": 0.9
+  },
+  "Large Hawk-Cuckoo": {
+    "xc": 992627,
+    "start": 4.9
+  },
+  "Red Junglefowl": {
+    "xc": 1048462,
+    "start": 17.9
+  },
+  "Orange-fronted Fruit Dove": {
+    "xc": 557726,
+    "start": 0.0
+  },
+  "Elegant Imperial Pigeon": {
+    "xc": 205149,
+    "start": 0.9
+  },
+  "Common Moorhen": {
+    "xc": 878458,
+    "start": 0.0
+  },
+  "Slaty-breasted Rail": {
+    "xc": 830516,
+    "start": 3.9
+  },
+  "Watercock": {
+    "xc": 1166789,
+    "start": 5.9
+  },
+  "White-breasted Waterhen": {
+    "xc": 982016,
+    "start": 4.9
+  },
+  "Ruddy-breasted Crake": {
+    "xc": 1166342,
+    "start": 10.9
+  },
+  "American Golden Plover": {
+    "xc": 406167,
+    "start": 0.0
+  },
+  "Lesser Moorhen": {
+    "xc": 403523,
+    "start": 50.9
+  },
+  "Common Ringed Plover": {
+    "xc": 1173212,
+    "start": 3.9
+  },
+  "Great Crested Grebe": {
+    "xc": 592118,
+    "start": 0.9
+  },
+  "Red-legged Crake": {
+    "xc": 754100,
+    "start": 9.9
+  },
+  "Grey-headed Lapwing": {
+    "xc": 906642,
+    "start": 6.9
+  },
+  "South Island Oystercatcher": {
+    "xc": 345376,
+    "start": 25.9
+  },
+  "Upland Sandpiper": {
+    "xc": 1187566,
+    "start": 0.0
+  },
+  "Green Sandpiper": {
+    "xc": 1101090,
+    "start": 0.0
+  },
+  "Hudsonian Whimbrel": {
+    "xc": 775266,
+    "start": 2.9
+  },
+  "Eurasian Curlew": {
+    "xc": 1097629,
+    "start": 0.0
+  },
+  "Lesser Yellowlegs": {
+    "xc": 1013366,
+    "start": 0.0
+  },
+  "Temminck's Stint": {
+    "xc": 824834,
+    "start": 0.0
+  },
+  "Nordmann's Greenshank": {
+    "xc": 614923,
+    "start": 0.0
+  },
+  "Pheasant-tailed Jacana": {
+    "xc": 1146575,
+    "start": 0.9
+  },
+  "Little Stint": {
+    "xc": 765877,
+    "start": 0.0
+  },
+  "Collared Pratincole": {
+    "xc": 1068553,
+    "start": 0.0
+  },
+  "Black Noddy": {
+    "xc": 539126,
+    "start": 1.9
+  },
+  "Lesser Noddy": {
+    "xc": 403991,
+    "start": 0.0
+  },
+  "Sooty Tern": {
+    "xc": 237034,
+    "start": 16.9
+  },
+  "Aleutian Tern": {
+    "xc": 1045656,
+    "start": 0.0
+  },
+  "Red Phalarope": {
+    "xc": 1045866,
+    "start": 2.9
+  },
+  "Little Tern": {
+    "xc": 1035829,
+    "start": 0.0
+  },
+  "Gull-billed Tern": {
+    "xc": 1197799,
+    "start": 0.0
+  },
+  "Antarctic Tern": {
+    "xc": 314477,
+    "start": 3.9
+  },
+  "Spotted Redshank": {
+    "xc": 1167578,
+    "start": 0.0
+  },
+  "White-winged Tern": {
+    "xc": 1180724,
+    "start": 0.0
+  },
+  "Whiskered Tern": {
+    "xc": 1156402,
+    "start": 0.0
+  },
+  "White-fronted Tern": {
+    "xc": 853664,
+    "start": 36.9
+  },
+  "Roseate Tern": {
+    "xc": 894055,
+    "start": 0.0
+  },
+  "Common Tern": {
+    "xc": 880694,
+    "start": 2.9
+  },
+  "Sabine's Gull": {
+    "xc": 185601,
+    "start": 6.9
+  },
+  "Black-headed Gull": {
+    "xc": 900927,
+    "start": 0.9
+  },
+  "Common Gull": {
+    "xc": 1080987,
+    "start": 4.9
+  },
+  "Long-tailed Jaeger": {
+    "xc": 342928,
+    "start": 0.0
+  },
+  "Lesser Crested Tern": {
+    "xc": 1035343,
+    "start": 2.9
+  },
+  "Adelie Penguin": {
+    "xc": 1091471,
+    "start": 0.0
+  },
+  "Laughing Gull": {
+    "xc": 1033904,
+    "start": 1.9
+  },
+  "Emperor Penguin": {
+    "xc": 1197085,
+    "start": 21.9
+  },
+  "Saunders's Tern": {
+    "xc": 660076,
+    "start": 0.9
+  },
+  "Magellanic Penguin": {
+    "xc": 1176818,
+    "start": 0.9
+  },
+  "South Polar Skua": {
+    "xc": 254080,
+    "start": 7.9
+  },
+  "Macaroni Penguin": {
+    "xc": 863998,
+    "start": 2.9
+  },
+  "Black-fronted Tern": {
+    "xc": 403126,
+    "start": 28.9
+  },
+  "Chinstrap Penguin": {
+    "xc": 254599,
+    "start": 6.9
+  },
+  "Western Rockhopper Penguin": {
+    "xc": 623806,
+    "start": 2.9
+  },
+  "Black-naped Tern": {
+    "xc": 113092,
+    "start": 9.9
+  },
+  "Royal Penguin": {
+    "xc": 396259,
+    "start": 0.9
+  },
+  "Erect-crested Penguin": {
+    "xc": 973961,
+    "start": 8.9
+  },
+  "Wilson's Storm Petrel": {
+    "xc": 863014,
+    "start": 6.9
+  },
+  "Greater Crested Tern": {
+    "xc": 951068,
+    "start": 2.9
+  },
+  "Black-tailed Gull": {
+    "xc": 787497,
+    "start": 2.9
+  },
+  "Atlantic Yellow-nosed Albatross": {
+    "xc": 937103,
+    "start": 9.9
+  },
+  "King Penguin": {
+    "xc": 206470,
+    "start": 0.9
+  },
+  "Black-bellied Storm Petrel": {
+    "xc": 622691,
+    "start": 58.9
+  },
+  "Leach's Storm Petrel": {
+    "xc": 667990,
+    "start": 0.0
+  },
+  "Gentoo Penguin": {
+    "xc": 540766,
+    "start": 2.9
+  },
+  "New Zealand Storm Petrel": {
+    "xc": 1191650,
+    "start": 107.9
+  },
+  "Snares Penguin": {
+    "xc": 396184,
+    "start": 1.9
+  },
+  "Northern Royal Albatross": {
+    "xc": 923743,
+    "start": 20.9
+  },
+  "Antipodean Albatross": {
+    "xc": 293086,
+    "start": 18.9
+  },
+  "Laysan Albatross": {
+    "xc": 730150,
+    "start": 0.0
+  },
+  "Tristan Albatross": {
+    "xc": 325540,
+    "start": 95.9
+  },
+  "Indian Yellow-nosed Albatross": {
+    "xc": 1107113,
+    "start": 4.9
+  },
+  "Broad-billed Prion": {
+    "xc": 654951,
+    "start": 48.9
+  },
+  "Band-rumped Storm Petrel": {
+    "xc": 441955,
+    "start": 0.0
+  },
+  "Light-mantled Albatross": {
+    "xc": 214631,
+    "start": 25.9
+  },
+  "Atlantic Petrel": {
+    "xc": 332462,
+    "start": 48.9
+  },
+  "Campbell Albatross": {
+    "xc": 1107084,
+    "start": 0.9
+  },
+  "Trindade Petrel": {
+    "xc": 1135326,
+    "start": 0.0
+  },
+  "Grey-faced Petrel": {
+    "xc": 925367,
+    "start": 82.9
+  },
+  "Snow Petrel": {
+    "xc": 775432,
+    "start": 97.9
+  },
+  "Herald Petrel": {
+    "xc": 110903,
+    "start": 1.9
+  },
+  "Black Petrel": {
+    "xc": 293322,
+    "start": 6.9
+  },
+  "Chatham Albatross": {
+    "xc": 923712,
+    "start": 53.9
+  },
+  "Sooty Shearwater": {
+    "xc": 1011959,
+    "start": 0.9
+  },
+  "Mottled Petrel": {
+    "xc": 295660,
+    "start": 30.9
+  },
+  "Manx Shearwater": {
+    "xc": 1145695,
+    "start": 1.9
+  },
+  "Fulmar Prion": {
+    "xc": 1058887,
+    "start": 63.9
+  },
+  "Kermadec Petrel": {
+    "xc": 1063638,
+    "start": 22.9
+  },
+  "Phoenix Petrel": {
+    "xc": 75446,
+    "start": 1.9
+  },
+  "Grey Petrel": {
+    "xc": 638281,
+    "start": 10.9
+  },
+  "Barau's Petrel": {
+    "xc": 309351,
+    "start": 49.9
+  },
+  "Wedge-tailed Shearwater": {
+    "xc": 840629,
+    "start": 4.9
+  },
+  "Black-winged Petrel": {
+    "xc": 923695,
+    "start": 12.9
+  },
+  "Streaked Shearwater": {
+    "xc": 879708,
+    "start": 0.0
+  },
+  "Cory's Shearwater": {
+    "xc": 1007989,
+    "start": 0.0
+  },
+  "Tropical Shearwater": {
+    "xc": 614604,
+    "start": 0.9
+  },
+  "Short-tailed Shearwater": {
+    "xc": 177452,
+    "start": 0.9
+  },
+  "Powerful Owl": {
+    "xc": 513535,
+    "start": 0.9
+  },
+  "Bulwer's Petrel": {
+    "xc": 619497,
+    "start": 2.9
+  },
+  "Northern Boobook": {
+    "xc": 907044,
+    "start": 6.9
+  },
+  "Flesh-footed Shearwater": {
+    "xc": 883148,
+    "start": 0.0
+  },
+  "Blyth's Hornbill": {
+    "xc": 827547,
+    "start": 0.0
+  },
+  "Blue-winged Kookaburra": {
+    "xc": 478834,
+    "start": 4.9
+  },
+  "Torresian Kingfisher": {
+    "xc": 626784,
+    "start": 3.9
+  },
+  "Fluttering Shearwater": {
+    "xc": 665837,
+    "start": 108.9
+  },
+  "Common Kingfisher": {
+    "xc": 903003,
+    "start": 0.0
+  },
+  "Peregrine Falcon": {
+    "xc": 1013450,
+    "start": 0.0
+  },
+  "Little Shearwater": {
+    "xc": 670184,
+    "start": 48.9
+  },
+  "Pilotbird": {
+    "xc": 455078,
+    "start": 2.9
+  },
+  "Striated Fieldwren": {
+    "xc": 501666,
+    "start": 3.9
+  },
+  "Japanese Night Heron": {
+    "xc": 483075,
+    "start": 70.9
+  },
+  "Grey Heron": {
+    "xc": 1083537,
+    "start": 0.9
+  },
+  "Chinese Pond Heron": {
+    "xc": 125432,
+    "start": 0.0
+  },
+  "Yellow-throated Scrubwren": {
+    "xc": 357327,
+    "start": 35.9
+  },
+  "Greater Sooty Owl": {
+    "xc": 1091489,
+    "start": 1.9
+  },
+  "Lesser Sooty Owl": {
+    "xc": 755460,
+    "start": 3.9
+  },
+  "Barking Owl": {
+    "xc": 539207,
+    "start": 0.0
+  },
+  "Rufous Owl": {
+    "xc": 122343,
+    "start": 91.9
+  },
+  "Spotted Scrubwren": {
+    "xc": 756168,
+    "start": 21.9
+  },
+  "Christmas Boobook": {
+    "xc": 583371,
+    "start": 26.9
+  },
+  "Morepork": {
+    "xc": 1188345,
+    "start": 10.9
+  },
+  "Dollarbird": {
+    "xc": 1072776,
+    "start": 1.9
+  },
+  "Buffy Fish Owl": {
+    "xc": 1036313,
+    "start": 12.9
+  },
+  "Buff-breasted Paradise Kingfisher": {
+    "xc": 777892,
+    "start": 5.9
+  },
+  "Oriental Scops Owl": {
+    "xc": 997238,
+    "start": 5.9
+  },
+  "Scrubtit": {
+    "xc": 574546,
+    "start": 66.9
+  },
+  "Little Paradise Kingfisher": {
+    "xc": 616420,
+    "start": 0.9
+  },
+  "Yellow-rumped Thornbill": {
+    "xc": 1069728,
+    "start": 0.0
+  },
+  "Black-capped Kingfisher": {
+    "xc": 327431,
+    "start": 9.9
+  },
+  "Forest Kingfisher": {
+    "xc": 352648,
+    "start": 1.9
+  },
+  "Sacred Kingfisher": {
+    "xc": 935791,
+    "start": 2.9
+  },
+  "Tasmanian Thornbill": {
+    "xc": 572338,
+    "start": 10.9
+  },
+  "Collared Kingfisher": {
+    "xc": 598139,
+    "start": 7.9
+  },
+  "Red-backed Kingfisher": {
+    "xc": 754728,
+    "start": 0.0
+  },
+  "Red-browed Pardalote": {
+    "xc": 181330,
+    "start": 4.9
+  },
+  "Rainbow Bee-eater": {
+    "xc": 1120164,
+    "start": 3.9
+  },
+  "Redthroat": {
+    "xc": 177813,
+    "start": 12.9
+  },
+  "Yellow-billed Kingfisher": {
+    "xc": 502587,
+    "start": 0.9
+  },
+  "Grey Falcon": {
+    "xc": 378907,
+    "start": 1.9
+  },
+  "Brown Gerygone": {
+    "xc": 391677,
+    "start": 0.0
+  },
+  "White-throated Gerygone": {
+    "xc": 801470,
+    "start": 0.0
+  },
+  "Spotted Pardalote": {
+    "xc": 1069925,
+    "start": 4.9
+  },
+  "Rufous Fieldwren": {
+    "xc": 331420,
+    "start": 0.0
+  },
+  "Fernwren": {
+    "xc": 644623,
+    "start": 6.9
+  },
+  "Norfolk Gerygone": {
+    "xc": 766541,
+    "start": 2.9
+  },
+  "Rockwarbler": {
+    "xc": 380577,
+    "start": 3.9
+  },
+  "Striated Pardalote": {
+    "xc": 1069906,
+    "start": 4.9
+  },
+  "Shy Heathwren": {
+    "xc": 387208,
+    "start": 0.0
+  },
+  "Australian Logrunner": {
+    "xc": 644550,
+    "start": 2.9
+  },
+  "Speckled Warbler": {
+    "xc": 341022,
+    "start": 0.0
+  },
+  "Weebill": {
+    "xc": 511997,
+    "start": 5.9
+  },
+  "Chirruping Wedgebill": {
+    "xc": 372242,
+    "start": 19.9
+  },
+  "White-browed Scrubwren": {
+    "xc": 1069706,
+    "start": 15.9
+  },
+  "Western Fieldwren": {
+    "xc": 327279,
+    "start": 13.9
+  },
+  "Atherton Scrubwren": {
+    "xc": 960329,
+    "start": 40.9
+  },
+  "Tasmanian Scrubwren": {
+    "xc": 571150,
+    "start": 8.9
+  },
+  "Large-billed Scrubwren": {
+    "xc": 349933,
+    "start": 20.9
+  },
+  "Southern Whiteface": {
+    "xc": 355075,
+    "start": 12.9
+  },
+  "Yellow Thornbill": {
+    "xc": 750560,
+    "start": 1.9
+  },
+  "Western Quail-thrush": {
+    "xc": 924262,
+    "start": 23.9
+  },
+  "Tropical Scrubwren": {
+    "xc": 754674,
+    "start": 8.9
+  },
+  "Chestnut-breasted Whiteface": {
+    "xc": 206884,
+    "start": 0.9
+  },
+  "White-bellied Cuckooshrike": {
+    "xc": 641023,
+    "start": 3.9
+  },
+  "Inland Thornbill": {
+    "xc": 405495,
+    "start": 16.9
+  },
+  "Varied Sittella": {
+    "xc": 673813,
+    "start": 27.9
+  },
+  "Mountain Thornbill": {
+    "xc": 979035,
+    "start": 0.0
+  },
+  "Banded Whiteface": {
+    "xc": 938670,
+    "start": 11.9
+  },
+  "Chestnut-rumped Thornbill": {
+    "xc": 326243,
+    "start": 11.9
+  },
+  "Slaty-backed Thornbill": {
+    "xc": 165016,
+    "start": 4.9
+  },
+  "Green-backed Gerygone": {
+    "xc": 643407,
+    "start": 23.9
+  },
+  "Striated Thornbill": {
+    "xc": 1173780,
+    "start": 3.9
+  },
+  "Buff-rumped Thornbill": {
+    "xc": 1173883,
+    "start": 1.9
+  },
+  "Dusky Gerygone": {
+    "xc": 430894,
+    "start": 6.9
+  },
+  "Eastern Shriketit": {
+    "xc": 904240,
+    "start": 18.9
+  },
+  "Brown Thornbill": {
+    "xc": 1163860,
+    "start": 1.9
+  },
+  "Large-billed Gerygone": {
+    "xc": 265235,
+    "start": 6.9
+  },
+  "Western Gerygone": {
+    "xc": 202819,
+    "start": 6.9
+  },
+  "Grey Whistler": {
+    "xc": 1072814,
+    "start": 0.9
+  },
+  "Chowchilla": {
+    "xc": 264904,
+    "start": 5.9
+  },
+  "White-breasted Whistler": {
+    "xc": 430876,
+    "start": 3.9
+  },
+  "Chestnut-crowned Babbler": {
+    "xc": 825163,
+    "start": 2.9
+  },
+  "Fairy Gerygone": {
+    "xc": 1070859,
+    "start": 12.9
+  },
+  "Chiming Wedgebill": {
+    "xc": 854442,
+    "start": 3.9
+  },
+  "Western Whipbird": {
+    "xc": 507995,
+    "start": 8.9
+  },
+  "Mangrove Gerygone": {
+    "xc": 620576,
+    "start": 2.9
+  },
+  "White-browed Babbler": {
+    "xc": 665642,
+    "start": 8.9
+  },
+  "Cinnamon Quail-thrush": {
+    "xc": 924846,
+    "start": 31.9
+  },
+  "Eastern Whipbird": {
+    "xc": 871207,
+    "start": 0.0
+  },
+  "Chestnut Quail-thrush": {
+    "xc": 781954,
+    "start": 5.9
+  },
+  "Yellow-breasted Boatbill": {
+    "xc": 642783,
+    "start": 0.0
+  },
+  "Island Monarch": {
+    "xc": 413911,
+    "start": 19.9
+  },
+  "Sahul Cicadabird": {
+    "xc": 597347,
+    "start": 0.9
+  },
+  "Spotted Quail-thrush": {
+    "xc": 368542,
+    "start": 0.0
+  },
+  "Paradise Riflebird": {
+    "xc": 291430,
+    "start": 0.0
+  },
+  "Chestnut-breasted Quail-thrush": {
+    "xc": 924843,
+    "start": 4.9
+  },
+  "Nullarbor Quail-thrush": {
+    "xc": 615887,
+    "start": 0.0
+  },
+  "Red-capped Robin": {
+    "xc": 772306,
+    "start": 15.9
+  },
+  "Olive Whistler": {
+    "xc": 777801,
+    "start": 5.9
+  },
+  "Barred Cuckooshrike": {
+    "xc": 170020,
+    "start": 30.9
+  },
+  "Scarlet Robin": {
+    "xc": 605826,
+    "start": 1.9
+  },
+  "Varied Triller": {
+    "xc": 279231,
+    "start": 0.9
+  },
+  "White-winged Triller": {
+    "xc": 354157,
+    "start": 26.9
+  },
+  "Southern Scrub Robin": {
+    "xc": 352819,
+    "start": 2.9
+  },
+  "Western Whistler": {
+    "xc": 891250,
+    "start": 6.9
+  },
+  "Australasian Figbird": {
+    "xc": 733452,
+    "start": 1.9
+  },
+  "Hooded Robin": {
+    "xc": 387044,
+    "start": 14.9
+  },
+  "Crow-billed Drongo": {
+    "xc": 507983,
+    "start": 22.9
+  },
+  "Gilbert's Whistler": {
+    "xc": 352805,
+    "start": 0.0
+  },
+  "Rufous Whistler": {
+    "xc": 924272,
+    "start": 5.9
+  },
+  "Red-lored Whistler": {
+    "xc": 843043,
+    "start": 12.9
+  },
+  "Green Oriole": {
+    "xc": 1104594,
+    "start": 1.9
+  },
+  "Yellow-browed Warbler": {
+    "xc": 1077927,
+    "start": 0.0
+  },
+  "Black-winged Monarch": {
+    "xc": 764703,
+    "start": 46.9
+  },
+  "Victoria's Riflebird": {
+    "xc": 943908,
+    "start": 0.0
+  },
+  "Mangrove Golden Whistler": {
+    "xc": 987736,
+    "start": 0.0
+  },
+  "Rose Robin": {
+    "xc": 510778,
+    "start": 0.0
+  },
+  "Middendorff's Grasshopper Warbler": {
+    "xc": 910593,
+    "start": 0.9
+  },
+  "Olive-backed Oriole": {
+    "xc": 506925,
+    "start": 0.9
+  },
+  "Trumpet Manucode": {
+    "xc": 413076,
+    "start": 21.9
+  },
+  "Russet-tailed Thrush": {
+    "xc": 351196,
+    "start": 12.9
+  },
+  "Yellow-legged Flyrobin": {
+    "xc": 158312,
+    "start": 0.0
+  },
+  "Norfolk Robin": {
+    "xc": 466785,
+    "start": 6.9
+  },
+  "White-eared Monarch": {
+    "xc": 777813,
+    "start": 7.9
+  },
+  "Flame Robin": {
+    "xc": 1170149,
+    "start": 0.0
+  },
+  "Grey-headed Robin": {
+    "xc": 620927,
+    "start": 2.9
+  },
+  "Magnificent Riflebird": {
+    "xc": 753768,
+    "start": 0.9
+  },
+  "Northern Scrub Robin": {
+    "xc": 158508,
+    "start": 2.9
+  },
+  "Dusky Robin": {
+    "xc": 496494,
+    "start": 13.9
+  },
+  "Pink Robin": {
+    "xc": 1091371,
+    "start": 0.9
+  },
+  "Lemon-bellied Flyrobin": {
+    "xc": 835313,
+    "start": 11.9
+  },
+  "Buff-sided Robin": {
+    "xc": 956123,
+    "start": 5.9
+  },
+  "Narcissus Flycatcher": {
+    "xc": 805908,
+    "start": 6.9
+  },
+  "Dusky Warbler": {
+    "xc": 1188724,
+    "start": 0.9
+  },
+  "White-browed Robin": {
+    "xc": 327377,
+    "start": 0.0
+  },
+  "White-headed Munia": {
+    "xc": 352049,
+    "start": 0.0
+  },
+  "Eastern Red-rumped Swallow": {
+    "xc": 1142064,
+    "start": 0.0
+  },
+  "Yellowhammer": {
+    "xc": 1201223,
+    "start": 1.9
+  },
+  "Daurian Starling": {
+    "xc": 256289,
+    "start": 12.9
+  },
+  "Kamchatka Leaf Warbler": {
+    "xc": 303774,
+    "start": 0.9
+  },
+  "Singing Bush Lark": {
+    "xc": 291404,
+    "start": 18.9
+  },
+  "Willow Warbler": {
+    "xc": 1168560,
+    "start": 6.9
+  },
+  "Eyebrowed Thrush": {
+    "xc": 996433,
+    "start": 5.9
+  },
+  "Dark-sided Flycatcher": {
+    "xc": 486381,
+    "start": 0.9
+  },
+  "Metallic Starling": {
+    "xc": 753224,
+    "start": 12.9
+  },
+  "Singing Starling": {
+    "xc": 543520,
+    "start": 8.9
+  },
+  "Blue Rock Thrush": {
+    "xc": 981079,
+    "start": 0.0
+  },
+  "Rosy Starling": {
+    "xc": 685765,
+    "start": 0.9
+  },
+  "Forest Wagtail": {
+    "xc": 758848,
+    "start": 1.9
+  },
+  "Brown-streaked Flycatcher": {
+    "xc": 620844,
+    "start": 14.9
+  },
+  "Amur Stonechat": {
+    "xc": 393819,
+    "start": 0.9
+  },
+  "Blyth's Pipit": {
+    "xc": 833846,
+    "start": 1.9
+  },
+  "Blue-and-white Flycatcher": {
+    "xc": 800949,
+    "start": 75.9
+  },
+  "Black-faced Sheathbill": {
+    "xc": 287263,
+    "start": 5.9
+  },
+  "Isabelline Wheatear": {
+    "xc": 1028211,
+    "start": 1.9
+  },
+  "Redpoll": {
+    "xc": 791647,
+    "start": 3.9
   }
 }

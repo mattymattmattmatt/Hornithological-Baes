@@ -254,6 +254,23 @@ def pick(ear, name, sci, current_score, others=()):
         return None, target, len(cands), best and best["score"]
     return best, target, len(cands), best["score"]
 
+def commit(name, entry=None, ov_change=None, remove=False):
+    """Write one species' result into sounds.json and overrides.json. Re-reads both under a lock,
+    so several pickers can run side by side on different birds (--only) without losing results."""
+    import fcntl
+    with open(MANIFEST + ".lock", "w") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        manifest = json.load(open(MANIFEST))
+        clips = manifest["clips"]
+        if remove: clips.pop(name, None)
+        if entry: clips[name] = entry
+        manifest["clips"] = dict(sorted(clips.items()))
+        open(MANIFEST, "w").write(json.dumps(manifest, separators=(",", ":")).replace('},"', '},\n"') + "\n")
+        if ov_change:
+            overrides = json.load(open(OVERRIDES))
+            ov_change(overrides.setdefault(name, {}))
+            open(OVERRIDES, "w").write(json.dumps(overrides, indent=2, ensure_ascii=False) + "\n")
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true")
@@ -271,8 +288,10 @@ def main():
 
     report = {}
     if a.check or a.fix:
-        report = check(ear, clips, taxa)
-        json.dump(report, open(a.report, "w"), indent=0)
+        only = {n.strip() for n in a.only.split(",") if n.strip()}
+        # With --only, just check those birds' clips: a full check takes a long time.
+        report = check(ear, {n: c for n, c in clips.items() if n in only} if only else clips, taxa)
+        if not only: json.dump(report, open(a.report, "w"), indent=0)
         flagged = [n for n, r in report.items() if bad(r)]
         print(f"{len(flagged)} of {len(clips)} clips don't clearly have their bird in them.", flush=True)
         if a.check:
@@ -297,14 +316,11 @@ def main():
                 old = clips.pop(name)
                 os.remove(os.path.join(SOUNDS, old["f"]))
                 other = cur.get("top", "").split("_")[-1]
-                if old.get("xc"):
-                    ov = overrides.setdefault(name, {})
+                def avoid(ov):
                     ov["avoid"] = ov.get("avoid", []) + [f"XC{old['xc']} sounds like a {other}"]
                     ov.pop("xc", None); ov.pop("start", None)
-                    open(OVERRIDES, "w").write(json.dumps(overrides, indent=2, ensure_ascii=False) + "\n")
+                commit(name, remove=True, ov_change=avoid if old.get("xc") else None)
                 print(f"[{k}/{len(todo)}] {name}: removed (it was a {cur.get('top', '').split('_')[-1]}; nothing better found)", flush=True)
-                manifest["clips"] = dict(sorted(clips.items()))
-                open(MANIFEST, "w").write(json.dumps(manifest, separators=(",", ":")).replace('},"', '},\n"') + "\n")
                 continue
             print(f"[{k}/{len(todo)}] {name}: kept as is ({n} candidates, best {sc if sc is None else round(sc, 2)})", flush=True)
             continue
@@ -313,16 +329,12 @@ def main():
         encode(best["file"], best["start"], os.path.join(SOUNDS, out), name, rec)
         entry = {"f": out, **({"xc": rec["xc"]} if rec["src"] == "xc" else {"inat": rec["inat"]}), "by": rec["by"], "lic": rec["lic"], "d": CLIP}
         clips[name] = entry
-        if rec["src"] == "xc":
-            ov = overrides.setdefault(name, {})
-            ov.update({"xc": rec["xc"], "start": round(best["start"], 2)})
+        pin = (lambda ov: ov.update({"xc": rec["xc"], "start": round(best["start"], 2)})) if rec["src"] == "xc" else None
+        commit(name, entry, pin)
         changed += 1
         print(f"[{k}/{len(todo)}] {name}: {'XC' + str(rec['xc']) if rec['src'] == 'xc' else 'iNat ' + str(rec['inat'])} @{best['start']:.1f}s, "
               f"BirdNET {best['score']:.2f}" + ("" if target is not None else f" (doesn't know it; closest: {best['hears']})"), flush=True)
         os.remove(best["file"])
-        manifest["clips"] = dict(sorted(clips.items()))
-        open(MANIFEST, "w").write(json.dumps(manifest, separators=(",", ":")).replace('},"', '},\n"') + "\n")
-        open(OVERRIDES, "w").write(json.dumps(overrides, indent=2, ensure_ascii=False) + "\n")
     print(f"\nRe-picked {changed} clips. Now run: node tools/bird-sounds/build.mjs --credits-only", flush=True)
 
 if __name__ == "__main__":
