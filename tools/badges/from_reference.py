@@ -5,7 +5,7 @@ For each <id>.png in a folder of reference designs:
   1. image-to-image: a crisp high-resolution redraw of that exact design   -> <work>/<id>/hero.png
   2. multi-image-to-3D with the redraw as both the front and the back view  -> <work>/<id>/raw.glb
      (so the medal shows its design on both faces)
-Then: BADGE_WORK=<work> BADGE_OUT=badges/v2 bash tools/badges/finish.sh
+Then: BADGE_WORK=<work> BADGE_OUT=tools/badges/v2-gpt bash tools/badges/finish.sh
 
   python3 tools/badges/from_reference.py <folder of id.png> <work dir> [id,id,...]
 In a cloud session the network proxy adds the Meshy key; elsewhere set MESHY_KEY.
