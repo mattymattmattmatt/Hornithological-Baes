@@ -2973,6 +2973,7 @@
     else if (what === "bounty" && currentBounty()) openBounty();
     else if (what === "birdle") birdCalls.load().then(() => { if (birdlePuzzle()) openBirdle(); });
     else if (what === "wrapped" && wrappedYear()) openWrapped();
+    else if (what === "trophies") openTrophies();
   }
 
   function openImageFullscreen(url) {

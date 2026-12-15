@@ -26,7 +26,7 @@ messaging.onBackgroundMessage((payload) => {
   const title = d.title || "New birb! 🦜";
   self.registration.showNotification(title, {
     body: d.body || "A new sighting was just added.",
-    icon: "icons/icon-192.png",
+    icon: d.icon || "icons/icon-192.png",
     badge: "icons/icon-192.png",
     image: d.image || undefined,
     tag: d.tag || "new-birb",

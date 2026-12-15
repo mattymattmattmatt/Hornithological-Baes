@@ -139,6 +139,82 @@ async function flockTimeline(db) {
     .sort((a, b) => a.t - b.t || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
 }
 
+// ---------- Crowns ----------
+// Mirrors the crown part of flockBadges() in index.html. Keep in step with it.
+const RARITY_ORDER = ["super_rare", "rare", "uncommon", "common", "very_common"];
+let rarityIndex = null;
+function rarityOf(birdName) {
+  if (!rarityIndex) {
+    rarityIndex = new Map();
+    // firebase.json copies species-au.json in here before each deploy.
+    let list = [];
+    for (const f of ["./species-au.json", "../species-au.json"]) {
+      try { list = require(f).species || []; break; } catch (e) { /* try the next one */ }
+    }
+    for (const s of list) rarityIndex.set(nameKey(s.name), s.rarity);
+  }
+  return rarityIndex.get(nameKey(birdName)) || null;
+}
+
+const personKey = (name) => (name || "").toString().trim().toLowerCase();
+const CROWN_NAMES = {
+  "golden-binoculars": "Golden Binoculars",
+  "albatross-crown": "Albatross Crown",
+  "bounty-belt": "Bounty Belt"
+};
+
+// posts: [{ id, t, uploadedBy, birdName }]; entries: [{ id, t, week, uploadedBy }].
+// Returns { crownId: holder's name as they post it }.
+function crownHolders(posts, entries, now) {
+  const crowns = {};
+  const sorted = posts
+    .filter((x) => personKey(x.uploadedBy))
+    .slice()
+    .sort((a, b) => a.t - b.t || (a.id < b.id ? -1 : 1));
+
+  // The Albatross Crown goes to anyone who matches or beats the holder's rarity.
+  let albatross = null;
+  for (const x of sorted) {
+    const k = nameKey(x.birdName);
+    if (!k || k === "unknown birb") continue;
+    const r = RARITY_ORDER.indexOf(rarityOf(x.birdName));
+    if (r >= 0 && (!albatross || r <= albatross.r)) albatross = { r, who: x.uploadedBy };
+  }
+  if (albatross) crowns["albatross-crown"] = albatross.who.trim();
+
+  // Golden Binoculars: most sightings in the last 30 days; ties go to whoever got there first.
+  const recent = new Map();
+  for (const x of sorted) {
+    if (now - x.t > 30 * 864e5) continue;
+    const k = personKey(x.uploadedBy);
+    const r = recent.get(k) || { n: 0, t: 0, who: x.uploadedBy.trim() };
+    r.n++; r.t = x.t;
+    recent.set(k, r);
+  }
+  let gb = null;
+  for (const r of recent.values()) if (!gb || r.n > gb.n || (r.n === gb.n && r.t < gb.t)) gb = r;
+  if (gb) crowns["golden-binoculars"] = gb.who;
+
+  // Bounty Belt: whoever claimed the latest claimed week (first photo of that week).
+  const thisMonday = mondayOf(dayNumberOf(now));
+  const firstByWeek = new Map();
+  for (const e of entries.slice().sort((a, b) => a.t - b.t || (a.id < b.id ? -1 : 1))) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(e.week || "") || keyToDay(e.week) > thisMonday) continue;
+    if (!firstByWeek.has(e.week)) firstByWeek.set(e.week, e);
+  }
+  const lastWeek = [...firstByWeek.keys()].sort().pop();
+  if (lastWeek && personKey(firstByWeek.get(lastWeek).uploadedBy)) crowns["bounty-belt"] = firstByWeek.get(lastWeek).uploadedBy.trim();
+  return crowns;
+}
+
+// Crowns that changed hands: [{ id, name, from, to }].
+function stolenCrowns(before, after) {
+  return Object.keys(CROWN_NAMES)
+    .filter((id) => before[id] && after[id] && personKey(before[id]) !== personKey(after[id]))
+    .map((id) => ({ id, name: CROWN_NAMES[id], from: before[id], to: after[id] }));
+}
+
 module.exports = {
-  FLOCK_TZ, BOUNTY_BIRDS, nameKey, dayNumberOf, dayKey, mondayOf, dayStartMs, keyToDay, pickBounty, bountyBase, bountyWorth, flockTimeline
+  FLOCK_TZ, BOUNTY_BIRDS, nameKey, dayNumberOf, dayKey, mondayOf, dayStartMs, keyToDay, pickBounty, bountyBase, bountyWorth, flockTimeline,
+  rarityOf, crownHolders, stolenCrowns, CROWN_NAMES
 };
