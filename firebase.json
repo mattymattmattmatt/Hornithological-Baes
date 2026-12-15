@@ -2,7 +2,7 @@
   "functions": {
     "source": "functions",
     "predeploy": [
-      "node -e \"require('fs').copyFileSync('species-au.json', 'functions/species-au.json')\""
+      "node \"$RESOURCE_DIR/copy-species.cjs\""
     ]
   }
 }
