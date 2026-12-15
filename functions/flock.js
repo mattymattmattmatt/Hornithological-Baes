@@ -23,9 +23,29 @@ const BOUNTY_BIRDS = [
 ];
 
 // Mirrors normalizeName() in index.html.
+// Birds that were in the list twice under two names: posts under the old name count as the kept one.
+// Keep in step with NAME_ALIASES in index.html.
+const NAME_ALIASES = {
+  "australian crake": "australian spotted crake",
+  "australian koel": "pacific koel",
+  "black-breasted kite": "black-breasted buzzard",
+  "black-winged stilt": "pied stilt",
+  "blue-breasted quail": "king quail",
+  "bush thick-knee": "bush stone-curlew",
+  "clamorous reed warbler": "australian reed-warbler",
+  "eastern osprey": "osprey",
+  "far eastern curlew": "eastern curlew",
+  "maned duck": "australian wood duck",
+  "pacific heron": "white-necked heron",
+  "pacific swift": "fork-tailed swift",
+  "rufous night heron": "nankeen night heron",
+  "scarlet myzomela": "scarlet honeyeater"
+};
+
 function nameKey(s) {
-  return (s || "").toString().trim().toLowerCase()
+  const k = (s || "").toString().trim().toLowerCase()
     .replace(/[’‘]/g, "'").replace(/[–—]/g, "-").replace(/\s+/g, " ");
+  return NAME_ALIASES[k] || k;
 }
 
 const tzParts = new Intl.DateTimeFormat("en-US", {

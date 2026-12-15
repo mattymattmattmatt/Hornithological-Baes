@@ -5,28 +5,48 @@
       "rarity": "rare"
     },
     {
+      "name": "Adelie Penguin",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Albert's Lyrebird",
       "rarity": "rare"
     },
     {
-    "name": "Antarctic Petrel",
-    "rarity": "rare"
+      "name": "Aleutian Tern",
+      "rarity": "rare"
+    },
+    {
+      "name": "American Golden Plover",
+      "rarity": "rare"
+    },
+    {
+      "name": "Amsterdam Albatross",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Amur Falcon",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Amur Stonechat",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Antarctic Petrel",
+      "rarity": "rare"
     },
     {
       "name": "Antarctic Prion",
       "rarity": "rare"
     },
     {
-    "name": "Arctic Tern",
-    "rarity": "rare"
+      "name": "Antarctic Tern",
+      "rarity": "rare"
     },
     {
-    "name": "Arctic Warbler",
-    "rarity": "super_rare"
-    },
-    {
-    "name": "Amur Falcon",
-    "rarity": "super_rare"
+      "name": "Antipodean Albatross",
+      "rarity": "rare"
     },
     {
       "name": "Apostlebird",
@@ -41,12 +61,20 @@
       "rarity": "uncommon"
     },
     {
+      "name": "Arctic Tern",
+      "rarity": "rare"
+    },
+    {
+      "name": "Arctic Warbler",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Ashy-bellied White-eye",
       "rarity": "rare"
     },
     {
-    "name": "Asian Brown Flycatcher",
-    "rarity": "super_rare"
+      "name": "Asian Brown Flycatcher",
+      "rarity": "super_rare"
     },
     {
       "name": "Asian Dowitcher",
@@ -57,25 +85,41 @@
       "rarity": "uncommon"
     },
     {
-    "name": "Asian House-Martin",
-    "rarity": "super_rare"
-   },
+      "name": "Asian House-Martin",
+      "rarity": "super_rare"
+    },
     {
       "name": "Asian Koel",
       "rarity": "uncommon"
     },
     {
-    "name": "Asian Stubtail",
-    "rarity": "super_rare"
+      "name": "Asian Stubtail",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Atherton Scrubwren",
+      "rarity": "rare"
+    },
+    {
+      "name": "Atlantic Petrel",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Atlantic Yellow-nosed Albatross",
+      "rarity": "super_rare"
     },
     {
       "name": "Australasian Bittern",
       "rarity": "super_rare"
     },
     {
-    "name": "Australasian Fairy Tern",
-    "rarity": "rare"
-   },
+      "name": "Australasian Fairy Tern",
+      "rarity": "rare"
+    },
+    {
+      "name": "Australasian Figbird",
+      "rarity": "very_common"
+    },
     {
       "name": "Australasian Gannet",
       "rarity": "common"
@@ -93,9 +137,9 @@
       "rarity": "common"
     },
     {
-    "name": "Australian Boobook",
-    "rarity": "common"
-   },
+      "name": "Australian Boobook",
+      "rarity": "common"
+    },
     {
       "name": "Australian Brushturkey",
       "rarity": "common"
@@ -103,10 +147,6 @@
     {
       "name": "Australian Bustard",
       "rarity": "rare"
-    },
-    {
-      "name": "Australian Crake",
-      "rarity": "uncommon"
     },
     {
       "name": "Australian Darter",
@@ -129,7 +169,7 @@
       "rarity": "common"
     },
     {
-      "name": "Australian Koel",
+      "name": "Australian Logrunner",
       "rarity": "common"
     },
     {
@@ -193,36 +233,16 @@
       "rarity": "common"
     },
     {
+      "name": "Australian Tern",
+      "rarity": "common"
+    },
+    {
       "name": "Australian White Ibis",
       "rarity": "common"
     },
     {
       "name": "Australian Wood Duck",
       "rarity": "very_common"
-    },
-    {
-      "name": "Dusky Woodswallow",
-      "rarity": "common"
-    },
-    {
-      "name": "White-browed Woodswallow",
-      "rarity": "common"
-    },
-    {
-      "name": "Masked Woodswallow",
-      "rarity": "common"
-    },
-    {
-      "name": "Black-faced Woodswallow",
-      "rarity": "common"
-    },
-    {
-      "name": "White-breasted Woodswallow",
-      "rarity": "common"
-    },
-    {
-      "name": "Little Woodswallow",
-      "rarity": "uncommon"
     },
     {
       "name": "Azure Kingfisher",
@@ -233,8 +253,12 @@
       "rarity": "uncommon"
     },
     {
-    "name": "Baird's Sandpiper",
-    "rarity": "super_rare"
+      "name": "Baird's Sandpiper",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Band-rumped Storm Petrel",
+      "rarity": "super_rare"
     },
     {
       "name": "Banded Honeyeater",
@@ -249,6 +273,10 @@
       "rarity": "common"
     },
     {
+      "name": "Banded Whiteface",
+      "rarity": "rare"
+    },
+    {
       "name": "Bar-breasted Honeyeater",
       "rarity": "uncommon"
     },
@@ -261,8 +289,20 @@
       "rarity": "common"
     },
     {
+      "name": "Barau's Petrel",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Barking Owl",
+      "rarity": "common"
+    },
+    {
       "name": "Barn Swallow",
       "rarity": "rare"
+    },
+    {
+      "name": "Barred Cuckooshrike",
+      "rarity": "uncommon"
     },
     {
       "name": "Bassian Thrush",
@@ -313,16 +353,32 @@
       "rarity": "common"
     },
     {
+      "name": "Black Noddy",
+      "rarity": "common"
+    },
+    {
+      "name": "Black Petrel",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Black Swan",
       "rarity": "very_common"
     },
     {
-    "name": "Black Tern",
-    "rarity": "rare"
+      "name": "Black Tern",
+      "rarity": "rare"
+    },
+    {
+      "name": "Black-backed Bittern",
+      "rarity": "uncommon"
     },
     {
       "name": "Black-backed Butcherbird",
       "rarity": "uncommon"
+    },
+    {
+      "name": "Black-backed Swamphen",
+      "rarity": "super_rare"
     },
     {
       "name": "Black-banded Fruit-Dove",
@@ -333,6 +389,10 @@
       "rarity": "common"
     },
     {
+      "name": "Black-bellied Storm Petrel",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Black-breasted Buttonquail",
       "rarity": "common"
     },
@@ -341,12 +401,12 @@
       "rarity": "rare"
     },
     {
-      "name": "Black-breasted Kite",
-      "rarity": "uncommon"
-    },
-    {
       "name": "Black-browed Albatross",
       "rarity": "rare"
+    },
+    {
+      "name": "Black-capped Kingfisher",
+      "rarity": "super_rare"
     },
     {
       "name": "Black-chinned Honeyeater",
@@ -381,11 +441,35 @@
       "rarity": "common"
     },
     {
+      "name": "Black-faced Sheathbill",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Black-faced Woodswallow",
+      "rarity": "common"
+    },
+    {
       "name": "Black-fronted Dotterel",
       "rarity": "common"
     },
     {
+      "name": "Black-fronted Tern",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Black-headed Gull",
+      "rarity": "rare"
+    },
+    {
       "name": "Black-headed Honeyeater",
+      "rarity": "uncommon"
+    },
+    {
+      "name": "Black-naped Oriole",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Black-naped Tern",
       "rarity": "uncommon"
     },
     {
@@ -401,6 +485,10 @@
       "rarity": "rare"
     },
     {
+      "name": "Black-tailed Gull",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Black-tailed Nativehen",
       "rarity": "common"
     },
@@ -413,23 +501,39 @@
       "rarity": "common"
     },
     {
-      "name": "Black-winged Stilt",
-      "rarity": "common"
+      "name": "Black-winged Monarch",
+      "rarity": "rare"
+    },
+    {
+      "name": "Black-winged Petrel",
+      "rarity": "rare"
+    },
+    {
+      "name": "Blue Noddy",
+      "rarity": "super_rare"
     },
     {
       "name": "Blue Petrel",
       "rarity": "rare"
     },
     {
+      "name": "Blue Rock Thrush",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Blue-and-white Flycatcher",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Blue-billed Duck",
       "rarity": "uncommon"
     },
     {
-      "name": "Blue-breasted Fairywren",
-      "rarity": "common"
+      "name": "Blue-billed White Tern",
+      "rarity": "uncommon"
     },
     {
-      "name": "Blue-breasted Quail",
+      "name": "Blue-breasted Fairywren",
       "rarity": "common"
     },
     {
@@ -441,12 +545,24 @@
       "rarity": "uncommon"
     },
     {
+      "name": "Blue-winged Kookaburra",
+      "rarity": "common"
+    },
+    {
       "name": "Blue-winged Parrot",
       "rarity": "common"
     },
     {
       "name": "Blue-winged Pitta",
       "rarity": "rare"
+    },
+    {
+      "name": "Blyth's Hornbill",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Blyth's Pipit",
+      "rarity": "super_rare"
     },
     {
       "name": "Bourke's Parrot",
@@ -465,12 +581,16 @@
       "rarity": "common"
     },
     {
-    "name": "Bridled Tern",
-    "rarity": "rare"
+      "name": "Bridled Tern",
+      "rarity": "rare"
     },
     {
       "name": "Broad-billed Flycatcher",
       "rarity": "uncommon"
+    },
+    {
+      "name": "Broad-billed Prion",
+      "rarity": "super_rare"
     },
     {
       "name": "Broad-billed Sandpiper",
@@ -493,6 +613,10 @@
       "rarity": "common"
     },
     {
+      "name": "Brown Gerygone",
+      "rarity": "common"
+    },
+    {
       "name": "Brown Goshawk",
       "rarity": "common"
     },
@@ -505,8 +629,8 @@
       "rarity": "common"
     },
     {
-    "name": "Brown Shrike",
-    "rarity": "super_rare"
+      "name": "Brown Shrike",
+      "rarity": "super_rare"
     },
     {
       "name": "Brown Skua",
@@ -515,6 +639,10 @@
     {
       "name": "Brown Songlark",
       "rarity": "common"
+    },
+    {
+      "name": "Brown Thornbill",
+      "rarity": "very_common"
     },
     {
       "name": "Brown Treecreeper",
@@ -527,6 +655,10 @@
     {
       "name": "Brown-headed Honeyeater",
       "rarity": "common"
+    },
+    {
+      "name": "Brown-streaked Flycatcher",
+      "rarity": "super_rare"
     },
     {
       "name": "Brush Bronzewing",
@@ -545,28 +677,48 @@
       "rarity": "common"
     },
     {
-    "name": "Buff-breasted Sandpiper",
-    "rarity": "super_rare"
+      "name": "Buff-breasted Paradise Kingfisher",
+      "rarity": "uncommon"
+    },
+    {
+      "name": "Buff-breasted Sandpiper",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Buff-rumped Thornbill",
+      "rarity": "common"
+    },
+    {
+      "name": "Buff-sided Robin",
+      "rarity": "uncommon"
+    },
+    {
+      "name": "Buffy Fish Owl",
+      "rarity": "super_rare"
     },
     {
       "name": "Buller's Albatross",
       "rarity": "rare"
     },
     {
-    "name": "Buller's Shearwater",
-    "rarity": "rare"
+      "name": "Buller's Shearwater",
+      "rarity": "rare"
+    },
+    {
+      "name": "Bulwer's Petrel",
+      "rarity": "super_rare"
     },
     {
       "name": "Bush Stone-curlew",
       "rarity": "uncommon"
     },
     {
-      "name": "Bush Thick-knee",
+      "name": "California Quail",
       "rarity": "common"
     },
     {
-      "name": "California Quail",
-      "rarity": "common"
+      "name": "Campbell Albatross",
+      "rarity": "super_rare"
     },
     {
       "name": "Canada Goose",
@@ -597,6 +749,10 @@
       "rarity": "super_rare"
     },
     {
+      "name": "Caspian Plover",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Caspian Tern",
       "rarity": "common"
     },
@@ -609,8 +765,16 @@
       "rarity": "common"
     },
     {
+      "name": "Chatham Albatross",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Chestnut Munia",
       "rarity": "common"
+    },
+    {
+      "name": "Chestnut Quail-thrush",
+      "rarity": "uncommon"
     },
     {
       "name": "Chestnut Rail",
@@ -633,6 +797,22 @@
       "rarity": "common"
     },
     {
+      "name": "Chestnut-breasted Quail-thrush",
+      "rarity": "rare"
+    },
+    {
+      "name": "Chestnut-breasted Whiteface",
+      "rarity": "rare"
+    },
+    {
+      "name": "Chestnut-cheeked Starling",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Chestnut-crowned Babbler",
+      "rarity": "uncommon"
+    },
+    {
       "name": "Chestnut-quilled Rock-Pigeon",
       "rarity": "common"
     },
@@ -641,8 +821,40 @@
       "rarity": "common"
     },
     {
+      "name": "Chestnut-rumped Thornbill",
+      "rarity": "common"
+    },
+    {
       "name": "Chestnut-winged Cuckoo",
       "rarity": "common"
+    },
+    {
+      "name": "Chiming Wedgebill",
+      "rarity": "uncommon"
+    },
+    {
+      "name": "Chinese Pond Heron",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Chinese Sparrowhawk",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Chinstrap Penguin",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Chirruping Wedgebill",
+      "rarity": "uncommon"
+    },
+    {
+      "name": "Chowchilla",
+      "rarity": "uncommon"
+    },
+    {
+      "name": "Christmas Boobook",
+      "rarity": "super_rare"
     },
     {
       "name": "Christmas Island Frigatebird",
@@ -657,16 +869,24 @@
       "rarity": "super_rare"
     },
     {
+      "name": "Christmas Island Thrush",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Christmas White-eye",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Cinnamon Bittern",
+      "rarity": "uncommon"
+    },
+    {
+      "name": "Cinnamon Quail-thrush",
       "rarity": "uncommon"
     },
     {
       "name": "Citrine Wagtail",
       "rarity": "rare"
-    },
-    {
-      "name": "Clamorous Reed Warbler",
-      "rarity": "common"
     },
     {
       "name": "Cockatiel",
@@ -675,6 +895,26 @@
     {
       "name": "Coconut Lorikeet",
       "rarity": "rare"
+    },
+    {
+      "name": "Cocos Booby",
+      "rarity": "rare"
+    },
+    {
+      "name": "Collared Imperial Pigeon",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Collared Kingfisher",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Collared Petrel",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Collared Pratincole",
+      "rarity": "super_rare"
     },
     {
       "name": "Collared Sparrowhawk",
@@ -705,6 +945,18 @@
       "rarity": "common"
     },
     {
+      "name": "Common Gull",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Common Kingfisher",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Common Moorhen",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Common Myna",
       "rarity": "very_common"
     },
@@ -721,6 +973,10 @@
       "rarity": "common"
     },
     {
+      "name": "Common Ringed Plover",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Common Sandpiper",
       "rarity": "common"
     },
@@ -733,12 +989,24 @@
       "rarity": "common"
     },
     {
+      "name": "Common Tern",
+      "rarity": "uncommon"
+    },
+    {
       "name": "Cook's Petrel",
       "rarity": "rare"
     },
     {
-    "name": "Corn Crake",
-    "rarity": "super_rare"
+      "name": "Copperback Quail-thrush",
+      "rarity": "rare"
+    },
+    {
+      "name": "Corn Crake",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Cory's Shearwater",
+      "rarity": "super_rare"
     },
     {
       "name": "Cotton Pygmy-Goose",
@@ -769,12 +1037,24 @@
       "rarity": "very_common"
     },
     {
+      "name": "Crow-billed Drongo",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Cryptic Honeyeater",
       "rarity": "uncommon"
     },
     {
       "name": "Curlew Sandpiper",
       "rarity": "rare"
+    },
+    {
+      "name": "Dark-sided Flycatcher",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Daurian Starling",
+      "rarity": "super_rare"
     },
     {
       "name": "Diamond Dove",
@@ -797,8 +1077,12 @@
       "rarity": "common"
     },
     {
-    "name": "Dunlin",
-    "rarity": "super_rare"
+      "name": "Dunlin",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Dusky Gerygone",
+      "rarity": "rare"
     },
     {
       "name": "Dusky Grasswren",
@@ -813,6 +1097,18 @@
       "rarity": "very_common"
     },
     {
+      "name": "Dusky Robin",
+      "rarity": "uncommon"
+    },
+    {
+      "name": "Dusky Warbler",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Dusky Woodswallow",
+      "rarity": "common"
+    },
+    {
       "name": "Eastern Barn Owl",
       "rarity": "common"
     },
@@ -821,8 +1117,8 @@
       "rarity": "super_rare"
     },
     {
-    "name": "Eastern Crowned Warbler",
-    "rarity": "super_rare"
+      "name": "Eastern Crowned Warbler",
+      "rarity": "super_rare"
     },
     {
       "name": "Eastern Curlew",
@@ -833,15 +1129,27 @@
       "rarity": "common"
     },
     {
-      "name": "Eastern Osprey",
-      "rarity": "common"
+      "name": "Eastern Red-rumped Swallow",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Eastern Rockhopper Penguin",
+      "rarity": "rare"
     },
     {
       "name": "Eastern Rosella",
       "rarity": "very_common"
     },
     {
+      "name": "Eastern Shriketit",
+      "rarity": "common"
+    },
+    {
       "name": "Eastern Spinebill",
+      "rarity": "common"
+    },
+    {
+      "name": "Eastern Whipbird",
       "rarity": "common"
     },
     {
@@ -857,12 +1165,24 @@
       "rarity": "rare"
     },
     {
+      "name": "Elegant Imperial Pigeon",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Elegant Parrot",
       "rarity": "uncommon"
     },
     {
+      "name": "Emperor Penguin",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Emu",
       "rarity": "common"
+    },
+    {
+      "name": "Erect-crested Penguin",
+      "rarity": "super_rare"
     },
     {
       "name": "Eungella Honeyeater",
@@ -872,20 +1192,20 @@
       "name": "Eurasian Blackbird",
       "rarity": "very_common"
     },
-      {
+    {
       "name": "Eurasian Coot",
       "rarity": "very_common"
     },
     {
-    "name": "Eurasian Hobby",
-    "rarity": "super_rare"
+      "name": "Eurasian Curlew",
+      "rarity": "super_rare"
     },
     {
-    "name": "Eurasian Skylark",
-    "rarity": "rare"
+      "name": "Eurasian Hobby",
+      "rarity": "super_rare"
     },
     {
-      "name": "Eurasian Marsh Harrier",
+      "name": "Eurasian Skylark",
       "rarity": "rare"
     },
     {
@@ -905,12 +1225,20 @@
       "rarity": "common"
     },
     {
-    "name": "European Roller",
-    "rarity": "super_rare"
+      "name": "European Roller",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Eyebrowed Thrush",
+      "rarity": "super_rare"
     },
     {
       "name": "Eyrean Grasswren",
       "rarity": "super_rare"
+    },
+    {
+      "name": "Fairy Gerygone",
+      "rarity": "uncommon"
     },
     {
       "name": "Fairy Martin",
@@ -929,15 +1257,35 @@
       "rarity": "common"
     },
     {
-      "name": "Far Eastern Curlew",
-      "rarity": "rare"
-    },
-    {
       "name": "Fawn-breasted Bowerbird",
       "rarity": "common"
     },
     {
+      "name": "Fernwren",
+      "rarity": "rare"
+    },
+    {
+      "name": "Fiordland Penguin",
+      "rarity": "rare"
+    },
+    {
+      "name": "Flame Robin",
+      "rarity": "common"
+    },
+    {
+      "name": "Flesh-footed Shearwater",
+      "rarity": "uncommon"
+    },
+    {
       "name": "Flock Bronzewing",
+      "rarity": "common"
+    },
+    {
+      "name": "Fluttering Shearwater",
+      "rarity": "uncommon"
+    },
+    {
+      "name": "Forest Kingfisher",
       "rarity": "common"
     },
     {
@@ -945,12 +1293,20 @@
       "rarity": "common"
     },
     {
+      "name": "Forest Wagtail",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Fork-tailed Swift",
       "rarity": "common"
     },
     {
-    "name": "Franklin's Gull",
-    "rarity": "super_rare"
+      "name": "Forty-spotted Pardalote",
+      "rarity": "uncommon"
+    },
+    {
+      "name": "Franklin's Gull",
+      "rarity": "super_rare"
     },
     {
       "name": "Freckled Duck",
@@ -963,6 +1319,10 @@
     {
       "name": "Frilled Monarch",
       "rarity": "uncommon"
+    },
+    {
+      "name": "Fulmar Prion",
+      "rarity": "super_rare"
     },
     {
       "name": "Fuscous Honeyeater",
@@ -981,12 +1341,20 @@
       "rarity": "rare"
     },
     {
+      "name": "Gentoo Penguin",
+      "rarity": "rare"
+    },
+    {
       "name": "Gibberbird",
       "rarity": "uncommon"
     },
     {
       "name": "Gilbert's Honeyeater",
       "rarity": "super_rare"
+    },
+    {
+      "name": "Gilbert's Whistler",
+      "rarity": "uncommon"
     },
     {
       "name": "Glossy Black-Cockatoo",
@@ -1013,6 +1381,10 @@
       "rarity": "super_rare"
     },
     {
+      "name": "Gould's Petrel",
+      "rarity": "rare"
+    },
+    {
       "name": "Gouldian Finch",
       "rarity": "common"
     },
@@ -1033,6 +1405,10 @@
       "rarity": "common"
     },
     {
+      "name": "Great Crested Grebe",
+      "rarity": "common"
+    },
+    {
       "name": "Great Egret",
       "rarity": "common"
     },
@@ -1041,12 +1417,12 @@
       "rarity": "rare"
     },
     {
-      "name": "Great Grebe",
-      "rarity": "common"
-    },
-    {
       "name": "Great Knot",
       "rarity": "rare"
+    },
+    {
+      "name": "Great Shearwater",
+      "rarity": "super_rare"
     },
     {
       "name": "Great-billed Heron",
@@ -1061,12 +1437,20 @@
       "rarity": "uncommon"
     },
     {
-    "name": "Greater Flamingo",
-    "rarity": "super_rare"
+      "name": "Greater Crested Tern",
+      "rarity": "very_common"
+    },
+    {
+      "name": "Greater Flamingo",
+      "rarity": "super_rare"
     },
     {
       "name": "Greater Sand Plover",
       "rarity": "rare"
+    },
+    {
+      "name": "Greater Sooty Owl",
+      "rarity": "uncommon"
     },
     {
       "name": "Green Catbird",
@@ -1077,12 +1461,24 @@
       "rarity": "rare"
     },
     {
+      "name": "Green Oriole",
+      "rarity": "common"
+    },
+    {
       "name": "Green Pygmy-Goose",
       "rarity": "uncommon"
     },
     {
       "name": "Green Rosella",
       "rarity": "common"
+    },
+    {
+      "name": "Green Sandpiper",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Green-backed Gerygone",
+      "rarity": "rare"
     },
     {
       "name": "Green-backed Honeyeater",
@@ -1093,16 +1489,16 @@
       "rarity": "rare"
     },
     {
-    "name": "Grey-backed Storm-Petrel",
-    "rarity": "super_rare"
-    },
-    {
       "name": "Grey Butcherbird",
       "rarity": "very_common"
     },
     {
       "name": "Grey Currawong",
       "rarity": "very_common"
+    },
+    {
+      "name": "Grey Falcon",
+      "rarity": "rare"
     },
     {
       "name": "Grey Fantail",
@@ -1117,12 +1513,24 @@
       "rarity": "uncommon"
     },
     {
+      "name": "Grey Heron",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Grey Honeyeater",
       "rarity": "common"
     },
     {
       "name": "Grey Nightjar",
       "rarity": "common"
+    },
+    {
+      "name": "Grey Noddy",
+      "rarity": "rare"
+    },
+    {
+      "name": "Grey Petrel",
+      "rarity": "super_rare"
     },
     {
       "name": "Grey Shrikethrush",
@@ -1133,8 +1541,20 @@
       "rarity": "very_common"
     },
     {
+      "name": "Grey Whistler",
+      "rarity": "uncommon"
+    },
+    {
+      "name": "Grey-backed Storm-Petrel",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Grey-crowned Babbler",
       "rarity": "common"
+    },
+    {
+      "name": "Grey-faced Petrel",
+      "rarity": "rare"
     },
     {
       "name": "Grey-fronted Honeyeater",
@@ -1149,7 +1569,23 @@
       "rarity": "common"
     },
     {
+      "name": "Grey-headed Lapwing",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Grey-headed Robin",
+      "rarity": "common"
+    },
+    {
+      "name": "Grey-streaked Flycatcher",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Grey-tailed Tattler",
+      "rarity": "uncommon"
+    },
+    {
+      "name": "Ground Cuckooshrike",
       "rarity": "uncommon"
     },
     {
@@ -1157,8 +1593,16 @@
       "rarity": "uncommon"
     },
     {
+      "name": "Gull-billed Tern",
+      "rarity": "rare"
+    },
+    {
       "name": "Gurney's Eagle",
       "rarity": "rare"
+    },
+    {
+      "name": "Hall's Babbler",
+      "rarity": "uncommon"
     },
     {
       "name": "Hardhead",
@@ -1169,6 +1613,10 @@
       "rarity": "rare"
     },
     {
+      "name": "Heinroth's Shearwater",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Helmeted Friarbird",
       "rarity": "common"
     },
@@ -1177,8 +1625,16 @@
       "rarity": "common"
     },
     {
+      "name": "Herald Petrel",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Hoary-headed Grebe",
       "rarity": "common"
+    },
+    {
+      "name": "Hodgson's Hawk-Cuckoo",
+      "rarity": "super_rare"
     },
     {
       "name": "Hooded Parrot",
@@ -1193,16 +1649,20 @@
       "rarity": "uncommon"
     },
     {
-    "name": "Hoopoe",
-    "rarity": "super_rare"
+      "name": "Hooded Robin",
+      "rarity": "common"
+    },
+    {
+      "name": "Hoopoe",
+      "rarity": "super_rare"
     },
     {
       "name": "Horsfield's Bronze-Cuckoo",
       "rarity": "common"
     },
     {
-    "name": "House Crow",
-    "rarity": "super_rare"
+      "name": "House Crow",
+      "rarity": "super_rare"
     },
     {
       "name": "House Sparrow",
@@ -1213,8 +1673,16 @@
       "rarity": "common"
     },
     {
-    "name": "Hudsonian Godwit",
-    "rarity": "super_rare"
+      "name": "Hudsonian Godwit",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Hudsonian Whimbrel",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Hutton's Shearwater",
+      "rarity": "rare"
     },
     {
       "name": "Indian Cuckoo",
@@ -1225,16 +1693,40 @@
       "rarity": "common"
     },
     {
+      "name": "Indian Pond Heron",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Indian Yellow-nosed Albatross",
+      "rarity": "rare"
+    },
+    {
       "name": "Inland Dotterel",
       "rarity": "uncommon"
+    },
+    {
+      "name": "Inland Thornbill",
+      "rarity": "common"
+    },
+    {
+      "name": "Isabelline Wheatear",
+      "rarity": "super_rare"
     },
     {
       "name": "Island Imperial-Pigeon",
       "rarity": "rare"
     },
     {
+      "name": "Island Monarch",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Jacky Winter",
       "rarity": "common"
+    },
+    {
+      "name": "Japanese Night Heron",
+      "rarity": "super_rare"
     },
     {
       "name": "Japanese Sparrowhawk",
@@ -1245,11 +1737,31 @@
       "rarity": "common"
     },
     {
-    "name": "Juan Fernandez Petrel",
-    "rarity": "super_rare"
+      "name": "Javan Myna",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Javan Plover",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Javan Pond Heron",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Jouanin's Petrel",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Juan Fernandez Petrel",
+      "rarity": "super_rare"
     },
     {
       "name": "Kalkadoon Grasswren",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Kamchatka Leaf Warbler",
       "rarity": "super_rare"
     },
     {
@@ -1257,11 +1769,23 @@
       "rarity": "common"
     },
     {
-    "name": "Kerguelen Petrel",
-    "rarity": "rare"
+      "name": "Kentish Plover",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Kerguelen Petrel",
+      "rarity": "rare"
     },
     {
       "name": "Kerguelen Shag",
+      "rarity": "rare"
+    },
+    {
+      "name": "Kerguelen Tern",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Kermadec Petrel",
       "rarity": "rare"
     },
     {
@@ -1269,7 +1793,23 @@
       "rarity": "uncommon"
     },
     {
+      "name": "King Penguin",
+      "rarity": "rare"
+    },
+    {
       "name": "King Quail",
+      "rarity": "common"
+    },
+    {
+      "name": "Large Hawk-Cuckoo",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Large-billed Gerygone",
+      "rarity": "uncommon"
+    },
+    {
+      "name": "Large-billed Scrubwren",
       "rarity": "common"
     },
     {
@@ -1285,28 +1825,64 @@
       "rarity": "common"
     },
     {
+      "name": "Laughing Gull",
+      "rarity": "rare"
+    },
+    {
       "name": "Laughing Kookaburra",
       "rarity": "very_common"
+    },
+    {
+      "name": "Laysan Albatross",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Leach's Storm Petrel",
+      "rarity": "super_rare"
     },
     {
       "name": "Leaden Flycatcher",
       "rarity": "common"
     },
     {
-    "name": "Lesser Black-backed Gull",
-    "rarity": "super_rare"
+      "name": "Lemon-bellied Flyrobin",
+      "rarity": "common"
+    },
+    {
+      "name": "Lesser Black-backed Gull",
+      "rarity": "super_rare"
     },
     {
       "name": "Lesser Coucal",
       "rarity": "common"
     },
     {
+      "name": "Lesser Crested Tern",
+      "rarity": "uncommon"
+    },
+    {
       "name": "Lesser Frigatebird",
+      "rarity": "rare"
+    },
+    {
+      "name": "Lesser Moorhen",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Lesser Noddy",
       "rarity": "rare"
     },
     {
       "name": "Lesser Sand Plover",
       "rarity": "rare"
+    },
+    {
+      "name": "Lesser Sooty Owl",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Lesser Yellowlegs",
+      "rarity": "super_rare"
     },
     {
       "name": "Letter-winged Kite",
@@ -1319,6 +1895,10 @@
     {
       "name": "Lewin's Rail",
       "rarity": "uncommon"
+    },
+    {
+      "name": "Light-mantled Albatross",
+      "rarity": "rare"
     },
     {
       "name": "Little Black Cormorant",
@@ -1365,8 +1945,16 @@
       "rarity": "common"
     },
     {
+      "name": "Little Kingfisher",
+      "rarity": "uncommon"
+    },
+    {
       "name": "Little Lorikeet",
       "rarity": "common"
+    },
+    {
+      "name": "Little Paradise Kingfisher",
+      "rarity": "super_rare"
     },
     {
       "name": "Little Penguin",
@@ -1385,16 +1973,32 @@
       "rarity": "uncommon"
     },
     {
+      "name": "Little Shearwater",
+      "rarity": "rare"
+    },
+    {
+      "name": "Little Stint",
+      "rarity": "rare"
+    },
+    {
+      "name": "Little Tern",
+      "rarity": "common"
+    },
+    {
       "name": "Little Wattlebird",
       "rarity": "very_common"
+    },
+    {
+      "name": "Little Woodswallow",
+      "rarity": "uncommon"
     },
     {
       "name": "Long-billed Corella",
       "rarity": "common"
     },
     {
-    "name": "Long-billed Dowitcher",
-    "rarity": "super_rare"
+      "name": "Long-billed Dowitcher",
+      "rarity": "super_rare"
     },
     {
       "name": "Long-tailed Finch",
@@ -1402,6 +2006,10 @@
     },
     {
       "name": "Long-tailed Honey-buzzard",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Long-tailed Jaeger",
       "rarity": "super_rare"
     },
     {
@@ -1413,7 +2021,15 @@
       "rarity": "rare"
     },
     {
+      "name": "Lord Howe Parakeet",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Lord Howe Woodhen",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Louisiade Monarch",
       "rarity": "super_rare"
     },
     {
@@ -1421,11 +2037,27 @@
       "rarity": "common"
     },
     {
+      "name": "Macaroni Penguin",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "MacGillivray's Prion",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Macleay's Honeyeater",
       "rarity": "common"
     },
     {
       "name": "Macquarie Shag",
+      "rarity": "rare"
+    },
+    {
+      "name": "Magellanic Penguin",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Magnificent Riflebird",
       "rarity": "rare"
     },
     {
@@ -1449,16 +2081,28 @@
       "rarity": "super_rare"
     },
     {
-      "name": "Maned Duck",
-      "rarity": "common"
-    },
-    {
       "name": "Mangrove Fantail",
       "rarity": "uncommon"
     },
     {
+      "name": "Mangrove Gerygone",
+      "rarity": "uncommon"
+    },
+    {
+      "name": "Mangrove Golden Whistler",
+      "rarity": "rare"
+    },
+    {
       "name": "Mangrove Honeyeater",
       "rarity": "uncommon"
+    },
+    {
+      "name": "Mangrove Robin",
+      "rarity": "uncommon"
+    },
+    {
+      "name": "Manx Shearwater",
+      "rarity": "super_rare"
     },
     {
       "name": "Marbled Frogmouth",
@@ -1481,20 +2125,44 @@
       "rarity": "very_common"
     },
     {
-    "name": "Matsudaira's Storm-Petrel",
-    "rarity": "super_rare"
+      "name": "Masked Woodswallow",
+      "rarity": "common"
+    },
+    {
+      "name": "Matsudaira's Storm-Petrel",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Metallic Starling",
+      "rarity": "common"
+    },
+    {
+      "name": "Middendorff's Grasshopper Warbler",
+      "rarity": "super_rare"
     },
     {
       "name": "Mistletoebird",
       "rarity": "common"
     },
     {
+      "name": "Morepork",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Mossy-nest Swiftlet",
       "rarity": "common"
     },
     {
-    "name": "Mugimaki Flycatcher",
-    "rarity": "super_rare"
+      "name": "Mottled Petrel",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Mountain Thornbill",
+      "rarity": "rare"
+    },
+    {
+      "name": "Mugimaki Flycatcher",
+      "rarity": "super_rare"
     },
     {
       "name": "Mulga Parrot",
@@ -1517,12 +2185,20 @@
       "rarity": "common"
     },
     {
+      "name": "Narcissus Flycatcher",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Naretha Bluebonnet",
       "rarity": "uncommon"
     },
     {
       "name": "Nazca Booby",
       "rarity": "rare"
+    },
+    {
+      "name": "New Caledonian Storm Petrel",
+      "rarity": "super_rare"
     },
     {
       "name": "New Holland Honeyeater",
@@ -1537,8 +2213,16 @@
       "rarity": "common"
     },
     {
-    "name": "Newell's Shearwater",
-    "rarity": "super_rare"
+      "name": "New Zealand Storm Petrel",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Newell's Shearwater",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Nicobar Pigeon",
+      "rarity": "super_rare"
     },
     {
       "name": "Night Parrot",
@@ -1561,7 +2245,27 @@
       "rarity": "super_rare"
     },
     {
+      "name": "Nordmann's Greenshank",
+      "rarity": "rare"
+    },
+    {
+      "name": "Norfolk Gerygone",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Norfolk Ground Dove",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Norfolk Island Parakeet",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Norfolk Robin",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Northern Boobook",
       "rarity": "super_rare"
     },
     {
@@ -1577,16 +2281,44 @@
       "rarity": "rare"
     },
     {
+      "name": "Northern Rockhopper Penguin",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Northern Rosella",
       "rarity": "common"
+    },
+    {
+      "name": "Northern Royal Albatross",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Northern Scrub Robin",
+      "rarity": "rare"
     },
     {
       "name": "Northern Shoveler",
       "rarity": "common"
     },
     {
-    "name": "Northern Wheatear",
-    "rarity": "super_rare"
+      "name": "Northern Shriketit",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Northern Wheatear",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Nullarbor Quail-thrush",
+      "rarity": "rare"
+    },
+    {
+      "name": "Olive Whistler",
+      "rarity": "uncommon"
+    },
+    {
+      "name": "Olive-backed Oriole",
+      "rarity": "common"
     },
     {
       "name": "Opalton Grasswren",
@@ -1609,12 +2341,16 @@
       "rarity": "common"
     },
     {
+      "name": "Orange-fronted Fruit Dove",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Oriental Cuckoo",
       "rarity": "rare"
     },
     {
-      "name": "Oriental Darter",
-      "rarity": "uncommon"
+      "name": "Dollarbird",
+      "rarity": "common"
     },
     {
       "name": "Oriental Honey-buzzard",
@@ -1629,12 +2365,16 @@
       "rarity": "rare"
     },
     {
-      "name": "Oriental Turtle-Dove",
-      "rarity": "common"
+      "name": "Oriental Reed Warbler",
+      "rarity": "super_rare"
     },
     {
-    "name": "Oriental Reed Warbler",
-    "rarity": "super_rare"
+      "name": "Oriental Scops Owl",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Oriental Turtle-Dove",
+      "rarity": "common"
     },
     {
       "name": "Ornate Sunbird",
@@ -1665,10 +2405,6 @@
       "rarity": "common"
     },
     {
-      "name": "Pacific Heron",
-      "rarity": "common"
-    },
-    {
       "name": "Pacific Imperial-Pigeon",
       "rarity": "common"
     },
@@ -1679,10 +2415,6 @@
     {
       "name": "Pacific Reef-Heron",
       "rarity": "uncommon"
-    },
-    {
-      "name": "Pacific Swift",
-      "rarity": "common"
     },
     {
       "name": "Painted Buttonquail",
@@ -1709,8 +2441,12 @@
       "rarity": "uncommon"
     },
     {
-    "name": "Pallas's Grasshopper Warbler",
-    "rarity": "super_rare"
+      "name": "Pale-yellow Robin",
+      "rarity": "common"
+    },
+    {
+      "name": "Pallas's Grasshopper Warbler",
+      "rarity": "super_rare"
     },
     {
       "name": "Pallid Cuckoo",
@@ -1733,8 +2469,16 @@
       "rarity": "common"
     },
     {
+      "name": "Papuan Sittella",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Papuan Spine-tailed Swift",
       "rarity": "rare"
+    },
+    {
+      "name": "Paradise Riflebird",
+      "rarity": "uncommon"
     },
     {
       "name": "Paradise Shelduck",
@@ -1761,12 +2505,20 @@
       "rarity": "rare"
     },
     {
-    "name": "Persian Shearwater",
-    "rarity": "super_rare"
+      "name": "Peregrine Falcon",
+      "rarity": "common"
     },
     {
       "name": "Pheasant Coucal",
       "rarity": "common"
+    },
+    {
+      "name": "Pheasant-tailed Jacana",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Phoenix Petrel",
+      "rarity": "super_rare"
     },
     {
       "name": "Pictorella Munia",
@@ -1805,6 +2557,10 @@
       "rarity": "common"
     },
     {
+      "name": "Pilotbird",
+      "rarity": "uncommon"
+    },
+    {
       "name": "Pin-tailed Snipe",
       "rarity": "rare"
     },
@@ -1813,12 +2569,16 @@
       "rarity": "common"
     },
     {
+      "name": "Pink Robin",
+      "rarity": "common"
+    },
+    {
       "name": "Pink-eared Duck",
       "rarity": "common"
     },
     {
-    "name": "Pink-footed Shearwater",
-    "rarity": "super_rare"
+      "name": "Pink-footed Shearwater",
+      "rarity": "super_rare"
     },
     {
       "name": "Plains-wanderer",
@@ -1833,12 +2593,20 @@
       "rarity": "uncommon"
     },
     {
-    "name": "Plumed Whistling-Duck",
-    "rarity": "common"
+      "name": "Plumed Whistling-Duck",
+      "rarity": "common"
+    },
+    {
+      "name": "Polynesian Storm Petrel",
+      "rarity": "super_rare"
     },
     {
       "name": "Pomarine Jaeger",
       "rarity": "rare"
+    },
+    {
+      "name": "Powerful Owl",
+      "rarity": "common"
     },
     {
       "name": "Princess Parrot",
@@ -1869,8 +2637,16 @@
       "rarity": "uncommon"
     },
     {
+      "name": "Pycroft's Petrel",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Radjah Shelduck",
       "rarity": "uncommon"
+    },
+    {
+      "name": "Rainbow Bee-eater",
+      "rarity": "very_common"
     },
     {
       "name": "Rainbow Lorikeet",
@@ -1889,8 +2665,16 @@
       "rarity": "super_rare"
     },
     {
+      "name": "Red Junglefowl",
+      "rarity": "uncommon"
+    },
+    {
       "name": "Red Knot",
       "rarity": "rare"
+    },
+    {
+      "name": "Red Phalarope",
+      "rarity": "super_rare"
     },
     {
       "name": "Red Wattlebird",
@@ -1905,12 +2689,20 @@
       "rarity": "common"
     },
     {
+      "name": "Red-backed Kingfisher",
+      "rarity": "common"
+    },
+    {
       "name": "Red-billed Tropicbird",
       "rarity": "rare"
     },
     {
       "name": "Red-browed Firetail",
       "rarity": "common"
+    },
+    {
+      "name": "Red-browed Pardalote",
+      "rarity": "uncommon"
     },
     {
       "name": "Red-browed Treecreeper",
@@ -1926,6 +2718,10 @@
     },
     {
       "name": "Red-capped Plover",
+      "rarity": "common"
+    },
+    {
+      "name": "Red-capped Robin",
       "rarity": "common"
     },
     {
@@ -1961,6 +2757,14 @@
       "rarity": "uncommon"
     },
     {
+      "name": "Red-legged Crake",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Red-lored Whistler",
+      "rarity": "rare"
+    },
+    {
       "name": "Red-necked Avocet",
       "rarity": "common"
     },
@@ -1993,12 +2797,12 @@
       "rarity": "rare"
     },
     {
-    "name": "Red-vented Bulbul",
-    "rarity": "rare"
+      "name": "Red-vented Bulbul",
+      "rarity": "rare"
     },
     {
-    "name": "Red-whiskered Bulbul",
-    "rarity": "rare"
+      "name": "Red-whiskered Bulbul",
+      "rarity": "rare"
     },
     {
       "name": "Red-winged Fairywren",
@@ -2007,6 +2811,14 @@
     {
       "name": "Red-winged Parrot",
       "rarity": "common"
+    },
+    {
+      "name": "Redpoll",
+      "rarity": "rare"
+    },
+    {
+      "name": "Redthroat",
+      "rarity": "uncommon"
     },
     {
       "name": "Regent Bowerbird",
@@ -2037,8 +2849,28 @@
       "rarity": "very_common"
     },
     {
+      "name": "Rockwarbler",
+      "rarity": "uncommon"
+    },
+    {
+      "name": "Rose Robin",
+      "rarity": "common"
+    },
+    {
       "name": "Rose-crowned Fruit-Dove",
       "rarity": "rare"
+    },
+    {
+      "name": "Roseate Tern",
+      "rarity": "uncommon"
+    },
+    {
+      "name": "Rosy Starling",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Royal Penguin",
+      "rarity": "uncommon"
     },
     {
       "name": "Royal Spoonbill",
@@ -2049,6 +2881,10 @@
       "rarity": "common"
     },
     {
+      "name": "Ruddy-breasted Crake",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Ruff",
       "rarity": "rare"
     },
@@ -2057,12 +2893,16 @@
       "rarity": "uncommon"
     },
     {
+      "name": "Rufous Fieldwren",
+      "rarity": "uncommon"
+    },
+    {
       "name": "Rufous Grasswren",
       "rarity": "super_rare"
     },
     {
-      "name": "Rufous Night Heron",
-      "rarity": "common"
+      "name": "Rufous Owl",
+      "rarity": "uncommon"
     },
     {
       "name": "Rufous Scrub-bird",
@@ -2081,6 +2921,10 @@
       "rarity": "common"
     },
     {
+      "name": "Rufous Whistler",
+      "rarity": "very_common"
+    },
+    {
       "name": "Rufous-banded Honeyeater",
       "rarity": "uncommon"
     },
@@ -2093,8 +2937,24 @@
       "rarity": "uncommon"
     },
     {
+      "name": "Russet-tailed Thrush",
+      "rarity": "uncommon"
+    },
+    {
+      "name": "Sabine's Gull",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Sacred Kingfisher",
+      "rarity": "very_common"
+    },
+    {
       "name": "Sahul Brush Cuckoo",
       "rarity": "common"
+    },
+    {
+      "name": "Sahul Cicadabird",
+      "rarity": "uncommon"
     },
     {
       "name": "Sahul Sunbird",
@@ -2105,8 +2965,16 @@
       "rarity": "rare"
     },
     {
+      "name": "Salvin's Prion",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Sanderling",
       "rarity": "common"
+    },
+    {
+      "name": "Sandhill Grasswren",
+      "rarity": "rare"
     },
     {
       "name": "Sandstone Shrikethrush",
@@ -2125,6 +2993,10 @@
       "rarity": "uncommon"
     },
     {
+      "name": "Saunders's Tern",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Savanna Nightjar",
       "rarity": "common"
     },
@@ -2141,8 +3013,8 @@
       "rarity": "common"
     },
     {
-      "name": "Scarlet Myzomela",
-      "rarity": "common"
+      "name": "Scarlet Robin",
+      "rarity": "very_common"
     },
     {
       "name": "Scarlet-chested Parrot",
@@ -2153,8 +3025,12 @@
       "rarity": "super_rare"
     },
     {
-    "name": "Semipalmated Plover",
-    "rarity": "super_rare"
+      "name": "Scrubtit",
+      "rarity": "uncommon"
+    },
+    {
+      "name": "Semipalmated Plover",
+      "rarity": "super_rare"
     },
     {
       "name": "Sharp-tailed Sandpiper",
@@ -2169,32 +3045,40 @@
       "rarity": "uncommon"
     },
     {
-    "name": "Short-billed Dowitcher",
-    "rarity": "super_rare"
+      "name": "Short-billed Dowitcher",
+      "rarity": "super_rare"
     },
     {
       "name": "Short-tailed Grasswren",
       "rarity": "uncommon"
     },
     {
+      "name": "Short-tailed Shearwater",
+      "rarity": "common"
+    },
+    {
       "name": "Shy Albatross",
       "rarity": "rare"
     },
     {
-    "name": "Siberian Blue Robin",
-    "rarity": "super_rare"
+      "name": "Shy Heathwren",
+      "rarity": "uncommon"
     },
     {
-    "name": "Siberian Rubythroat",
-    "rarity": "super_rare"
+      "name": "Siberian Blue Robin",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Siberian Rubythroat",
+      "rarity": "super_rare"
     },
     {
       "name": "Siberian Sand Plover",
       "rarity": "super_rare"
     },
     {
-    "name": "Siberian Thrush",
-    "rarity": "super_rare"
+      "name": "Siberian Thrush",
+      "rarity": "super_rare"
     },
     {
       "name": "Silver Gull",
@@ -2213,32 +3097,84 @@
       "rarity": "very_common"
     },
     {
+      "name": "Singing Bush Lark",
+      "rarity": "uncommon"
+    },
+    {
       "name": "Singing Honeyeater",
       "rarity": "common"
     },
     {
-    "name": "Slaty-backed Gull",
-    "rarity": "super_rare"
+      "name": "Singing Starling",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Slaty-backed Gull",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Slaty-backed Thornbill",
+      "rarity": "rare"
+    },
+    {
+      "name": "Slaty-breasted Rail",
+      "rarity": "super_rare"
     },
     {
       "name": "Slender-billed Prion",
       "rarity": "rare"
     },
     {
+      "name": "Slender-billed Thornbill",
+      "rarity": "uncommon"
+    },
+    {
       "name": "Slender-billed White-eye",
       "rarity": "rare"
+    },
+    {
+      "name": "Snares Penguin",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Snow Petrel",
+      "rarity": "super_rare"
     },
     {
       "name": "Soft-plumaged Petrel",
       "rarity": "rare"
     },
     {
-    "name": "Song Thrush",
-    "rarity": "rare"
+      "name": "Song Thrush",
+      "rarity": "rare"
+    },
+    {
+      "name": "Sooty Albatross",
+      "rarity": "super_rare"
     },
     {
       "name": "Sooty Oystercatcher",
       "rarity": "uncommon"
+    },
+    {
+      "name": "Sooty Shearwater",
+      "rarity": "rare"
+    },
+    {
+      "name": "Sooty Tern",
+      "rarity": "uncommon"
+    },
+    {
+      "name": "South Georgia Diving Petrel",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "South Island Oystercatcher",
+      "rarity": "rare"
+    },
+    {
+      "name": "South Polar Skua",
+      "rarity": "super_rare"
     },
     {
       "name": "Southern Cassowary",
@@ -2249,6 +3185,10 @@
       "rarity": "common"
     },
     {
+      "name": "Southern Fulmar",
+      "rarity": "rare"
+    },
+    {
       "name": "Southern Giant Petrel",
       "rarity": "rare"
     },
@@ -2257,7 +3197,19 @@
       "rarity": "super_rare"
     },
     {
+      "name": "Southern Scrub Robin",
+      "rarity": "uncommon"
+    },
+    {
+      "name": "Southern Whiteface",
+      "rarity": "common"
+    },
+    {
       "name": "Spangled Drongo",
+      "rarity": "common"
+    },
+    {
+      "name": "Speckled Warbler",
       "rarity": "common"
     },
     {
@@ -2305,6 +3257,22 @@
       "rarity": "common"
     },
     {
+      "name": "Spotted Pardalote",
+      "rarity": "very_common"
+    },
+    {
+      "name": "Spotted Quail-thrush",
+      "rarity": "uncommon"
+    },
+    {
+      "name": "Spotted Redshank",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Spotted Scrubwren",
+      "rarity": "common"
+    },
+    {
       "name": "Spotted Shag",
       "rarity": "rare"
     },
@@ -2325,16 +3293,28 @@
       "rarity": "uncommon"
     },
     {
+      "name": "Stejneger's Petrel",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Stephan's Dove",
       "rarity": "common"
     },
     {
-    "name": "Stilt Sandpiper",
-    "rarity": "super_rare"
+      "name": "Stilt Sandpiper",
+      "rarity": "super_rare"
     },
     {
       "name": "Straw-necked Ibis",
       "rarity": "common"
+    },
+    {
+      "name": "Streaked Shearwater",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Striated Fieldwren",
+      "rarity": "uncommon"
     },
     {
       "name": "Striated Grasswren",
@@ -2342,6 +3322,14 @@
     },
     {
       "name": "Striated Heron",
+      "rarity": "common"
+    },
+    {
+      "name": "Striated Pardalote",
+      "rarity": "very_common"
+    },
+    {
+      "name": "Striated Thornbill",
       "rarity": "common"
     },
     {
@@ -2357,8 +3345,8 @@
       "rarity": "common"
     },
     {
-    "name": "Subantarctic Shearwater",
-    "rarity": "rare"
+      "name": "Subantarctic Shearwater",
+      "rarity": "rare"
     },
     {
       "name": "Sulphur-crested Cockatoo",
@@ -2381,6 +3369,10 @@
       "rarity": "common"
     },
     {
+      "name": "Supertramp Fantail",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Swamp Harrier",
       "rarity": "common"
     },
@@ -2393,12 +3385,32 @@
       "rarity": "rare"
     },
     {
-    "name": "Swinhoe's Storm-Petrel",
-    "rarity": "super_rare"
+      "name": "Swinhoe's Storm-Petrel",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Tahiti Petrel",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Tasman Sea Island Thrush",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Tasmanian Boobook",
+      "rarity": "uncommon"
     },
     {
       "name": "Tasmanian Nativehen",
       "rarity": "common"
+    },
+    {
+      "name": "Tasmanian Scrubwren",
+      "rarity": "uncommon"
+    },
+    {
+      "name": "Tasmanian Thornbill",
+      "rarity": "uncommon"
     },
     {
       "name": "Tawny Frogmouth",
@@ -2417,6 +3429,10 @@
       "rarity": "uncommon"
     },
     {
+      "name": "Temminck's Stint",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Terek Sandpiper",
       "rarity": "rare"
     },
@@ -2425,8 +3441,12 @@
       "rarity": "super_rare"
     },
     {
-    "name": "Tiger Shrike",
-    "rarity": "super_rare"
+      "name": "Tibetan Sand Plover",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Tiger Shrike",
+      "rarity": "super_rare"
     },
     {
       "name": "Tooth-billed Bowerbird",
@@ -2445,6 +3465,10 @@
       "rarity": "common"
     },
     {
+      "name": "Torresian Kingfisher",
+      "rarity": "common"
+    },
+    {
       "name": "Tree Martin",
       "rarity": "common"
     },
@@ -2453,8 +3477,28 @@
       "rarity": "rare"
     },
     {
-    "name": "Tristram's Storm-Petrel",
-    "rarity": "super_rare"
+      "name": "Trindade Petrel",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Tristan Albatross",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Tristram's Storm-Petrel",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Tropical Scrubwren",
+      "rarity": "rare"
+    },
+    {
+      "name": "Tropical Shearwater",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Trumpet Manucode",
+      "rarity": "rare"
     },
     {
       "name": "Tufted Duck",
@@ -2469,6 +3513,14 @@
       "rarity": "common"
     },
     {
+      "name": "Upland Sandpiper",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Vanuatu Petrel",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Varied Honeyeater",
       "rarity": "uncommon"
     },
@@ -2477,7 +3529,19 @@
       "rarity": "common"
     },
     {
+      "name": "Varied Sittella",
+      "rarity": "common"
+    },
+    {
+      "name": "Varied Triller",
+      "rarity": "common"
+    },
+    {
       "name": "Variegated Fairywren",
+      "rarity": "common"
+    },
+    {
+      "name": "Victoria's Riflebird",
       "rarity": "common"
     },
     {
@@ -2493,8 +3557,20 @@
       "rarity": "common"
     },
     {
+      "name": "Watercock",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Wedge-tailed Eagle",
       "rarity": "very_common"
+    },
+    {
+      "name": "Wedge-tailed Shearwater",
+      "rarity": "uncommon"
+    },
+    {
+      "name": "Weebill",
+      "rarity": "common"
     },
     {
       "name": "Weka",
@@ -2517,24 +3593,56 @@
       "rarity": "common"
     },
     {
+      "name": "Western Fieldwren",
+      "rarity": "rare"
+    },
+    {
+      "name": "Western Gerygone",
+      "rarity": "uncommon"
+    },
+    {
       "name": "Western Grasswren",
       "rarity": "common"
+    },
+    {
+      "name": "Western Quail-thrush",
+      "rarity": "rare"
     },
     {
       "name": "Western Reef-Heron",
       "rarity": "uncommon"
     },
     {
+      "name": "Western Rockhopper Penguin",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Western Rosella",
       "rarity": "common"
+    },
+    {
+      "name": "Western Shriketit",
+      "rarity": "rare"
     },
     {
       "name": "Western Spinebill",
       "rarity": "common"
     },
     {
+      "name": "Western Thornbill",
+      "rarity": "uncommon"
+    },
+    {
       "name": "Western Wattlebird",
       "rarity": "common"
+    },
+    {
+      "name": "Western Whipbird",
+      "rarity": "uncommon"
+    },
+    {
+      "name": "Western Whistler",
+      "rarity": "super_rare"
     },
     {
       "name": "Western Yellow Robin",
@@ -2546,6 +3654,10 @@
     },
     {
       "name": "Whimbrel",
+      "rarity": "common"
+    },
+    {
+      "name": "Whiskered Tern",
       "rarity": "common"
     },
     {
@@ -2561,19 +3673,55 @@
       "rarity": "uncommon"
     },
     {
+      "name": "White-bellied Cuckooshrike",
+      "rarity": "common"
+    },
+    {
       "name": "White-bellied Sea Eagle",
       "rarity": "common"
     },
     {
-    "name": "White-bellied Storm-Petrel",
-    "rarity": "super_rare"
+      "name": "White-bellied Storm-Petrel",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "White-breasted Robin",
+      "rarity": "common"
+    },
+    {
+      "name": "White-breasted Waterhen",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "White-breasted Whistler",
+      "rarity": "rare"
+    },
+    {
+      "name": "White-breasted Woodswallow",
+      "rarity": "common"
+    },
+    {
+      "name": "White-browed Babbler",
+      "rarity": "common"
     },
     {
       "name": "White-browed Crake",
       "rarity": "uncommon"
     },
     {
+      "name": "White-browed Robin",
+      "rarity": "uncommon"
+    },
+    {
+      "name": "White-browed Scrubwren",
+      "rarity": "very_common"
+    },
+    {
       "name": "White-browed Treecreeper",
+      "rarity": "common"
+    },
+    {
+      "name": "White-browed Woodswallow",
       "rarity": "common"
     },
     {
@@ -2593,12 +3741,20 @@
       "rarity": "common"
     },
     {
+      "name": "White-eared Monarch",
+      "rarity": "uncommon"
+    },
+    {
       "name": "White-faced Heron",
       "rarity": "very_common"
     },
     {
-    "name": "White-faced Storm-Petrel",
-    "rarity": "super_rare"
+      "name": "White-faced Robin",
+      "rarity": "rare"
+    },
+    {
+      "name": "White-faced Storm-Petrel",
+      "rarity": "super_rare"
     },
     {
       "name": "White-fronted Chat",
@@ -2609,8 +3765,16 @@
       "rarity": "uncommon"
     },
     {
+      "name": "White-fronted Tern",
+      "rarity": "uncommon"
+    },
+    {
       "name": "White-gaped Honeyeater",
       "rarity": "common"
+    },
+    {
+      "name": "White-headed Munia",
+      "rarity": "super_rare"
     },
     {
       "name": "White-headed Petrel",
@@ -2633,6 +3797,10 @@
       "rarity": "common"
     },
     {
+      "name": "White-necked Petrel",
+      "rarity": "super_rare"
+    },
+    {
       "name": "White-nest Swiftlet",
       "rarity": "common"
     },
@@ -2645,8 +3813,8 @@
       "rarity": "common"
     },
     {
-    "name": "White-rumped Sandpiper",
-    "rarity": "super_rare"
+      "name": "White-rumped Sandpiper",
+      "rarity": "super_rare"
     },
     {
       "name": "White-streaked Honeyeater",
@@ -2655,6 +3823,10 @@
     {
       "name": "White-tailed Tropicbird",
       "rarity": "rare"
+    },
+    {
+      "name": "White-throated Gerygone",
+      "rarity": "common"
     },
     {
       "name": "White-throated Grasswren",
@@ -2685,16 +3857,32 @@
       "rarity": "common"
     },
     {
+      "name": "White-winged Tern",
+      "rarity": "uncommon"
+    },
+    {
+      "name": "White-winged Triller",
+      "rarity": "common"
+    },
+    {
+      "name": "Wild Turkey",
+      "rarity": "uncommon"
+    },
+    {
       "name": "Willie Wagtail",
       "rarity": "very_common"
     },
     {
-    "name": "Wild Turkey",
-    "rarity": "uncommon"
+      "name": "Willow Warbler",
+      "rarity": "super_rare"
     },
     {
-    "name": "Wilson's Phalarope",
-    "rarity": "super_rare"
+      "name": "Wilson's Phalarope",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Wilson's Storm Petrel",
+      "rarity": "rare"
     },
     {
       "name": "Wompoo Fruit-Dove",
@@ -2725,16 +3913,40 @@
       "rarity": "common"
     },
     {
+      "name": "Yellow Thornbill",
+      "rarity": "common"
+    },
+    {
       "name": "Yellow Wattlebird",
       "rarity": "common"
+    },
+    {
+      "name": "Yellow-billed Kingfisher",
+      "rarity": "rare"
     },
     {
       "name": "Yellow-billed Spoonbill",
       "rarity": "common"
     },
     {
+      "name": "Yellow-breasted Boatbill",
+      "rarity": "uncommon"
+    },
+    {
+      "name": "Yellow-breasted Bunting",
+      "rarity": "super_rare"
+    },
+    {
+      "name": "Yellow-browed Warbler",
+      "rarity": "super_rare"
+    },
+    {
       "name": "Yellow-faced Honeyeater",
       "rarity": "very_common"
+    },
+    {
+      "name": "Yellow-legged Flyrobin",
+      "rarity": "rare"
     },
     {
       "name": "Yellow-plumed Honeyeater",
@@ -2742,6 +3954,10 @@
     },
     {
       "name": "Yellow-rumped Munia",
+      "rarity": "common"
+    },
+    {
+      "name": "Yellow-rumped Thornbill",
       "rarity": "common"
     },
     {
@@ -2761,12 +3977,20 @@
       "rarity": "common"
     },
     {
+      "name": "Yellow-throated Scrubwren",
+      "rarity": "common"
+    },
+    {
       "name": "Yellow-tinted Honeyeater",
       "rarity": "uncommon"
     },
     {
       "name": "Yellow-tufted Honeyeater",
       "rarity": "uncommon"
+    },
+    {
+      "name": "Yellowhammer",
+      "rarity": "super_rare"
     },
     {
       "name": "Zebra Finch",
