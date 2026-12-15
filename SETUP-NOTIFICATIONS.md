@@ -10,6 +10,11 @@ There are **two kinds of alerts**:
 - **Someone rated your birb** — the uploader gets pinged with the score they
   were given, e.g. *"Someone rated your Galah! They gave it 8/10 · average now
   7.5/10"*. Tapping it opens the app straight to that post.
+- **Crown stolen** — when someone's new post or bounty win takes the Golden
+  Binoculars, the Albatross Crown or the Bounty Belt off you, you get
+  *"Sam took the Golden Binoculars off you. Get it back!"*. Tapping it opens
+  the trophy cabinet. (Deploying copies `species-au.json` into `functions/`
+  first, so the server knows each bird's rarity.)
 
 …delivered through **two layers**:
 

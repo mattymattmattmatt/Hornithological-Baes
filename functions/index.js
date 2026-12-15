@@ -9,6 +9,9 @@
  *    bounty birb.
  *  - notifyBountyClaim: when someone is first to add a bounty photo, tell
  *    everyone else.
+ *  - crownStolenByPost / crownStolenByBounty: when a new post or bounty claim
+ *    takes a crown (Golden Binoculars, Albatross Crown, Bounty Belt) off
+ *    someone, tell the person who lost it.
  *
  * Dead tokens are pruned automatically.
  *
@@ -279,4 +282,85 @@ exports.notifyBountyClaim = onDocumentCreated("bountyEntries/{entryId}", async (
     webpush: { headers: { Urgency: "normal", TTL: "86400" } }
   });
   console.log(`Bounty ${week} claimed by ${who}. Delivered ${sent}/${total}, pruned ${pruned}.`);
+});
+
+// ---------- Crown steals ----------
+const toMs = (ts) => (ts && typeof ts.toMillis === "function" ? ts.toMillis() : Date.now());
+
+async function loadCrownData(db) {
+  const [postsSnap, entriesSnap] = await Promise.all([
+    db.collection("birdPhotos").select("uploadedBy", "birdName", "createdAt", "ownerDeviceId", "ownerUid").get(),
+    db.collection("bountyEntries").select("week", "uploadedBy", "createdAt").get()
+  ]);
+  const posts = postsSnap.docs.map((d) => ({
+    id: d.id, t: toMs(d.get("createdAt")),
+    uploadedBy: (d.get("uploadedBy") || "").toString(), birdName: (d.get("birdName") || "").toString(),
+    ownerDeviceId: d.get("ownerDeviceId") || "", ownerUid: d.get("ownerUid") || ""
+  }));
+  const entries = entriesSnap.docs.map((d) => ({
+    id: d.id, t: toMs(d.get("createdAt")),
+    week: (d.get("week") || "").toString(), uploadedBy: (d.get("uploadedBy") || "").toString()
+  }));
+  return { posts, entries };
+}
+
+// Tell each person who just lost a crown. `thief` is who caused it; only their
+// steals count (a crown moving for any other reason isn't news).
+async function notifyStolen(db, steals, posts, thief) {
+  const lowered = (s) => (s || "").toString().trim().toLowerCase();
+  steals = steals.filter((c) => lowered(c.to) === lowered(thief));
+  if (!steals.length) return;
+  const tokensSnap = await db.collection("fcmTokens").get();
+  for (const loser of new Set(steals.map((c) => lowered(c.from)))) {
+    const lost = steals.filter((c) => lowered(c.from) === loser);
+    // The loser's phones: any with their name set, plus the ones they've posted from.
+    const theirs = posts.filter((p) => lowered(p.uploadedBy) === loser);
+    const devices = new Set(theirs.map((p) => p.ownerDeviceId).filter(Boolean));
+    const uids = new Set(theirs.map((p) => p.ownerUid).filter(Boolean));
+    const key = nameKey(lost[0].from);
+    const refByToken = collectTokens([tokensSnap], (d) =>
+      !(d.get("uploaderKey") === key || devices.has(d.get("deviceId")) || uids.has(d.get("uid"))));
+    // Never ping the thief's own phone, even if it was once used by the loser.
+    tokensSnap.forEach((d) => { if (d.get("uploaderKey") === nameKey(thief)) refByToken.delete(d.get("token") || d.id); });
+    if (!refByToken.size) continue;
+    const who = lost[0].to;
+    const names = lost.map((c) => c.name);
+    const what = names.length === 1 ? `the ${names[0]}` : `the ${names.slice(0, -1).join(", ")} and the ${names[names.length - 1]}`;
+    const { sent, total, pruned } = await sendToTokens(refByToken, {
+      data: {
+        title: "👑 Crown stolen!",
+        body: `${who} took ${what} off you. Get it back!`,
+        tag: `crown-${lost.map((c) => c.id).join("-")}-${lowered(who).replace(/[^a-z0-9]+/g, "-")}`,
+        url: "./?open=trophies",
+        open: "trophies",
+        icon: `badges/${lost[0].id}.png`
+      },
+      webpush: { headers: { Urgency: "high", TTL: "86400" } }
+    });
+    console.log(`${who} took ${names.join(", ")} off ${lost[0].from}. Delivered ${sent}/${total}, pruned ${pruned}.`);
+  }
+}
+
+exports.crownStolenByPost = onDocumentCreated("birdPhotos/{photoId}", async (event) => {
+  const photo = (event.data && event.data.data()) || {};
+  const thief = (photo.uploadedBy || "").toString().trim();
+  if (!thief) return;
+  const db = getFirestore();
+  const { posts, entries } = await loadCrownData(db);
+  const now = Date.now();
+  const before = flock.crownHolders(posts.filter((p) => p.id !== event.params.photoId), entries, now);
+  const after = flock.crownHolders(posts, entries, now);
+  await notifyStolen(db, flock.stolenCrowns(before, after), posts, thief);
+});
+
+exports.crownStolenByBounty = onDocumentCreated("bountyEntries/{entryId}", async (event) => {
+  const entry = (event.data && event.data.data()) || {};
+  const thief = (entry.uploadedBy || "").toString().trim();
+  if (!thief) return;
+  const db = getFirestore();
+  const { posts, entries } = await loadCrownData(db);
+  const now = Date.now();
+  const before = flock.crownHolders(posts, entries.filter((e) => e.id !== event.params.entryId), now);
+  const after = flock.crownHolders(posts, entries, now);
+  await notifyStolen(db, flock.stolenCrowns(before, after), posts, thief);
 });
