@@ -15,7 +15,7 @@ for d in "$work"/*/; do
   if [ ! -f "$repo/badges/$id.png" ] || [ "$repo/badges/$id.glb" -nt "$repo/badges/$id.png" ]; then
     node "$here/render.mjs" "$repo/badges/$id.glb" "$d/front.png" "0deg 90deg auto" 512
     # The pin is shown at 20-64 px: 256 px is plenty, even on sharp screens.
-    python3 -c "from PIL import Image; im=Image.open('$d/front.png'); im=im.crop(im.getbbox()); s=max(im.size); c=Image.new('RGBA',(s,s)); c.paste(im,((s-im.width)//2,(s-im.height)//2)); c.resize((256,256),Image.LANCZOS).save('$repo/badges/$id.png',optimize=True)"
+    python3 -c "from PIL import Image; im=Image.open('$d/front.png'); im=im.crop(im.getchannel('A').point(lambda a: 255 if a > 24 else 0).getbbox()); s=max(im.size); c=Image.new('RGBA',(s,s)); c.paste(im,((s-im.width)//2,(s-im.height)//2)); c.resize((256,256),Image.LANCZOS).save('$repo/badges/$id.png',optimize=True)"
   fi
   echo "$id done"
 done

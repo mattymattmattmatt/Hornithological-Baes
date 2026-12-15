@@ -60,7 +60,10 @@ def main():
         if only and b["id"] not in only: continue
         d = os.path.join(WORK, b["id"]); os.makedirs(d, exist_ok=True)
         state_path = os.path.join(d, "state.json")
-        state = {} if a.redo or not os.path.exists(state_path) else json.load(open(state_path))
+        if a.redo:
+            for f in ("state.json", "hero.png", "raw.glb"):
+                if os.path.exists(os.path.join(d, f)): os.remove(os.path.join(d, f))
+        state = json.load(open(state_path)) if os.path.exists(state_path) else {}
         save = lambda: json.dump(state, open(state_path, "w"), indent=1)
         try:
             if "image_task" not in state:

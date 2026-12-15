@@ -13,7 +13,7 @@ const srv = http.createServer((req, res) => {
   res.end(`<!doctype html><html><body style="margin:0;background:transparent">
 <script type="module" src="/mv.js"></script>
 <model-viewer id="m" src="/m.glb" camera-orbit="${orbit}" field-of-view="20deg" environment-image="neutral" exposure="1.1" shadow-intensity="0" interaction-prompt="none"
- style="width:${size}px;height:${size}px;background:transparent;--poster-color:transparent"></model-viewer></body></html>`);
+ style="width:${size}px;height:${size}px;background:transparent;--poster-color:transparent"><div slot="progress-bar"></div></model-viewer></body></html>`);
 }).listen(0);
 const port = srv.address().port;
 const b = await chromium.launch({ args: ["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"] });

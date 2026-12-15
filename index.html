@@ -564,8 +564,8 @@
     .trophy-tile:hover img{transform:scale(1.06) rotate(-3deg)}
     .trophy-tile .t-name{font-size:.72rem;font-weight:600;line-height:1.15}
     .trophy-tile .t-sub{font-size:.66rem;color:var(--text-muted);line-height:1.15}
-    .trophy-tile.is-locked img{filter:brightness(0) invert(1);opacity:.14}
-    html[data-theme="morning"] .trophy-tile.is-locked img,html[data-theme="day"] .trophy-tile.is-locked img,html[data-theme="afternoon"] .trophy-tile.is-locked img{filter:brightness(0);opacity:.2}
+    .trophy-tile.is-locked img{filter:grayscale(1) brightness(.75);opacity:.35}
+    html[data-theme="morning"] .trophy-tile.is-locked img,html[data-theme="day"] .trophy-tile.is-locked img,html[data-theme="afternoon"] .trophy-tile.is-locked img{filter:grayscale(1);opacity:.4}
     .trophy-tile.is-held{border-color:#f5c542;box-shadow:0 0 0 1px #f5c54255,0 0 16px #f5c54233}
     .trophy-tile.is-shame{border-color:#9ca3af88}
     .badge-reveal{position:fixed;inset:0;z-index:2000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;background:radial-gradient(circle at 50% 40%,rgba(40,32,90,.97),rgba(3,4,14,.99) 70%);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;opacity:0;transition:opacity .45s ease;overflow:hidden;padding:16px}
@@ -1797,7 +1797,7 @@
     { id: "albatross-crown", kind: "crown", name: "The Albatross Crown", how: "Posted the rarest bird most recently. Match or beat its rarity to steal it." },
     { id: "bounty-belt", kind: "crown", name: "Bounty Belt", how: "Won the latest weekly bounty. Held until someone else wins one." },
     { id: "dodo", kind: "shame", name: "The Dodo", how: `No sighting for ${DODO_DAYS} days: gone extinct! Post a bird to come back.` },
-    { id: "wooden-spoon", kind: "shame", name: "Wooden Spoon", how: "Fewest sightings in the flock last month. Yours for the whole month." },
+    { id: "wooden-spoon", kind: "shame", name: "Wooden Spoon", how: "Clear last place for sightings last month. Yours for the whole month." },
     { id: "lazarus", kind: "earned", name: "Lazarus Bird", how: `Came back with a sighting after ${DODO_DAYS}+ days away.` },
     { id: "drought-breaker", kind: "earned", name: "Drought Breaker", how: `First sighting after the whole flock went ${DROUGHT_DAYS} days without one.` },
     { id: "flock-out", kind: "earned", name: "Flock Out", how: "You and a mate posted the same bird on the same day." },
@@ -1916,7 +1916,9 @@
       .map((p) => ({ p, n: p.posts.filter((x) => monthIndexOfDay(x.day) === lastMonth).length }));
     if (counts.length >= 2) {
       const min = Math.min(...counts.map((c) => c.n)), max = Math.max(...counts.map((c) => c.n));
-      if (min < max) counts.filter((c) => c.n === min).forEach((c) => c.p.held.add("wooden-spoon"));
+      const last = counts.filter((c) => c.n === min);
+      // One clear last place only: a tie at the bottom spares everyone.
+      if (min < max && last.length === 1) last[0].p.held.add("wooden-spoon");
     }
 
     for (const [id, p] of Object.entries(crowns)) p.held.add(id);

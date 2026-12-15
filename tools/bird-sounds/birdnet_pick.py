@@ -288,8 +288,10 @@ def main():
 
     report = {}
     if a.check or a.fix:
-        report = check(ear, clips, taxa)
-        json.dump(report, open(a.report, "w"), indent=0)
+        only = {n.strip() for n in a.only.split(",") if n.strip()}
+        # With --only, just check those birds' clips: a full check takes a long time.
+        report = check(ear, {n: c for n, c in clips.items() if n in only} if only else clips, taxa)
+        if not only: json.dump(report, open(a.report, "w"), indent=0)
         flagged = [n for n, r in report.items() if bad(r)]
         print(f"{len(flagged)} of {len(clips)} clips don't clearly have their bird in them.", flush=True)
         if a.check:
