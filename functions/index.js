@@ -20,10 +20,14 @@
  */
 const { onDocumentCreated, onDocumentUpdated } = require("firebase-functions/v2/firestore");
 const { onSchedule } = require("firebase-functions/v2/scheduler");
+const { setGlobalOptions } = require("firebase-functions/v2");
 const { initializeApp } = require("firebase-admin/app");
 const { getFirestore } = require("firebase-admin/firestore");
 const { getMessaging } = require("firebase-admin/messaging");
 const flock = require("./flock");
+
+// Sydney, next to the Firestore database (and where notifyNewBirb has always run).
+setGlobalOptions({ region: "australia-southeast1" });
 
 initializeApp();
 
