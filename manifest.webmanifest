@@ -8,7 +8,11 @@
   "orientation": "portrait",
   "background_color": "#050816",
   "theme_color": "#050816",
-  "categories": ["lifestyle", "social", "photo"],
+  "categories": [
+    "lifestyle",
+    "social",
+    "photo"
+  ],
   "icons": [
     {
       "src": "icons/icon-192.png",
@@ -27,6 +31,53 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
+    }
+  ],
+  "lang": "en-AU",
+  "shortcuts": [
+    {
+      "name": "Weekly bounty",
+      "url": "./?open=bounty",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Daily Birdle",
+      "url": "./?open=birdle",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Birbdex",
+      "url": "./?open=dex",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Trophies",
+      "url": "./?open=trophies",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
     }
   ]
 }
