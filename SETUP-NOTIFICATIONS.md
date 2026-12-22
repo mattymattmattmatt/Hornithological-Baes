@@ -201,9 +201,11 @@ These live in the **The flock** card under "Add a sighting". Nothing to set up.
 - **✨ New to the flock**: the first post of a species gets a tag for a week,
   confetti for the poster, and a special push for everyone else.
 
-> If your Firestore rules only list certain collections (rather than allowing
-> everything), bounty photos and friends' Birdle scores won't save. To fix it,
-> add these next to your other rules:
+> **Needed once for the bounty and shared Birdle scores.** If your Firestore
+> rules only list certain collections (rather than allowing everything), neither
+> will save, and the app says so in the pop-up. To fix it: Firebase console →
+> **Firestore Database** → **Rules**, add these two lines next to the
+> `match /birdPhotos/…` block that's already there, then tap **Publish**:
 >
 > ```
 > match /bountyEntries/{id} { allow read, create, delete: if true; }

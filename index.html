@@ -3,6 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <title>Hornithological Baes</title>
+  <meta name="description" content="A bird photo log for the flock: post your birbs, rate each other's shots out of 10, and chase the weekly bounty." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Hornithological Baes" />
+  <meta property="og:title" content="Hornithological Baes" />
+  <meta property="og:description" content="Post your birbs, rate the flock's shots out of 10, and chase the weekly bounty." />
+  <meta property="og:url" content="https://mattymattmattmatt.github.io/Hornithological-Baes/" />
+  <meta property="og:image" content="https://mattymattmattmatt.github.io/Hornithological-Baes/icons/share-card.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Hornithological Baes logo: a line-up of birds in suits" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <link rel="icon" href="favicon.ico" sizes="any" />
   <!-- PWA: installable app + home-screen icon -->
@@ -14,7 +25,8 @@
   <meta name="apple-mobile-web-app-title" content="Horni Baes" />
   <link rel="apple-touch-icon" href="icons/apple-touch-icon-180.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&display=swap" rel="stylesheet" crossorigin>
   <style>
     :root{
       --bg:#050816;--bg-elevated:#0d1022;--bg-panel:#131735;--bg-post:#1a1f42;--accent:#4f46e5;--accent-soft:rgba(79,70,229,.15);
@@ -26,38 +38,55 @@
       --chirp-surface:rgba(15,23,42,.9);--chirp-input-bg:rgba(15,23,42,.92);--chirp-input-focus-bg:rgba(15,23,42,.98);
       --chirp-placeholder:#64748b;
       --close-hover-bg:rgba(15,23,42,1);
+      /* --accent-ink: accent-coloured text. --accent-solid: a fill that white text is readable on. */
+      --accent-ink:#a5b4fc;--accent-solid:#4f46e5;
+      --btn-bg:rgba(79,70,229,.2);--btn-bg-hover:rgba(79,70,229,.36);--btn-border:rgba(129,140,248,.6);
+      --error-text:#fecaca;--success-text:#bbf7d0;--urgent-text:#f59e0b;
+      color-scheme:dark;
+    }
+    html[data-theme="morning"],html[data-theme="day"],html[data-theme="afternoon"]{
+      --error-text:#b91c1c;--success-text:#166534;--urgent-text:#9a4a00;
+      --shadow-soft:0 12px 32px rgba(71,85,105,.16);
+      color-scheme:light;
     }
 
     /* TIME-BASED THEMES (Adelaide time) */
     html[data-theme="morning"] {
       --bg:#fff0e0;--bg-elevated:#fffaf0;--bg-panel:#fff6ea;--bg-post:#fffdf5;--accent:#ff7e5e;--accent-soft:rgba(255,126,94,.18);
-      --accent-strong:rgba(255,150,100,.35);--text-main:#2c1f14;--text-muted:#6b5e4a;
+      --accent-strong:rgba(255,150,100,.35);--text-main:#2c1f14;--text-muted:#645743;
       --checklist-seen:#1b5e20;--checklist-unseen:#4e342e;
       --chip-bg:#ffd5ab;--chip-text:#4a2d16;--chip-border:rgba(180,120,70,.55);
       --border-subtle:rgba(180,120,70,.25);
       --chirp-surface:#fff4e6;--chirp-input-bg:#fff7ed;--chirp-input-focus-bg:#fffaf3;
-      --chirp-placeholder:#8b6f55;--close-hover-bg:rgba(255,126,94,.16);
+      --chirp-placeholder:#7d624a;--close-hover-bg:rgba(255,126,94,.16);
+      --accent-ink:#b03a1c;--accent-solid:#c2410c;--btn-bg:rgba(255,126,94,.16);--btn-bg-hover:rgba(255,126,94,.3);--btn-border:rgba(214,92,60,.5);
     }
     html[data-theme="day"] {
       --bg:#e0f2ff;--bg-elevated:#f8fbff;--bg-panel:#eef7ff;--bg-post:#fcfeff;--accent:#1e88e5;--accent-soft:rgba(30,136,229,.15);
-      --accent-strong:rgba(66,165,245,.35);--text-main:#1a2a44;--text-muted:#546e7a;
+      --accent-strong:rgba(66,165,245,.35);--text-main:#1a2a44;--text-muted:#475d69;
       --checklist-seen:#0d652d;--checklist-unseen:#37474f;
       --chip-bg:#c9e8ff;--chip-text:#123356;--chip-border:rgba(30,136,229,.45);
       --border-subtle:rgba(100,140,180,.25);
       --chirp-surface:#eaf4ff;--chirp-input-bg:#edf6ff;--chirp-input-focus-bg:#f4f9ff;
-      --chirp-placeholder:#607d97;--close-hover-bg:rgba(30,136,229,.14);
+      --chirp-placeholder:#506a82;--close-hover-bg:rgba(30,136,229,.14);
+      --accent-ink:#1462ab;--accent-solid:#1565c0;--btn-bg:rgba(30,136,229,.12);--btn-bg-hover:rgba(30,136,229,.24);--btn-border:rgba(30,136,229,.45);
     }
     html[data-theme="afternoon"] {
       --bg:#ffe6c7;--bg-elevated:#fff5e0;--bg-panel:#ffeed6;--bg-post:#fff9eb;--accent:#f57c00;--accent-soft:rgba(245,124,0,.18);
-      --accent-strong:rgba(255,160,50,.35);--text-main:#2c1f14;--text-muted:#6b5e4a;
+      --accent-strong:rgba(255,160,50,.35);--text-main:#2c1f14;--text-muted:#645743;
       --checklist-seen:#1b5e20;--checklist-unseen:#4e342e;
       --chip-bg:#ffd09a;--chip-text:#4a2d16;--chip-border:rgba(180,120,70,.55);
       --border-subtle:rgba(180,120,70,.25);
       --chirp-surface:#fff2df;--chirp-input-bg:#fff6e7;--chirp-input-focus-bg:#fff9ef;
-      --chirp-placeholder:#8a6b4a;--close-hover-bg:rgba(245,124,0,.16);
+      --chirp-placeholder:#7a5d3e;--close-hover-bg:rgba(245,124,0,.16);
+      --accent-ink:#9a4a00;--accent-solid:#b45309;--btn-bg:rgba(245,124,0,.14);--btn-bg-hover:rgba(245,124,0,.27);--btn-border:rgba(217,108,0,.5);
     }
 
     *{box-sizing:border-box}
+    button,input,textarea,select{font-family:inherit}
+    :focus-visible{outline:2px solid var(--accent-ink);outline-offset:2px}
+    html.overlay-open{overflow:hidden}
+    html.overlay-open body{padding-right:var(--scrollbar-gap,0)}
     body{
       margin:0;font-family:"Inter",system-ui,-apple-system,BlinkMacSystemFont,sans-serif;
       background:var(--bg);color:var(--text-main);min-height:100vh;
@@ -84,15 +113,14 @@
                  var(--bg);
     }
 
-    .app-shell{max-width:1120px;margin:0 auto;padding:28px 16px 40px}
+    .app-shell{max-width:1120px;margin:0 auto;padding:max(28px,calc(12px + env(safe-area-inset-top))) max(16px,env(safe-area-inset-right)) calc(40px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
     header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:24px}
     .title-block{display:flex;flex-direction:column;gap:8px}
     .title-row{display:flex;align-items:center;gap:12px}
-    /* FIXED LOGO BACKGROUND FOR ALL THEMES */
-    .logo{height:122px;width:auto;border-radius:12px;object-fit:contain;background:var(--bg-elevated);padding:4px 8px;border:1px solid var(--border-subtle)}
+    /* The logo has dark lettering, so its plate stays light in every theme */
+    .logo{height:122px;width:auto;border-radius:12px;object-fit:contain;background:#f8fbff;padding:4px 8px;border:1px solid var(--border-subtle)}
     .title-pill{appearance:none;border:none;font-size:.78rem;text-transform:uppercase;letter-spacing:.17em;color:var(--text-main);background:rgba(255,255,255,.08);border-radius:999px;padding:4px 10px;border:1px solid rgba(255,255,255,.18);display:inline-flex;align-items:center;gap:6px;cursor:default;user-select:none}
     .title-pill.has-new{cursor:pointer}
-    .title-pill:focus{outline:none;box-shadow:0 0 0 2px rgba(129,140,248,.35)}
     .title-pill-dot{width:8px;height:8px;border-radius:999px;display:inline-block}
     .title-pill-dot.live-stale{background:#ef4444;box-shadow:0 0 0 0 rgba(239,68,68,.0)}
     @keyframes pulseGreen{0%{box-shadow:0 0 0 0 rgba(52,211,153,.35);filter:brightness(1.0)}50%{box-shadow:0 0 0 6px rgba(52,211,153,.0);filter:brightness(1.2)}100%{box-shadow:0 0 0 0 rgba(52,211,153,.0);filter:brightness(1.0)}}
@@ -100,37 +128,38 @@
     .title-block h1{margin:0;font-size:1.9rem;letter-spacing:.03em}
     .title-block p{margin:0;font-size:.9rem;color:var(--text-muted)}
     .days-since{margin-top:6px;font-size:0.85rem;color:var(--text-muted);font-weight:400;letter-spacing:.02em}
-    .days-since.urgent{color:#f59e0b}
+    .days-since.urgent{color:var(--urgent-text);font-weight:600}
     .notify-btn{margin-top:8px;appearance:none;font-size:.8rem;font-weight:600;color:var(--text-main);background:var(--accent-soft);border:1px solid var(--accent-strong);border-radius:999px;padding:6px 12px;display:inline-flex;align-items:center;gap:6px;cursor:pointer;transition:transform .08s ease,background .15s ease,opacity .15s ease}
     .notify-btn:hover{transform:translateY(-1px);background:var(--accent-strong)}
-    .notify-btn:focus{outline:none;box-shadow:0 0 0 2px rgba(129,140,248,.35)}
     .notify-btn:disabled{cursor:default;opacity:.7;transform:none}
     .notify-btn.is-on{background:rgba(52,211,153,.16);border-color:rgba(52,211,153,.45)}
     .notify-btn.is-blocked{background:rgba(239,68,68,.14);border-color:rgba(239,68,68,.4)}
     .layout{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:20px}
     @media (max-width:900px){header{flex-direction:column;align-items:flex-start}.layout{grid-template-columns:minmax(0,1fr)}}
     /* Phones: the full-size logo + title is wider than the screen and made the whole page scroll sideways. */
-    @media (max-width:520px){.logo{height:84px;padding:3px 5px}.title-row{align-items:flex-start}.title-row>div{min-width:0}.title-block h1{font-size:1.4rem}.title-pill{letter-spacing:.12em}}
+    @media (max-width:620px){.card .gallery-header{flex-direction:column;align-items:stretch}.card .filter-badges{justify-content:flex-start}.card .sort-menu{right:0;left:0}}
+    @media (max-width:370px){.card-header{flex-wrap:wrap}.card-header h2{font-size:.9rem!important;letter-spacing:.03em!important}.title-block h1{font-size:1.2rem!important}.title-pill{white-space:nowrap}.card{padding-left:14px;padding-right:14px}}
+    @media (max-width:520px){.logo{height:84px;width:auto;padding:3px 5px}.title-row{align-items:flex-start}.title-row>div{min-width:0}.title-block h1{font-size:1.4rem}.title-pill{letter-spacing:.12em}}
     .card{background:var(--bg-panel);border-radius:var(--radius-lg);padding:18px 18px 16px;box-shadow:var(--shadow-soft);border:2px solid var(--border-subtle)}
     .card-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;gap:10px}
-    .card-header h2{margin:0;font-size:1rem;letter-spacing:.08em;text-transform:uppercase;color:var(--text-main)}
-    .card-header-actions{display:flex;align-items:center;gap:8px;flex-wrap:nowrap}
+    .card-header h2{margin:0;font-size:1rem;letter-spacing:.05em;white-space:nowrap;text-transform:uppercase;color:var(--text-main)}
+    .card-header-actions{display:flex;align-items:center;gap:6px;flex-wrap:nowrap}
     .dropzone{border-radius:var(--radius-md);border:1px dashed var(--border-subtle);padding:18px;background:var(--bg-elevated);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;transition:border .15s ease,background .15s ease,transform .08s ease;cursor:pointer}
     .dropzone.dragover{border-color:#a5b4fc;background:var(--accent-soft);transform:translateY(-1px)}
-    .dropzone-icon{width:40px;height:40px;border-radius:16px;background:linear-gradient(145deg,rgba(129,140,248,.3),rgba(56,189,248,.25));display:flex;align-items:center;justify-content:center;margin-bottom:8px;box-shadow:0 14px 35px rgba(37,99,235,.5)}
+    .dropzone-icon{width:40px;height:40px;border-radius:16px;background:linear-gradient(145deg,rgba(129,140,248,.3),rgba(56,189,248,.25));display:flex;align-items:center;justify-content:center;margin-bottom:8px}
     .dropzone-icon svg{width:21px;height:21px}
     .dropzone-icon svg path{stroke:var(--text-main)}
     .dropzone strong{font-size:.92rem;color:var(--text-main)}
     .dropzone p{margin:3px 0 0;font-size:.8rem;color:var(--text-muted)}
     /* FIXED TIP CHIP FOR ALL THEMES */
     .chip{display:inline-flex;align-items:center;gap:6px;margin-top:10px;padding:3px 8px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--chip-border);font-size:.78rem;color:var(--chip-text)}
-    .chip-dot{width:6px;height:6px;border-radius:999px;background:#38bdf8}
+    .chip-dot{flex:none;width:6px;height:6px;border-radius:999px;background:#38bdf8}
     .hidden-input{display:none}
     .preview{margin-top:10px;display:flex;gap:10px;align-items:center}
     .preview img{width:70px;height:70px;object-fit:cover;border-radius:14px;border:1px solid var(--border-subtle);cursor:pointer}
     .preview-text{font-size:.82rem;color:var(--text-muted);min-width:0;flex:1}
-    .edit-photo-btn{flex:none;border-radius:999px;border:1px solid rgba(129,140,248,.7);background:rgba(79,70,229,.16);color:var(--text-main);font-size:.8rem;font-weight:600;padding:7px 12px;cursor:pointer;white-space:nowrap}
-    .edit-photo-btn:hover{background:rgba(79,70,229,.26)}
+    .edit-photo-btn{flex:none;border-radius:999px;border:1px solid var(--btn-border);background:var(--btn-bg);color:var(--text-main);font-size:.8rem;font-weight:600;padding:7px 12px;cursor:pointer;white-space:nowrap}
+    .edit-photo-btn:hover{background:var(--btn-bg-hover)}
     .preview-text strong{color:var(--text-main);display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
     .form-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin-top:12px}
     .field{display:flex;flex-direction:column;gap:4px}
@@ -138,42 +167,42 @@
     .field input{border-radius:999px;border:1px solid var(--border-subtle);background:var(--bg-elevated);padding:8px 12px;font-size:.9rem;color:var(--text-main);outline:none;transition:border .15s ease,box-shadow .15s ease,background .15s ease}
     .field-note{font-size:.74rem;color:var(--text-muted);padding:0 12px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
     .field-note[hidden]{display:none}
-    .link-btn{background:none;border:none;padding:0;font:inherit;color:var(--accent);cursor:pointer;text-decoration:underline;text-underline-offset:2px}
+    .link-btn{background:none;border:none;padding:0;font:inherit;color:var(--accent-ink);cursor:pointer;text-decoration:underline;text-underline-offset:2px}
     .preview-taken{margin-top:2px;font-size:.74rem;color:var(--text-muted)}
     .field input:focus{border-color:#a5b4fc;box-shadow:0 0 0 1px rgba(129,140,248,.55);background:var(--bg-elevated)}
     .species-input-row{display:flex;gap:8px;align-items:center}
     .species-input-row input{flex:1;min-width:0;cursor:pointer}
-    .checklist-btn{border-radius:999px;border:1px solid rgba(129,140,248,.7);background:rgba(79,70,229,.16);color:var(--text-main);font-size:.78rem;padding:6px 10px;cursor:pointer;white-space:nowrap}
-    .checklist-btn:hover{background:rgba(79,70,229,.26)}
+    .checklist-btn{border-radius:999px;border:1px solid var(--btn-border);background:var(--btn-bg);color:var(--text-main);font-size:.78rem;padding:6px 10px;cursor:pointer;white-space:nowrap}
+    .checklist-btn:hover{background:var(--btn-bg-hover)}
     .actions-row{margin-top:12px;display:flex;justify-content:space-between;align-items:center;gap:10px}
     .text-muted{font-size:.78rem;color:var(--text-muted)}
-    .btn-primary{appearance:none;border:none;border-radius:999px;padding:8px 16px;font-size:.9rem;font-weight:600;background:linear-gradient(135deg,#4f46e5,#06b6d4);color:#fff;cursor:pointer;display:inline-flex;align-items:center;gap:8px;box-shadow:0 12px 28px rgba(37,99,235,.55);transition:transform .08s ease,box-shadow .08s ease,filter .12s ease}
+    .btn-primary{appearance:none;border:none;white-space:nowrap;flex:none;border-radius:999px;padding:8px 16px;font-size:.9rem;font-weight:600;background:linear-gradient(135deg,#4f46e5,#06b6d4);color:#fff;cursor:pointer;display:inline-flex;align-items:center;gap:8px;box-shadow:0 12px 28px rgba(37,99,235,.55);transition:transform .08s ease,box-shadow .08s ease,filter .12s ease}
     .btn-primary span{font-size:1rem}
     .btn-primary:disabled{opacity:.6;cursor:default;box-shadow:none;transform:none}
     .btn-primary:not(:disabled):hover{transform:translateY(-1px);filter:brightness(1.06);box-shadow:0 16px 36px rgba(37,99,235,.75)}
-    .error-message{margin-top:6px;font-size:.78rem;color:#fecaca}
-    .success-message{margin-top:6px;font-size:.78rem;color:#bbf7d0}
+    .error-message{margin-top:8px;font-size:.82rem;color:var(--error-text)}
+    .success-message{margin-top:8px;font-size:.82rem;color:var(--success-text)}
     .gallery-header{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px;position:relative}
     .gallery-header h2{margin:0;font-size:1rem;text-transform:uppercase;letter-spacing:.11em;color:var(--text-main)}
     .gallery-header small{font-size:.8rem;color:var(--text-muted)}
     .filter-badges{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
     .filter-badge{font-size:.76rem;padding:3px 9px;border-radius:999px;border:1px solid var(--border-subtle);color:var(--text-main);background:var(--bg-elevated)}
-    .filter-badge.sort-btn{cursor:pointer;display:inline-flex;align-items:center;gap:4px;color:var(--text-main);border-color:rgba(129,140,248,.55);background:rgba(79,70,229,.16)}
-    .filter-badge.sort-btn:hover{background:rgba(79,70,229,.26)}
-    .sort-menu{position:absolute;right:0;top:100%;margin-top:6px;background:var(--bg-elevated);border-radius:14px;border:1px solid var(--border-subtle);box-shadow:0 18px 45px rgba(15,23,42,.9);padding:6px;z-index:15;min-width:220px;display:none}
+    .filter-badge.sort-btn{cursor:pointer;display:inline-flex;align-items:center;gap:4px;color:var(--text-main);border-color:var(--btn-border);background:var(--btn-bg)}
+    .filter-badge.sort-btn:hover{background:var(--btn-bg-hover)}
+    .sort-menu{position:absolute;right:0;top:100%;margin-top:6px;background:var(--bg-elevated);border-radius:14px;border:1px solid var(--border-subtle);box-shadow:0 18px 45px rgba(15,23,42,.4);padding:6px;z-index:15;min-width:220px;display:none}
     .sort-menu.show{display:block}
     .sort-option{width:100%;appearance:none;border:none;background:transparent;color:var(--text-main);text-align:left;padding:6px 8px;border-radius:10px;font-size:.82rem;cursor:pointer;display:flex;justify-content:space-between;gap:8px;align-items:center}
     .sort-option span.hint{color:var(--text-muted);font-size:.76rem}
-    .sort-option:hover{background:rgba(79,70,229,.2)}
-    .gallery-empty{padding:16px 12px 12px;border-radius:var(--radius-md);background:rgba(15,23,42,.85);border:1px dashed var(--border-subtle);text-align:center;font-size:.86rem;color:var(--text-muted)}
+    .sort-option:hover{background:var(--btn-bg-hover)}
+    .gallery-empty{padding:28px 16px;border-radius:var(--radius-md);background:var(--bg-elevated);border:1px dashed var(--border-subtle);text-align:center;font-size:.86rem;color:var(--text-muted)}
     .gallery-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
-    .photo-card{background:var(--bg-post);border-radius:16px;border:2px solid var(--border-subtle);overflow:hidden;display:flex;flex-direction:column;min-height:230px;box-shadow:0 8px 25px rgba(0,0,0,0.08)}
+    .photo-card,.skeleton-card{background:var(--bg-post);border-radius:16px;border:2px solid var(--border-subtle);overflow:hidden;display:flex;flex-direction:column;min-height:230px;box-shadow:0 8px 25px rgba(0,0,0,0.08)}
     .photo-thumb{position:relative;padding-top:66%;overflow:hidden}
     .photo-thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform-origin:center;transition:transform .2s ease-out}
     .photo-card:hover .photo-thumb img{transform:scale(1.03)}
     .rarity-badge-wrap{position:absolute;left:8px;bottom:8px;width:42px;height:42px;border-radius:14px;background:rgba(15,23,42,.55);border:1px solid var(--border-subtle);display:flex;align-items:center;justify-content:center;backdrop-filter:blur(8px);box-shadow:0 10px 25px rgba(15,23,42,.7);pointer-events:none}
     .rarity-badge{width:32px;height:32px;object-fit:contain;display:block}
-    .fullscreen-btn{position:absolute;right:6px;bottom:6px;border:none;background:none;color:var(--text-main);font-size:16px;cursor:pointer;padding:0;line-height:1;text-shadow:0 1px 3px rgba(0,0,0,0.9)}
+    .fullscreen-btn{position:absolute;right:8px;bottom:8px;width:34px;height:34px;display:flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.18);border-radius:999px;background:rgba(15,23,42,.5);color:#f8fafc;font-size:16px;cursor:pointer;padding:0;line-height:1}
     .fullscreen-btn:hover{transform:scale(1.05)}
     /* BIRD CALLS: tap a photo to hear its species */
     .photo-thumb.has-call{cursor:pointer}
@@ -193,64 +222,66 @@
     .species-row .species-item{margin-bottom:0;flex:1;min-width:0}
     .species-call{flex:none;width:32px;height:32px;border-radius:50%;border:1px solid var(--border-subtle);background:var(--bg-elevated);color:var(--text-main);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:0}
     .species-call:hover{border-color:var(--accent-strong);background:var(--accent-soft)}
-    .species-call.is-calling{border-color:var(--accent);color:var(--accent)}
+    .species-call.is-calling{border-color:var(--accent);color:var(--accent-ink)}
     @media (prefers-reduced-motion: reduce){.is-calling .call-bars i{animation:none}}
     .image-fullscreen-overlay{position:fixed;inset:0;background:rgba(3,7,18,0.96);display:none;align-items:center;justify-content:center;z-index:120}
     .image-fullscreen-overlay.show{display:flex}
     .image-fullscreen-overlay img{max-width:100vw;max-height:100vh;object-fit:contain}
-    .image-fullscreen-overlay::after{content:"Tap anywhere to close";position:absolute;bottom:16px;left:50%;transform:translateX(-50%);font-size:0.8rem;color:rgba(229,231,235,0.8)}
+    .image-fullscreen-close{position:absolute;top:calc(12px + env(safe-area-inset-top));right:calc(12px + env(safe-area-inset-right));width:44px;height:44px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:rgba(15,23,42,.6);color:#f8fafc;font-size:22px;line-height:1;cursor:pointer}
+    .image-fullscreen-overlay::after{content:"Tap anywhere to close";position:absolute;bottom:calc(16px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);font-size:0.8rem;color:rgba(229,231,235,0.8)}
     .photo-body{padding:10px 11px 9px;display:flex;flex-direction:column;gap:5px;flex-grow:1}
     .photo-title{font-size:.95rem;font-weight:600;color:var(--text-main)}
     .photo-uploaded-by{font-size:.78rem;color:var(--text-muted)}
     .leader-badge{display:inline-flex;align-items:center;gap:4px;font-weight:600;color:var(--text-main)}
     .photo-location-row{display:flex;justify-content:space-between;gap:6px;align-items:center}
     .photo-location{font-size:.8rem;color:var(--text-muted)}
-    .repeat-species-tag{font-size:.75rem;color:#fff;background:var(--accent);border-radius:999px;padding:2px 8px;border:1px solid var(--accent-strong);white-space:nowrap}
-    .photo-meta-row{display:flex;justify-content:space-between;align-items:center;margin-top:2px;gap:6px}
-    .rating-wrapper{display:flex;flex-direction:column;gap:3px}
-    .parrots{display:inline-flex;gap:1px;flex-wrap:wrap;font-size:.9rem}
+    .repeat-species-tag{font-size:.75rem;color:var(--text-muted);background:var(--bg-elevated);border-radius:999px;padding:2px 8px;border:1px solid var(--border-subtle);white-space:nowrap}
+    .photo-meta-row{display:flex;justify-content:space-between;align-items:center;gap:6px}
+    .parrots{display:flex;gap:1px;margin-top:2px;font-size:.9rem;line-height:1.35}
     .parrot{opacity:.2;transition:opacity .15s ease}
     .parrot.filled{opacity:1}
     .rating-text{font-size:.75rem;color:var(--text-muted)}
-    .time-tag{font-size:.76rem;color:var(--text-main);padding:4px 9px;border-radius:999px;background:var(--bg-elevated);border:1px solid var(--border-subtle)}
+    .time-tag{flex:none;white-space:nowrap;font-size:.76rem;color:var(--text-main);padding:3px 9px;border-radius:999px;background:var(--bg-elevated);border:1px solid var(--border-subtle)}
     .card-footer-row{display:flex;justify-content:space-between;margin-top:6px;gap:8px;align-items:center}
     .footer-actions-left{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-    .rate-btn,.comments-btn{border:none;border-radius:999px;padding:4px 10px;font-size:.75rem;cursor:pointer;background:rgba(79,70,229,.18);color:var(--text-main);border:1px solid rgba(129,140,248,.6)}
-    .rate-btn[disabled]{opacity:.55;cursor:default;background:rgba(15,23,42,.85);border-style:dashed;color:var(--text-muted)}
-    .rate-btn:hover:not(:disabled),.comments-btn:hover{background:rgba(79,70,229,.28)}
+    .rate-btn,.comments-btn{border:none;border-radius:999px;padding:4px 10px;font-size:.75rem;cursor:pointer;background:var(--btn-bg);color:var(--text-main);border:1px solid var(--btn-border)}
+    .rate-btn[disabled]{cursor:default;background:transparent;border-style:dashed;color:var(--text-muted)}
+    .rate-btn:hover:not(:disabled),.comments-btn:hover{background:var(--btn-bg-hover)}
     /* FIXED DELETE BUTTON FOR ALL THEMES */
     .delete-btn{border:none;border-radius:999px;padding:4px 10px;font-size:.75rem;cursor:pointer;background:#fee2e2;color:#b91c1c;border:1px solid #f87171;display:inline-flex;align-items:center;gap:6px}
     .delete-btn:hover{background:#fecaca}
-    footer{margin-top:18px;font-size:.78rem;color:var(--text-muted);text-align:right;opacity:.8}
+    footer{margin-top:18px;font-size:.78rem;color:var(--text-muted);text-align:right}
     .pager{margin-top:12px;display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:10px;border-top:1px solid var(--border-subtle)}
     .pager-left{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
     .pager-info{font-size:.8rem;color:var(--text-muted)}
-    .pager-btn{border-radius:999px;border:1px solid rgba(129,140,248,.65);background:rgba(79,70,229,.16);color:var(--text-main);font-size:.8rem;padding:6px 10px;cursor:pointer}
-    .pager-btn:disabled{opacity:.55;cursor:default;border-style:dashed;background:rgba(15,23,42,.85);color:var(--text-muted)}
-    .pager-btn:hover:not(:disabled){background:rgba(79,70,229,.26)}
-    .modal-backdrop{position:fixed;inset:0;background:rgba(15,23,42,.7);display:none;align-items:center;justify-content:center;z-index:50;padding:16px}
+    .pager-btn{border-radius:999px;border:1px solid var(--btn-border);background:var(--btn-bg);color:var(--text-main);font-size:.8rem;padding:6px 10px;cursor:pointer}
+    .pager-btn:disabled{opacity:.6;cursor:default;border-style:dashed;background:transparent;color:var(--text-muted)}
+    .pager-btn:hover:not(:disabled){background:var(--btn-bg-hover)}
+    .modal-backdrop{overscroll-behavior:contain;position:fixed;inset:0;background:rgba(15,23,42,.7);display:none;align-items:center;justify-content:center;z-index:50;padding:16px}
     .modal-backdrop.show{display:flex}
-    .modal{background:var(--bg-elevated);border-radius:18px;padding:16px 16px 14px;max-width:380px;width:100%;box-shadow:0 20px 50px rgba(0,0,0,0.15);border:2px solid var(--border-subtle)}
+    .modal{max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);overflow-y:auto;overscroll-behavior:contain;background:var(--bg-elevated);border-radius:18px;padding:16px 16px 14px;max-width:380px;width:100%;box-shadow:0 20px 50px rgba(0,0,0,0.15);border:2px solid var(--border-subtle)}
     .modal-wide{max-width:980px}
-    .modal-header{margin-bottom:8px;display:flex;gap:12px;justify-content:space-between;align-items:flex-start}
+    .modal:focus,.species-panel:focus,.badge-reveal:focus,.image-fullscreen-overlay:focus{outline:none}
+    .modal>.modal-header{position:sticky;top:-16px;z-index:3;margin:-16px -16px 8px;padding:16px 16px 8px;background:var(--bg-elevated)}
+    .modal-header{display:flex;gap:12px;justify-content:space-between;align-items:flex-start}
     .modal-header h3{margin:0;font-size:1rem;color:var(--text-main)}
     .modal-header p{margin:4px 0 0;font-size:.8rem;color:var(--text-muted)}
     .modal-footer{margin-top:10px;display:flex;justify-content:flex-end;gap:8px}
     .modal-cancel{border-radius:999px;border:1px solid var(--border-subtle);background:var(--bg-elevated);color:var(--text-main);font-size:.78rem;padding:6px 12px;cursor:pointer}
     .modal-cancel:hover{background:var(--close-hover-bg)}
-    .modal-accent{border-radius:999px;border:1px solid rgba(129,140,248,.7);background:rgba(79,70,229,.16);color:var(--text-main);font-size:.78rem;padding:6px 12px;cursor:pointer}
-    .modal-accent:hover{background:rgba(79,70,229,.26)}
+    .modal-accent{border-radius:999px;border:1px solid var(--btn-border);background:var(--btn-bg);color:var(--text-main);font-size:.78rem;padding:6px 12px;cursor:pointer}
+    .modal-accent:hover{background:var(--btn-bg-hover)}
     .rating-options{margin-top:10px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
-    .rating-option{border-radius:999px;border:1px solid rgba(129,140,248,.7);background:rgba(79,70,229,.2);padding:4px 6px;font-size:.78rem;color:var(--text-main);cursor:pointer;display:flex;align-items:center;justify-content:center;gap:4px}
+    .rating-option{border-radius:999px;border:1px solid var(--btn-border);background:var(--btn-bg);padding:4px 6px;font-size:.78rem;color:var(--text-main);cursor:pointer;display:flex;align-items:center;justify-content:center;gap:4px}
     .rating-option span.emoji{font-size:1rem}
-    .rating-option:hover{background:rgba(79,70,229,.35)}
-    .rating-option.selected{border-color:rgba(187,247,208,.85);background:rgba(34,197,94,.18);color:#dcfce7}
+    .rating-option:hover{background:var(--btn-bg-hover)}
+    .rating-option.selected{border-color:#22c55e;background:rgba(34,197,94,.22);box-shadow:0 0 0 1px #22c55e}
     .comments-list{margin-top:10px;max-height:40vh;overflow:auto;padding-right:4px;display:flex;flex-direction:column;gap:8px}
     .comment-empty{font-size:.82rem;color:var(--text-muted);padding:6px 2px}
     .comment-item{border:1px solid var(--border-subtle);background:var(--chirp-surface);border-radius:14px;padding:8px 10px}
     .comment-meta{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:4px}
     .comment-meta .time{font-size:.75rem;color:var(--text-muted)}
-    .comment-del{width:26px;height:26px;border-radius:999px;border:1px solid rgba(248,113,113,.55);background:rgba(239,68,68,.10);color:#fecaca;font-size:18px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+    .comment-del{width:26px;height:26px;border-radius:999px;border:1px solid rgba(248,113,113,.55);background:rgba(239,68,68,.10);color:var(--error-text);font-size:18px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
     .comment-del:hover{background:rgba(239,68,68,.20)}
     .comment-text{font-size:.88rem;color:var(--text-main);line-height:1.35;white-space:pre-wrap;word-break:break-word}
     .comment-compose{margin-top:10px;display:flex;flex-direction:column;gap:8px}
@@ -262,7 +293,7 @@
     .comment-send:hover:not(:disabled){filter:brightness(1.05);transform:translateY(-1px)}
     .species-overlay{position:fixed;inset:0;background:rgba(15,23,42,.92);display:none;align-items:center;justify-content:center;padding:16px;z-index:60}
     .species-overlay.show{display:flex}
-    .species-panel{max-width:520px;width:100%;max-height:90vh;background:var(--bg-elevated);border-radius:20px;border:3px solid var(--border-subtle);box-shadow:0 24px 60px rgba(0,0,0,0.15);padding:16px 16px 14px;display:flex;flex-direction:column}
+    .species-panel{max-width:520px;width:100%;max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);background:var(--bg-elevated);border-radius:20px;border:3px solid var(--border-subtle);box-shadow:0 24px 60px rgba(0,0,0,0.15);padding:16px 16px 14px;display:flex;flex-direction:column}
     .species-panel-header{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
     .species-panel-header h3{margin:0;font-size:1rem;color:var(--text-main)}
     .species-panel-header p{margin:4px 0 0;font-size:.8rem;color:var(--text-muted)}
@@ -276,37 +307,57 @@
     .species-search-row input:focus{border-color:#a5b4fc;box-shadow:0 0 0 1px rgba(129,140,248,.55);background:var(--bg-elevated)}
     .species-list{margin-top:10px;overflow-y:auto;padding-right:4px}
     .species-empty{font-size:.82rem;color:var(--text-muted);padding:8px 2px}
-    .species-item{width:100%;border-radius:999px;border:1px solid var(--border-subtle);background:var(--bg-elevated);color:var(--text-main);font-size:.86rem;padding:6px 10px;margin-bottom:6px;display:flex;justify-content:space-between;align-items:center;gap:8px;cursor:pointer}
-    .species-item:hover{background:#fffaf0}
-    .species-item.seen{border-color:rgba(129,140,248,.8);background:rgba(79,70,229,.18)}
+    .species-item{line-height:1.2;width:100%;border-radius:999px;border:1px solid var(--border-subtle);background:var(--bg-elevated);color:var(--text-main);font-size:.86rem;padding:6px 10px;margin-bottom:6px;display:flex;justify-content:space-between;align-items:center;gap:8px;cursor:pointer}
+    .species-item:hover{background:var(--accent-soft)}
+    .species-item.seen{border-color:var(--btn-border);background:var(--btn-bg)}
     .species-name{text-align:left}
-    .species-status{font-size:.75rem;color:var(--accent);padding:2px 8px;border-radius:999px;border:1px solid rgba(129,140,248,.7);white-space:nowrap}
-    .merlin-help{appearance:none;width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px;padding:12px 16px;border-radius:999px;border:1px solid var(--border-subtle);background:var(--bg-elevated);color:var(--text-main);font-size:0.86rem;cursor:pointer;text-align:left}
-    .merlin-help strong{color:var(--accent);font-weight:700}
+    .species-status{font-size:.75rem;color:var(--accent-ink);padding:2px 8px;border-radius:999px;border:1px solid var(--btn-border);white-space:nowrap}
+    .merlin-help{appearance:none;width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px;padding:10px 16px;line-height:1.35;border-radius:999px;border:1px solid var(--border-subtle);background:var(--bg-elevated);color:var(--text-main);font-size:0.86rem;cursor:pointer;text-align:left}
+    .merlin-help strong{color:var(--accent-ink);font-weight:700}
     .merlin-help:hover{border-color:var(--accent-strong);background:var(--accent-soft)}
-    .rankings-btn,.gallery-btn{font-size:.78rem;padding:6px 10px;border-radius:999px;border:1px solid rgba(129,140,248,.7);background:rgba(79,70,229,.18);color:var(--text-main);cursor:pointer;white-space:nowrap}
-    .rankings-btn:hover,.gallery-btn:hover{background:rgba(79,70,229,.28)}
-    .rankings-list{margin-top:10px;display:flex;flex-direction:column;gap:8px;max-height:55vh;overflow:auto;padding-right:3px}
-    .rankings-row{display:grid;grid-template-columns:40px 1fr 80px 90px;gap:10px;align-items:center;padding:8px 10px;border-radius:14px;border:1px solid var(--border-subtle);background:var(--bg-elevated);font-size:.88rem;color:var(--text-main)}
-    .rankings-head{background:rgba(79,70,229,.14);border-color:rgba(129,140,248,.35);font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;color:var(--text-muted)}
-    .rankings-row .right{text-align:right}
+    .rankings-btn,.gallery-btn{font-size:.78rem;padding:6px 10px;border-radius:999px;border:1px solid var(--btn-border);background:var(--btn-bg);color:var(--text-main);cursor:pointer;white-space:nowrap}
+    .rankings-btn:hover,.gallery-btn:hover{background:var(--btn-bg-hover)}
+    .rankings-list{margin-top:10px;display:flex;flex-direction:column;gap:8px}
+    .rankings-row{display:grid;grid-template-columns:24px minmax(0,1fr) 62px 60px;gap:8px;align-items:center;padding:8px 10px;border-radius:14px;border:1px solid var(--border-subtle);background:var(--bg-elevated);font-size:.88rem;color:var(--text-main)}
+    .rankings-head{background:var(--accent-soft);border-color:var(--accent-strong);font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;color:var(--text-muted)}
+    .rankings-row .right{text-align:right;font-variant-numeric:tabular-nums}
     .rankings-empty{font-size:.82rem;color:var(--text-muted);padding:6px 2px}
     .rules-box{margin-top:10px;border-radius:14px;border:1px solid var(--border-subtle);background:var(--bg-elevated);padding:10px 12px;color:var(--text-main);font-size:.86rem;line-height:1.35}
-    .rules-box code{display:inline-block;margin-top:6px;padding:4px 8px;border-radius:10px;background:rgba(79,70,229,.14);border:1px solid rgba(129,140,248,.35);color:var(--text-main);font-size:.82rem}
+    .rules-box code{display:inline-block;margin-top:6px;padding:4px 8px;border-radius:10px;background:var(--accent-soft);border:1px solid var(--accent-strong);color:var(--text-main);font-size:.82rem}
     .rules-list{margin:8px 0 0;padding-left:18px;color:var(--text-muted)}
     .rules-list li{margin:4px 0}
-    .collage-scroll{max-height:80vh;overflow:auto;-webkit-overflow-scrolling:touch;padding:12px;border-radius:14px;border:1px solid var(--border-subtle);background:rgba(15,23,42,.55)}
-    .collage-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;align-content:start}
+    .collage-scroll{padding:8px;border-radius:14px;border:1px solid var(--border-subtle);background:var(--bg-panel)}
+    .collage-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;align-content:start}
     @media (max-width:520px){.collage-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
     @media (max-width:380px){.collage-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-    .collage-tile{position:relative;width:100%;padding-top:100%;overflow:hidden;border:0;background:transparent;border-radius:0;margin:0;display:block;cursor:pointer}
+    .collage-tile{position:relative;width:100%;padding-top:100%;overflow:hidden;border:0;background:var(--border-subtle);border-radius:10px;margin:0;display:block;cursor:pointer}
     .collage-tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
     @media (hover:none) and (pointer:coarse){body{background:var(--bg)}.card{backdrop-filter:none;box-shadow:none}.rarity-badge-wrap{backdrop-filter:none;box-shadow:none}.dropzone-icon{box-shadow:none}.btn-primary{box-shadow:none}.photo-thumb img{transition:none}}
     @media (prefers-reduced-motion: reduce){*{scroll-behavior:auto !important}.photo-thumb img{transition:none !important}.btn-primary{transition:none !important}.dropzone{transition:none !important}.parrot{transition:none !important}.title-pill-dot.live-new{animation:none !important}}
+    .skeleton-card.is-skeleton{pointer-events:none}
+    .is-skeleton .photo-thumb,.is-skeleton i{background:linear-gradient(100deg,var(--border-subtle) 30%,transparent 50%,var(--border-subtle) 70%) 0 0/300% 100%;animation:skeleton 1.6s linear infinite}
+    .is-skeleton i{display:block;height:12px;border-radius:6px;margin:4px 0;width:70%}
+    .is-skeleton i+i{width:45%}
+    @keyframes skeleton{from{background-position:100% 0}to{background-position:0 0}}
+    @media (prefers-reduced-motion: reduce){.is-skeleton .photo-thumb,.is-skeleton i{animation:none}}
+    /* Fingers need bigger targets than a mouse does, and iPhones zoom the page in on any box with text under 16px. */
+    @media (pointer:coarse){
+      .rankings-btn,.gallery-btn,.checklist-btn,.edit-photo-btn,.notify-btn,.pager-btn,.modal-cancel,.modal-accent,.species-close-btn,.filter-badge.sort-btn,.rate-btn,.comments-btn,.delete-btn,.trophy-person,.seg button{min-height:38px;padding-left:14px;padding-right:14px}
+      .rankings-btn,.gallery-btn{padding-left:11px;padding-right:11px}
+      .rating-option{min-height:44px}
+      .species-item,.species-call{min-height:42px}
+      .species-call{width:42px;height:42px}
+      .sort-option{min-height:42px}
+      .fullscreen-btn{width:40px;height:40px}
+      .comment-del{width:36px;height:36px}
+      .link-btn{padding:8px 4px}
+      .field input,.dex-search,.species-search-row input,textarea.comment-input{font-size:16px}
+      .field input{min-height:42px}
+    }
     .photo-card{content-visibility:auto;contain:layout paint;contain-intrinsic-size:280px 260px}
     @keyframes cardHighlight{0%,60%{box-shadow:0 0 0 3px var(--accent),0 8px 25px rgba(0,0,0,.08)}100%{box-shadow:0 0 0 0 transparent,0 8px 25px rgba(0,0,0,.08)}}
     .photo-card.is-highlighted{border-color:var(--accent);animation:cardHighlight 2.4s ease-out forwards}
-    .toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));transform:translate(-50%,20px);max-width:min(440px,calc(100vw - 32px));width:max-content;padding:10px 16px;border-radius:16px;background:var(--bg-elevated);color:var(--text-main);border:1px solid var(--accent-strong);box-shadow:0 18px 45px rgba(15,23,42,.45);font-size:.88rem;line-height:1.3;text-align:center;opacity:0;pointer-events:none;z-index:200;transition:opacity .2s ease,transform .2s ease}
+    .toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));transform:translate(-50%,20px);max-width:min(440px,calc(100vw - 32px));width:max-content;padding:10px 16px;border-radius:16px;background:var(--bg-elevated);color:var(--text-main);border:1px solid var(--btn-border);box-shadow:0 18px 45px rgba(15,23,42,.45);font-size:.88rem;line-height:1.3;text-align:center;opacity:0;pointer-events:none;z-index:200;transition:opacity .2s ease,transform .2s ease}
     .toast.show{opacity:1;transform:translate(-50%,0);pointer-events:auto}
     .toast.is-clickable{cursor:pointer}
     .toast.is-error{border-color:rgba(239,68,68,.55)}
@@ -426,7 +477,7 @@
     .dex-rarities{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
     .dex-rarity{display:inline-flex;align-items:center;gap:5px;font-size:.74rem;padding:2px 9px 2px 3px;border-radius:999px;border:1px solid var(--border-subtle);background:var(--bg-panel);color:var(--text-main)}
     .dex-rarity img{width:18px;height:18px;object-fit:contain}
-    .dex-scroll{margin-top:10px;max-height:min(62vh,640px);overflow:auto;-webkit-overflow-scrolling:touch;padding:2px 3px 2px 0}
+    .dex-scroll{margin-top:10px}
     .dex-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
     .dex-tile{appearance:none;font:inherit;text-align:left;padding:0;border-radius:14px;border:1px solid var(--border-subtle);background:var(--bg-post);color:var(--text-main);overflow:hidden;cursor:pointer;display:flex;flex-direction:column;content-visibility:auto;contain-intrinsic-size:auto 176px}
     .dex-tile:hover{border-color:var(--accent-strong)}
@@ -474,7 +525,8 @@
     .bounty-rule{font-size:.8rem;color:var(--text-muted);margin:12px 0 0;line-height:1.5}
     .bounty-facts{margin-top:12px;padding:10px 12px;border-radius:14px;border:1px solid var(--border-subtle);background:var(--bg-panel);font-size:.82rem;line-height:1.5;color:var(--text-main);display:flex;flex-direction:column;gap:6px}
     .bounty-facts p{margin:0}
-    .bounty-facts strong{color:var(--accent)}
+    .bounty-facts strong{color:var(--accent-ink)}
+    .bounty-blocked{margin:12px 0 0;padding:10px 12px;border-radius:14px;border:1px solid var(--btn-border);background:var(--btn-bg);font-size:.82rem;line-height:1.45;color:var(--text-main)}
     .bounty-tally{display:flex;flex-wrap:wrap;gap:6px}
     .bounty-tally span{font-size:.75rem;padding:3px 9px;border-radius:999px;border:1px solid var(--border-subtle);background:var(--bg-panel);color:var(--text-main)}
     .bounty-past-list{display:flex;flex-direction:column;gap:6px;max-height:240px;overflow-y:auto}
@@ -485,8 +537,8 @@
     button.bounty-past:hover{border-color:var(--accent-strong)}
     .bounty-past span:last-child{color:var(--text-muted);text-align:right}
 
-    .birdle-play{appearance:none;width:100%;display:flex;align-items:center;justify-content:center;gap:10px;padding:11px;border-radius:999px;border:1px solid rgba(129,140,248,.7);background:rgba(79,70,229,.16);color:var(--text-main);font:inherit;font-weight:600;font-size:.88rem;cursor:pointer;margin-top:10px}
-    .birdle-play:hover{background:rgba(79,70,229,.26)}
+    .birdle-play{appearance:none;width:100%;display:flex;align-items:center;justify-content:center;gap:10px;padding:11px;border-radius:999px;border:1px solid var(--btn-border);background:var(--btn-bg);color:var(--text-main);font:inherit;font-weight:600;font-size:.88rem;cursor:pointer;margin-top:10px}
+    .birdle-play:hover{background:var(--btn-bg-hover)}
     .birdle-play .call-bars{height:14px}
     .birdle-play .call-bars i{width:3px}
     .birdle-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
@@ -514,18 +566,18 @@
     .birdle-dist{margin-top:8px;display:flex;flex-direction:column;gap:3px}
     .birdle-dist div{display:flex;align-items:center;gap:6px;font-size:.72rem;color:var(--text-muted)}
     .birdle-dist i{display:block;height:14px;min-width:16px;border-radius:4px;background:var(--border-subtle);color:var(--text-main);font-style:normal;font-size:.68rem;text-align:right;padding:0 5px;line-height:14px}
-    .birdle-dist i.is-today{background:var(--accent);color:#fff}
+    .birdle-dist i.is-today{background:var(--accent-solid);color:#fff}
     .birdle-friends{margin-top:12px;display:flex;flex-direction:column;gap:5px}
     .birdle-friends h4{margin:0 0 2px;font-size:.72rem;text-transform:uppercase;letter-spacing:.14em;color:var(--text-muted);font-weight:600}
     .birdle-friend{display:flex;justify-content:space-between;gap:10px;font-size:.8rem;padding:6px 11px;border-radius:12px;border:1px solid var(--border-subtle);background:var(--bg-panel);color:var(--text-main)}
     .birdle-note{font-size:.78rem;color:var(--text-muted)}
-    .birdle-scroll{max-height:min(78vh,720px);overflow:auto;-webkit-overflow-scrolling:touch;margin:0 -4px;padding:0 4px}
+    .birdle-scroll{margin:0 -4px;padding:0 4px}
 
-    .wrapped-modal{max-width:420px;padding:0;overflow:hidden;position:relative;user-select:none}
-    .wrapped-bars{display:flex;gap:4px;padding:12px 56px 0 14px}
+    .wrapped-modal{max-width:420px;padding:0;overflow-x:hidden;position:relative;user-select:none}
+    .wrapped-bars{display:flex;gap:4px;padding:18px 84px 0 14px}
     .wrapped-bars i{flex:1;height:3px;border-radius:2px;background:var(--border-subtle)}
     .wrapped-bars i.done{background:var(--text-main)}
-    .wrapped-close{position:absolute;top:6px;right:8px}
+    .wrapped-close{position:absolute;top:6px;right:8px;z-index:2}
     .wrapped-stage{position:relative;min-height:440px;display:flex;cursor:pointer}
     .wrapped-slide{flex:1;padding:22px 22px 18px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px;text-align:center;animation:wrapped-in .35s ease}
     @keyframes wrapped-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
@@ -546,14 +598,14 @@
     .wrapped-nav .birdle-note{flex:1;text-align:center}
 
     /* ---------- Badges ---------- */
-    .rankings-name{appearance:none;border:0;background:none;padding:0;font:inherit;color:inherit;cursor:pointer;text-decoration:underline dotted;text-underline-offset:3px}
+    .rankings-name{text-align:left;overflow-wrap:anywhere;appearance:none;border:0;background:none;padding:0;font:inherit;color:inherit;cursor:pointer;text-decoration:underline dotted;text-underline-offset:3px}
     .name-pins{display:inline-flex;align-items:center;gap:2px;vertical-align:middle;margin-left:3px}
     .name-pin{width:20px;height:20px;object-fit:contain;filter:drop-shadow(0 1px 1px rgba(0,0,0,.35))}
     .name-streak{font-size:.72rem;font-weight:700;color:#f97316;margin-left:2px}
     .trophy-people{display:flex;gap:6px;overflow-x:auto;padding:2px 0 8px;scrollbar-width:thin}
     .trophy-person{flex:none;appearance:none;border:1px solid var(--border-subtle);background:var(--bg-elevated);color:var(--text-main);border-radius:999px;padding:5px 11px;font:inherit;font-size:.8rem;cursor:pointer}
-    .trophy-person.is-on{background:var(--accent);border-color:var(--accent);color:#fff}
-    .trophy-body{max-height:min(70vh,620px);overflow-y:auto;padding-right:2px}
+    .trophy-person.is-on{background:var(--accent-solid);border-color:var(--accent-solid);color:#fff}
+    .trophy-body{padding-right:2px}
     .trophy-section{margin:10px 0 4px;font-size:.78rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--text-muted)}
     .trophy-month{display:flex;gap:12px;align-items:center;padding:10px;border-radius:14px;background:var(--accent-soft);border:1px solid var(--accent-strong);margin-bottom:6px}
     .trophy-month img{width:64px;height:64px;flex:none}
@@ -601,7 +653,7 @@
   <header>
     <div class="title-block">
       <div class="title-row">
-        <img src="Logo.png" alt="Hornithological Baes logo" class="logo">
+        <img src="logo.webp" alt="Hornithological Baes logo" class="logo" width="122" height="122">
         <div>
           <button type="button" id="liveIndicatorBtn" class="title-pill" aria-label="Live birb status">
             <span id="liveDot" class="title-pill-dot live-stale"></span>
@@ -615,7 +667,7 @@
       <p>Drop your birb pics, tag where and what they are, and let the flock rate your shots out of 10.</p>
     </div>
   </header>
-  <div class="layout">
+  <main class="layout">
     <div class="left-col">
     <section class="card">
       <div class="card-header">
@@ -625,7 +677,7 @@
           <button type="button" id="openCollageBtn" class="gallery-btn">Gallery</button>
         </div>
       </div>
-      <div id="dropzone" class="dropzone">
+      <div id="dropzone" class="dropzone" role="button" tabindex="0" aria-label="Choose a birb photo">
         <div class="dropzone-icon">
           <svg viewBox="0 0 24 24" fill="none">
             <path d="M12 3L7 9h3v4h4V9h3l-5-6z" stroke="#e5e7eb" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -633,15 +685,15 @@
           </svg>
         </div>
         <strong>Drop a birb photo</strong>
-        <p>or click to browse – then crop, tweak &amp; preview before posting</p>
-        <div class="chip"><span class="chip-dot"></span>Tip: keep the bird centred & in focus — it helps you score higher</div>
+        <p>or tap to browse, then crop, tweak &amp; preview before posting</p>
+        <div class="chip"><span class="chip-dot"></span>Sharp, centred birds score higher</div>
         <input id="fileInput" class="hidden-input" type="file" accept="image/*" />
       </div>
       <div id="preview" class="preview" style="display:none;">
         <img id="previewImg" alt="Preview" title="Edit &amp; preview" />
         <div class="preview-text">
           <div><strong id="previewName"></strong></div>
-          <div id="previewStatus" style="margin-top:2px;">Ready to upload (will be downscaled)</div>
+          <div id="previewStatus" style="margin-top:2px;">Ready to post</div>
           <div id="previewTaken" class="preview-taken" hidden></div>
         </div>
         <button type="button" id="editPhotoBtn" class="edit-photo-btn">✎ Edit &amp; preview</button>
@@ -668,8 +720,8 @@
         <div class="text-muted" id="statusText">All uploads are public. Please keep it friendly.</div>
         <button id="uploadBtn" class="btn-primary"><span>↑</span>Save sighting</button>
       </div>
-      <div id="errorMsg" class="error-message" style="display:none;"></div>
-      <div id="successMsg" class="success-message" style="display:none;"></div>
+      <div id="errorMsg" class="error-message" role="alert" style="display:none;"></div>
+      <div id="successMsg" class="success-message" role="status" style="display:none;"></div>
     </section>
     <section id="flockCard" class="card" hidden>
       <div class="card-header">
@@ -727,10 +779,9 @@
           <small id="galleryCountLabel">Loading sightings…</small>
         </div>
         <div class="filter-badges">
-          <button id="sortModeBtn" class="filter-badge sort-btn" type="button">
+          <button id="sortModeBtn" class="filter-badge sort-btn" type="button" aria-expanded="false" aria-controls="sortMenu">
             <span id="sortModeLabel">Newest first</span> ▾
           </button>
-          <span class="filter-badge">Ratings use 🦜 out of 10</span>
           <button id="callsToggleBtn" class="filter-badge sort-btn calls-toggle" type="button" aria-pressed="true" title="Tap a photo to hear its bird call">🔊 Calls on</button>
         </div>
         <div id="sortMenu" class="sort-menu">
@@ -759,7 +810,11 @@
       <div id="galleryEmpty" class="gallery-empty" style="display:none;">
         No birb photos yet. Upload the very first sighting and start the flock.
       </div>
-      <div id="galleryGrid" class="gallery-grid"></div>
+      <div id="galleryGrid" class="gallery-grid">
+        <div class="skeleton-card is-skeleton" aria-hidden="true"><div class="photo-thumb"></div><div class="photo-body"><i></i><i></i></div></div>
+        <div class="skeleton-card is-skeleton" aria-hidden="true"><div class="photo-thumb"></div><div class="photo-body"><i></i><i></i></div></div>
+        <div class="skeleton-card is-skeleton" aria-hidden="true"><div class="photo-thumb"></div><div class="photo-body"><i></i><i></i></div></div>
+      </div>
       <div id="pager" class="pager" style="display:none;">
         <div class="pager-left">
           <button id="prevPageBtn" class="pager-btn" type="button">← Prev</button>
@@ -768,7 +823,7 @@
         <div class="pager-info" id="pageInfo">Page 1 of 1</div>
       </div>
     </section>
-  </div>
+  </main>
   <footer>Hornithological Baes · Firebase · GitHub Pages</footer>
 </div>
 
@@ -791,7 +846,7 @@
         <button type="button" data-dex-filter="seen" aria-pressed="false">Seen</button>
         <button type="button" data-dex-filter="missing" aria-pressed="false">Missing</button>
       </div>
-      <input id="dexSearch" class="dex-search" type="search" placeholder="Search species…" autocomplete="off" />
+      <input id="dexSearch" class="dex-search" type="search" aria-label="Search species" placeholder="Search species…" autocomplete="off" />
     </div>
     <div class="dex-progress">
       <span id="dexCount"></span>
@@ -846,11 +901,11 @@
 
 <!-- ALL ORIGINAL MODALS -->
 <div id="speciesOverlay" class="species-overlay">
-  <div class="species-panel">
+  <div class="species-panel" role="dialog" aria-modal="true" aria-labelledby="speciesTitle">
     <div class="species-panel-header">
       <div>
-        <h3>Select birb species</h3>
-        <p>Search and tap a species to fill the form. Species you've already logged are marked as seen.</p>
+        <h3 id="speciesTitle">Select birb species</h3>
+        <p>Birbs the flock has already logged are marked as seen.</p>
       </div>
       <button type="button" id="closeSpeciesOverlayBtn" class="species-close-btn">Close</button>
     </div>
@@ -858,41 +913,41 @@
       Species checklist loading…
     </div>
     <div class="species-search-row">
-      <input id="speciesSearch" type="text" placeholder="Search Australian birb species…" />
+      <input id="speciesSearch" type="search" aria-label="Search Australian birb species" placeholder="Search Australian birb species…" autocomplete="off" />
     </div>
     <button type="button" class="merlin-help" id="merlinSmartBtn">
-      Not sure what species? <strong>Identify it in Merlin Bird ID</strong> →
+      <span>Not sure? <strong>Identify it in Merlin Bird ID</strong></span><span aria-hidden="true">→</span>
     </button>
     <div id="speciesList" class="species-list"></div>
   </div>
 </div>
 
 <div id="ratingModalBackdrop" class="modal-backdrop">
-  <div class="modal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="ratingTitle">
     <div class="modal-header">
       <div>
-        <h3>Rate this birb</h3>
+        <h3 id="ratingTitle">Rate this birb</h3>
         <p>Pick a score out of 10.</p>
       </div>
       <button id="ratingModalCancel" class="modal-cancel" type="button">Cancel</button>
     </div>
     <div class="rating-options">
-      <button class="rating-option" data-value="1"><span class="emoji">🦜</span><span>1</span></button>
-      <button class="rating-option" data-value="2"><span class="emoji">🦜</span><span>2</span></button>
-      <button class="rating-option" data-value="3"><span class="emoji">🦜</span><span>3</span></button>
-      <button class="rating-option" data-value="4"><span class="emoji">🦜</span><span>4</span></button>
-      <button class="rating-option" data-value="5"><span class="emoji">🦜</span><span>5</span></button>
-      <button class="rating-option" data-value="6"><span class="emoji">🦜</span><span>6</span></button>
-      <button class="rating-option" data-value="7"><span class="emoji">🦜</span><span>7</span></button>
-      <button class="rating-option" data-value="8"><span class="emoji">🦜</span><span>8</span></button>
-      <button class="rating-option" data-value="9"><span class="emoji">🦜</span><span>9</span></button>
-      <button class="rating-option" data-value="10"><span class="emoji">🦜</span><span>10</span></button>
+      <button type="button" class="rating-option" data-value="1" aria-label="1 out of 10"><span class="emoji" aria-hidden="true">🦜</span><span>1</span></button>
+      <button type="button" class="rating-option" data-value="2" aria-label="2 out of 10"><span class="emoji" aria-hidden="true">🦜</span><span>2</span></button>
+      <button type="button" class="rating-option" data-value="3" aria-label="3 out of 10"><span class="emoji" aria-hidden="true">🦜</span><span>3</span></button>
+      <button type="button" class="rating-option" data-value="4" aria-label="4 out of 10"><span class="emoji" aria-hidden="true">🦜</span><span>4</span></button>
+      <button type="button" class="rating-option" data-value="5" aria-label="5 out of 10"><span class="emoji" aria-hidden="true">🦜</span><span>5</span></button>
+      <button type="button" class="rating-option" data-value="6" aria-label="6 out of 10"><span class="emoji" aria-hidden="true">🦜</span><span>6</span></button>
+      <button type="button" class="rating-option" data-value="7" aria-label="7 out of 10"><span class="emoji" aria-hidden="true">🦜</span><span>7</span></button>
+      <button type="button" class="rating-option" data-value="8" aria-label="8 out of 10"><span class="emoji" aria-hidden="true">🦜</span><span>8</span></button>
+      <button type="button" class="rating-option" data-value="9" aria-label="9 out of 10"><span class="emoji" aria-hidden="true">🦜</span><span>9</span></button>
+      <button type="button" class="rating-option" data-value="10" aria-label="10 out of 10"><span class="emoji" aria-hidden="true">🦜</span><span>10</span></button>
     </div>
   </div>
 </div>
 
 <div id="commentsModalBackdrop" class="modal-backdrop">
-  <div class="modal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="commentsTitle">
     <div class="modal-header">
       <div>
         <h3 id="commentsTitle">Chirps</h3>
@@ -902,7 +957,7 @@
     </div>
     <div id="commentsList" class="comments-list"></div>
     <div class="comment-compose">
-      <textarea id="commentInput" class="comment-input" maxlength="500" placeholder="Add a Chirp…"></textarea>
+      <textarea id="commentInput" class="comment-input" maxlength="500" aria-label="Your chirp" placeholder="Add a Chirp…"></textarea>
       <div class="modal-footer" style="justify-content:flex-end;">
         <button id="commentSend" class="comment-send">Post Chirp</button>
       </div>
@@ -924,7 +979,7 @@
   </div>
 </div>
 
-<div id="badgeReveal" class="badge-reveal" hidden>
+<div id="badgeReveal" class="badge-reveal" role="dialog" aria-modal="true" aria-labelledby="badgeRevealName" hidden>
   <div class="badge-reveal-rays" aria-hidden="true"></div>
   <div class="badge-reveal-sparkles" id="badgeRevealSparkles" aria-hidden="true"></div>
   <div class="badge-reveal-stage" id="badgeRevealStage"></div>
@@ -937,10 +992,10 @@
 </div>
 
 <div id="rankingsModalBackdrop" class="modal-backdrop">
-  <div class="modal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="rankingsTitle">
     <div class="modal-header">
       <div>
-        <h3>Rankings</h3>
+        <h3 id="rankingsTitle">Rankings</h3>
         <p>Points by uploader (rating × rarity multiplier).</p>
       </div>
       <button id="rankingsClose" class="modal-cancel" type="button">Close</button>
@@ -958,10 +1013,10 @@
 </div>
 
 <div id="scoringModalBackdrop" class="modal-backdrop">
-  <div class="modal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="scoringTitle">
     <div class="modal-header">
       <div>
-        <h3>Scoring rules</h3>
+        <h3 id="scoringTitle">Scoring rules</h3>
         <p>How points are calculated.</p>
       </div>
       <button id="scoringClose" class="modal-cancel" type="button">Close</button>
@@ -985,11 +1040,11 @@
 </div>
 
 <div id="collageModalBackdrop" class="modal-backdrop">
-  <div class="modal modal-wide">
+  <div class="modal modal-wide" role="dialog" aria-modal="true" aria-labelledby="collageTitle">
     <div class="modal-header">
       <div>
-        <h3>Birb collage</h3>
-        <p>Tap a photo to view full screen. Tap again to return.</p>
+        <h3 id="collageTitle">Birb collage</h3>
+        <p>Every birb so far. Tap one to see it full screen.</p>
       </div>
       <button id="collageCloseTop" class="modal-cancel" type="button">Close</button>
     </div>
@@ -999,8 +1054,9 @@
   </div>
 </div>
 
-<div id="imageFullscreenOverlay" class="image-fullscreen-overlay">
-  <img id="imageFullscreenImg" src="" alt="Full-size birb">
+<div id="imageFullscreenOverlay" class="image-fullscreen-overlay" role="dialog" aria-modal="true" aria-label="Full-size photo">
+  <button type="button" id="imageFullscreenClose" class="image-fullscreen-close" aria-label="Close">×</button>
+  <img id="imageFullscreenImg" alt="Full-size birb">
 </div>
 
 <div id="editorBackdrop" class="editor-backdrop">
@@ -1092,7 +1148,7 @@
   };
   import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
   import {
-    getFirestore, collection, addDoc, onSnapshot, orderBy, query, doc, getDoc, getDocs,
+    initializeFirestore, persistentLocalCache, persistentMultipleTabManager, collection, addDoc, onSnapshot, orderBy, query, doc, getDoc, getDocs,
     updateDoc, deleteDoc, setDoc, serverTimestamp, increment, writeBatch,
     connectFirestoreEmulator
   } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js";
@@ -1104,7 +1160,11 @@
   } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-messaging.js";
 
   const app = initializeApp(firebaseConfig);
-  const db = getFirestore(app);
+  // Keep a copy of the flock's posts on the phone, so the app opens straight away
+  // and still works with no signal. (Falls back to memory in private windows.)
+  const db = initializeFirestore(app, {
+    localCache: persistentLocalCache({ tabManager: persistentMultipleTabManager() })
+  });
   const storage = getStorage(app);
   // Local testing only: a test page can point the app at the Firebase emulators.
   const EMULATORS = window.__HB_EMULATORS || null;
@@ -1223,6 +1283,7 @@
     const map = {"super rare": "super_rare","super-rare": "super_rare","super_rare": "super_rare","rare": "rare","uncommon": "uncommon","common": "common","very common": "very_common","very-common": "very_common","very_common": "very_common","unknown": "unknown"};
     return map[v] || "unknown";
   }
+  const rarityImg = (token) => `badges/small/rarity-${token.replace("_", "-")}.webp`;
   function rarityLabel(token) {
     switch (token) {
       case "super_rare": return "Super rare";
@@ -1272,6 +1333,8 @@
   loadSpeciesJson();
 
   const photosCol = collection(db, "birdPhotos");
+  // A posted photo's file never changes, so phones can keep it instead of asking again.
+  const PHOTO_CACHE = "public, max-age=31536000, immutable";
 
   const liveIndicatorBtn = document.getElementById("liveIndicatorBtn");
   const liveDot = document.getElementById("liveDot");
@@ -1398,7 +1461,7 @@
       liveDot.classList.add("live-new");
       liveDot.classList.remove("live-stale");
       liveIndicatorBtn.classList.add("has-new");
-      liveText.textContent = "NEW BIRB!, TAP HERE!";
+      liveText.textContent = "New birb! Tap to see";
     } else {
       liveDot.classList.remove("live-new");
       liveDot.classList.add("live-stale");
@@ -1416,15 +1479,14 @@
       el.classList.remove("urgent");
       return;
     }
-    const days = Math.floor((Date.now() - newestTs) / 86400000);
+    // Calendar days, so last night's birb is "yesterday" this morning.
+    const days = Math.max(0, today() - dayNumberOf(newestTs));
+    el.classList.toggle("urgent", days >= 5);
     let text = "";
     if (days === 0) text = "New birb spotted today! 🔥";
     else if (days === 1) text = "Last new birb was yesterday";
     else if (days < 5) text = `Last new birb was ${days} days ago`;
-    else {
-      text = `It’s been ${days} days since the last new birb…`;
-      el.classList.add("urgent");
-    }
+    else text = `It’s been ${days} days since the last new birb…`;
     el.textContent = text;
   }
 
@@ -1450,14 +1512,9 @@
     const isAndroid = /Android/i.test(ua);
     const isIOS = /iPhone|iPad|iPod/i.test(ua);
     const androidIntent = "intent://merlin.allaboutbirds.org/#Intent;scheme=https;package=com.labs.merlinbirdid.app;S.browser_fallback_url=" + encodeURIComponent(playStore) + ";end";
-    const fallback = isIOS ? iosStore : isAndroid ? playStore : "https://merlin.allaboutbirds.org/download/";
-    const start = Date.now();
-    window.location.href = isAndroid ? androidIntent : merlinWeb;
-    setTimeout(() => {
-      if (document.visibilityState === "visible" && (Date.now() - start) > 700) {
-        window.location.href = fallback;
-      }
-    }, 1100);
+    // The Android link opens the app, or the Play Store if it isn't installed.
+    if (isAndroid) window.location.href = androidIntent;
+    else window.open(isIOS ? iosStore : merlinWeb, "_blank", "noopener");
   }
   if (merlinSmartBtn) merlinSmartBtn.addEventListener("click", openMerlinSmart);
 
@@ -1698,6 +1755,7 @@
     return wins;
   }
   const isMyEntry = (data) => ownsPost(data);
+  let bountyBlocked = false;
 
   onSnapshot(collection(db, "bountyEntries"), (snap) => {
     const before = currentBounty();
@@ -1717,7 +1775,14 @@
     claimMyOldEntries();
     if (rankingsModalBackdrop.classList.contains("show")) renderRankings(buildRankings(latestDocsForRankings));
     if (initialSnapshotHandled) renderGallery();
-  }, (err) => console.warn("Couldn't load the bounty photos:", err?.code || err));
+  }, (err) => {
+    console.warn("Couldn't load the bounty photos:", err?.code || err);
+    // The database's rules don't cover the bounty yet (see SETUP-NOTIFICATIONS.md):
+    // say so, rather than let someone upload a photo that can't be saved.
+    if (err?.code !== "permission-denied") return;
+    bountyBlocked = true;
+    if (bountyModalBackdrop.classList.contains("show")) renderBounty();
+  });
 
   // ---------- Daily Birdle ----------
   // One call a day for the whole flock: a species with a recording and a photo
@@ -1808,7 +1873,8 @@
       name: `${MONTH_NAMES[i]}: ${bird}`, how: `Photograph a ${bird} during ${MONTH_NAMES[i]}. Miss it and wait a year.` }))
   ];
   const BADGE_BY_ID = new Map(BADGES.map((b) => [b.id, b]));
-  const badgeImg = (id) => `badges/${id}.png`;
+  const badgeImg = (id) => `badges/${id}.png`;               // big, for the unlock moment
+  const badgeThumb = (id) => `badges/small/${id}.webp`;      // for lists (see tools/badges/small.py)
   const personKey = (name) => (name || "").trim().toLowerCase();
   const monthOfDay = (day) => Number(dayKey(day).slice(5, 7)) - 1;
   const monthIndexOfDay = (day) => { const k = dayKey(day); return Number(k.slice(0, 4)) * 12 + Number(k.slice(5, 7)) - 1; };
@@ -1935,7 +2001,7 @@
     if (!p) return "";
     const pins = ["golden-binoculars", "albatross-crown", "bounty-belt", "dodo", "wooden-spoon"]
       .filter((id) => p.held.has(id))
-      .map((id) => `<img class="name-pin" src="${badgeImg(id)}" alt="${escapeHtml(BADGE_BY_ID.get(id).name)}" title="${escapeHtml(BADGE_BY_ID.get(id).name)}" loading="lazy" onerror="this.remove()">`);
+      .map((id) => `<img class="name-pin" src="${badgeThumb(id)}" alt="${escapeHtml(BADGE_BY_ID.get(id).name)}" title="${escapeHtml(BADGE_BY_ID.get(id).name)}" loading="lazy" onerror="this.remove()">`);
     const streak = p.streak >= 2 ? `<span class="name-streak" title="${p.streak} weeks in a row">🔥${p.streak}</span>` : "";
     return pins.length || streak ? `<span class="name-pins">${pins.join("")}${streak}</span>` : "";
   }
@@ -1965,7 +2031,7 @@
       const has = p.earned.has(b.id) || p.held.has(b.id);
       const cls = has ? (b.kind === "shame" ? " is-shame" : b.kind === "crown" ? " is-held" : "") : " is-locked";
       return `<button type="button" class="trophy-tile${cls}" data-badge="${b.id}" data-has="${has ? 1 : 0}">
-        <img src="${badgeImg(b.id)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
+        <img src="${badgeThumb(b.id)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
         <span class="t-name">${escapeHtml(b.kind === "month" ? b.bird : b.name)}</span>
         ${extra ? `<span class="t-sub">${escapeHtml(extra)}</span>` : ""}</button>`;
     };
@@ -1974,11 +2040,11 @@
     const gotBotm = p.earned.has(botm.id);
     el("trophyBody").innerHTML = `
       <div class="trophy-month">
-        <img src="${badgeImg(botm.id)}" alt="" onerror="this.style.visibility='hidden'">
+        <img src="${badgeThumb(botm.id)}" alt="" onerror="this.style.visibility='hidden'">
         <div><strong>${MONTH_NAMES[m]}'s bird: ${escapeHtml(botm.bird)}</strong><br>
         <small>${gotBotm ? "Got it ✓ This pin is in the cabinet." : `Snap one before ${MONTH_NAMES[m]} ends to earn this month's pin. It won't come round again until next year.`}</small></div>
       </div>
-      <div class="trophy-section">Crowns: one holder, anyone can steal them</div>
+      <div class="trophy-section">Crowns · steal them if you can</div>
       <div class="trophy-grid">${BADGES.filter((b) => b.kind === "crown").map((b) => tile(b, crowns[b.id] ? `Held by ${crowns[b.id].name}` : "Up for grabs")).join("")}</div>
       <div class="trophy-section">Badges</div>
       <div class="trophy-grid">${BADGES.filter((b) => b.kind === "earned").map((b) => tile(b)).join("")}</div>
@@ -2019,6 +2085,7 @@
     }
     return modelViewerReady;
   }
+  let afterReveals = null;
   const revealQueue = [];
   let revealOpen = false;
   function showBadgeReveal(b, { kicker = "Badge unlocked", how = b.how } = {}) {
@@ -2028,7 +2095,7 @@
   async function nextReveal() {
     const item = revealQueue.shift();
     const box = el("badgeReveal");
-    if (!item) { revealOpen = false; box.classList.remove("show"); setTimeout(() => { if (!revealOpen) { box.hidden = true; el("badgeRevealStage").innerHTML = ""; } }, 450); return; }
+    if (!item) { revealOpen = false; box.classList.remove("show"); setTimeout(() => { if (!revealOpen) { box.hidden = true; el("badgeRevealStage").innerHTML = ""; } }, 450); if (afterReveals) { afterReveals(); afterReveals = null; } return; }
     revealOpen = true;
     const { b, kicker, how } = item;
     el("badgeRevealKicker").textContent = kicker;
@@ -2090,7 +2157,7 @@
       // First time on this phone: celebrate up to three, the best first.
       const best = nowHave.slice().sort((a, b) => BADGES.findIndex((x) => x.id === a) - BADGES.findIndex((x) => x.id === b)).slice(0, 3);
       best.forEach((id) => { const b = BADGE_BY_ID.get(id); showBadgeReveal(b, b.kind === "crown" ? { kicker: "Crown claimed" } : {}); });
-      if (nowHave.length > 3) showToast(`…and ${nowHave.length - 3} more in your trophy cabinet 🏅`, { onClick: () => openTrophies() });
+      if (nowHave.length > 3) afterReveals = () => showToast(`…and ${nowHave.length - 3} more in your trophy cabinet 🏅`, { onClick: () => openTrophies() });
       lsSet(BADGES_SEEN_KEY, { got: nowHave, crowns: [...me.held].filter((id) => BADGE_BY_ID.get(id).kind === "crown") });
       return;
     }
@@ -2205,12 +2272,12 @@
     if (bountyModalBackdrop.classList.contains("show")) renderBounty();
   }
 
-  // Closing any of the flock's pop-ups: tap outside, the Close button or Escape.
+  // Closing any of the flock's pop-ups: tap outside or the Close button. (Escape
+  // and the phone's Back button are handled for every pop-up in "Pop-ups" below.)
   function wireModal(backdrop, closeBtn, onClose) {
     const close = () => { backdrop.classList.remove("show"); if (onClose) onClose(); };
     closeBtn.addEventListener("click", close);
     backdrop.addEventListener("click", (e) => { if (e.target === backdrop) close(); });
-    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && backdrop.classList.contains("show")) close(); });
     return close;
   }
 
@@ -2301,7 +2368,7 @@
       const inR = all.filter((e) => e.rarity === r);
       if (!inR.length) return "";
       const got = inR.filter((e) => e.seen).length;
-      return `<span class="dex-rarity" title="${escapeHtml(rarityLabel(r))}"><img src="${r}.png" alt="" />${escapeHtml(rarityLabel(r))} ${got}/${inR.length}</span>`;
+      return `<span class="dex-rarity" title="${escapeHtml(rarityLabel(r))}"><img src="${rarityImg(r)}" alt="" />${escapeHtml(rarityLabel(r))} ${got}/${inR.length}</span>`;
     }).join("");
 
     const term = normalizeName(dexSearch.value);
@@ -2319,7 +2386,7 @@
     }
     dexGrid.innerHTML = rows.map((e) => {
       const rarity = e.rarity && e.rarity !== "unknown" ? e.rarity : null;
-      const badge = rarity ? `<img class="badge" src="${rarity}.png" alt="${escapeHtml(rarityLabel(rarity))}" loading="lazy" />` : "";
+      const badge = rarity ? `<img class="badge" src="${rarityImg(rarity)}" alt="${escapeHtml(rarityLabel(rarity))}" loading="lazy" />` : "";
       const hasCall = birdCalls.ready && birdCalls.clipFor(e.name);
       if (!e.seen) {
         // No rarity badge: finding out how rare it is comes with the first post.
@@ -2345,7 +2412,7 @@
     dexModalBackdrop.classList.add("show");
     renderDex();
     silhouettes.load().then((ok) => { if (ok && dexModalBackdrop.classList.contains("show")) renderDex(); });
-    el("dexScroll").scrollTop = 0;
+    el("dexScroll").closest(".modal").scrollTop = 0;
     if (!birdCalls.ready) birdCalls.load().then((ok) => { if (ok && dexModalBackdrop.classList.contains("show")) renderDex(); });
   }
   const closeDex = wireModal(dexModalBackdrop, el("dexClose"), () => { if (dexCallingKey) birdCalls.stop(); });
@@ -2406,7 +2473,7 @@
     const art = b.claim
       ? `<button type="button" class="bounty-photo" data-full="${escapeHtml(b.claim.data.imageUrl || "")}" aria-label="View the winning photo"><img src="${escapeHtml(photoSrc(b.claim.data))}" alt="" /></button>`
       : `<span class="bounty-photo is-mystery">${mysteryArt(b.name, { question: false })}</span>`;
-    const canAdd = !mine && !bountyDraft;
+    const canAdd = !mine && !bountyDraft && !bountyBlocked;
     const draft = bountyDraft ? `
       <div class="bounty-draft">
         <img src="${escapeHtml(bountyDraft.url)}" alt="Your photo" />
@@ -2445,6 +2512,7 @@
           </div>
         </div>
       </div>
+      ${bountyBlocked ? `<p class="bounty-blocked"><strong>Bounty photos can't be saved just yet.</strong> The app's database needs a quick setting changed first. Points keep rolling over until then.</p>` : ""}
       ${draft}
       ${entries}
       ${fact ? `<div class="bounty-facts"><p><strong>Did you know?</strong> ${escapeHtml(fact[0])}</p><p><strong>Where to look:</strong> ${escapeHtml(fact[1])}</p></div>` : ""}
@@ -2484,6 +2552,7 @@
   async function postBountyPhoto() {
     const b = currentBounty();
     if (!b || !bountyDraft || bountyPosting) return;
+    if (!navigator.onLine) { showToast("You're offline. Your photo is still here: post it once you're back in range.", { error: true }); return; }
     const nameInput = el("bountyName");
     const uploadedBy = (storedUploader || nameInput?.value || "").trim().slice(0, 60);
     if (!uploadedBy) { nameInput?.focus(); showToast("Add your name first.", { error: true }); return; }
@@ -2496,7 +2565,7 @@
       const fileId = `${Date.now()}_${Math.random().toString(16).slice(2)}.jpg`;
       const storagePath = `birdPhotos/bounty/${fileId}`;
       const thumbPath = `birdPhotos/bounty/thumbs/${fileId}`;
-      const fileMeta = { contentType: down.mime, ...(uid ? { customMetadata: { ownerUid: uid } } : {}) };
+      const fileMeta = { contentType: down.mime, cacheControl: PHOTO_CACHE, ...(uid ? { customMetadata: { ownerUid: uid } } : {}) };
       const [imageUrl, thumbUrl] = await Promise.all([
         uploadBytes(storageRef(storage, storagePath), down.blob, fileMeta).then(() => getDownloadURL(storageRef(storage, storagePath))),
         thumb
@@ -2526,7 +2595,9 @@
       }
     } catch (err) {
       console.error(err);
-      showToast("Couldn't add your photo. Check your connection and try again.", { error: true });
+      showToast(err?.code === "permission-denied"
+        ? "The app's database isn't accepting bounty photos yet, so that one wasn't saved."
+        : "Couldn't add your photo. Check your connection and try again.", { error: true });
     } finally {
       bountyPosting = false;
       if (bountyModalBackdrop.classList.contains("show")) renderBounty();
@@ -2573,6 +2644,7 @@
   let birdleGame = null;      // { puzzle, wrong: [keys], guesses, done }
   let birdleUnsub = null;
   let birdleFriends = [];
+  let birdleScoresBlocked = false;
   let birdlePlaying = false;
 
   function saveBirdleProgress() {
@@ -2657,7 +2729,9 @@
     const box = el("birdleFriends");
     if (!box || !birdleGame) return;
     const rows = birdleFriends.slice().sort((a, b) => a.guesses - b.guesses || a.t - b.t);
-    box.innerHTML = `<h4>The flock today</h4>` + (rows.length
+    box.innerHTML = `<h4>The flock today</h4>` + (birdleScoresBlocked
+      ? `<div class="birdle-note">Everyone's scores can't be shared just yet: the app's database needs a quick setting changed first.</div>`
+      : rows.length
       ? rows.map((r) => `<div class="birdle-friend"><span>${escapeHtml(r.name)}</span><span>${"🟥".repeat(r.guesses - 1)}🟩 ${r.guesses}/4</span></div>`).join("")
       : `<div class="birdle-note">You're the first of the flock to play today.</div>`);
   }
@@ -2720,7 +2794,11 @@
         if (guesses >= 1 && guesses <= 4) birdleFriends.push({ name: String(r.name || "A birder"), guesses, t: r.createdAt?.toMillis?.() || 0 });
       });
       renderBirdleFriends();
-    }, () => {});
+    }, (err) => {
+      console.warn("Couldn't load the flock's Birdle scores:", err?.code || err);
+      birdleScoresBlocked = err?.code === "permission-denied"; // see SETUP-NOTIFICATIONS.md
+      renderBirdleFriends();
+    });
   }
   wireModal(birdleModalBackdrop, el("birdleClose"), () => {
     birdCalls.stop();
@@ -2976,16 +3054,17 @@
     else if (what === "trophies") openTrophies();
   }
 
-  function openImageFullscreen(url) {
+  function openImageFullscreen(url, name = "") {
     if (!url) return;
     imageFsImg.src = url;
+    imageFsImg.alt = name || "Full-size birb";
     imageFsOverlay.classList.add("show");
   }
   function closeImageFullscreen() {
     imageFsOverlay.classList.remove("show");
-    imageFsImg.src = "";
+    imageFsImg.removeAttribute("src");
   }
-  imageFsOverlay.addEventListener("click", () => closeImageFullscreen());
+  imageFsOverlay.addEventListener("click", closeImageFullscreen); // the × is inside it
 
   function renderCollage() {
     collageGrid.innerHTML = "";
@@ -3023,7 +3102,7 @@
     const tile = e.target.closest(".collage-tile");
     if (!tile) return;
     const url = tile.dataset.url;
-    if (url) openImageFullscreen(url);
+    if (url) openImageFullscreen(url, tile.querySelector("img")?.alt);
   });
 
   function handleFiles(files) {
@@ -3204,15 +3283,20 @@
     previewImg.src = editedPhoto ? editedPhoto.url : selectedObjectUrl;
     previewStatus.textContent = editedPhoto
       ? `✓ Edited · ${editedPhoto.width}×${editedPhoto.height}`
-      : "Ready to upload (will be downscaled)";
+      : "Ready to post";
   }
   editPhotoBtn.addEventListener("click", openEditorForSelected);
   previewImg.addEventListener("click", openEditorForSelected);
   dropzone.addEventListener("click", () => fileInput.click());
+  dropzone.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); fileInput.click(); } });
+  birdNameInput.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openSpeciesOverlay(); } });
   dropzone.addEventListener("dragover", (e) => { e.preventDefault(); e.stopPropagation(); dropzone.classList.add("dragover"); });
   dropzone.addEventListener("dragleave", (e) => { e.preventDefault(); e.stopPropagation(); dropzone.classList.remove("dragover"); });
   dropzone.addEventListener("drop", (e) => { e.preventDefault(); e.stopPropagation(); dropzone.classList.remove("dragover"); handleFiles(e.dataTransfer.files); });
-  fileInput.addEventListener("change", (e) => handleFiles(e.target.files));
+  fileInput.addEventListener("change", (e) => {
+    handleFiles(e.target.files);
+    e.target.value = ""; // so picking the same photo again still counts as a change
+  });
 
   async function downscaleImageFile(file, maxDim = 2048, quality = 0.82) {
     const mimeOut = "image/jpeg";
@@ -3282,7 +3366,7 @@
         const thumbPath = `birdPhotos/thumbs/${data.storagePath.split("/").pop()}`;
         const thumbRef = storageRef(storage, thumbPath);
         // A thumbnail left over from an interrupted earlier try can't be replaced; reuse it.
-        await uploadBytes(thumbRef, thumb, { contentType: "image/jpeg", ...(currentUid ? { customMetadata: { ownerUid: currentUid } } : {}) })
+        await uploadBytes(thumbRef, thumb, { contentType: "image/jpeg", cacheControl: PHOTO_CACHE, ...(currentUid ? { customMetadata: { ownerUid: currentUid } } : {}) })
           .catch((err) => getDownloadURL(thumbRef).catch(() => { throw err; }));
         await updateDoc(doc(db, "birdPhotos", id), { thumbUrl: await getDownloadURL(thumbRef), thumbPath });
       } catch (err) {
@@ -4003,7 +4087,7 @@
       $("editorPreviewBy").textContent = `Uploaded by ${storedUploader || uploadedByInput.value.trim() || "you"}`;
       $("editorPreviewWhere").textContent = locationInput.value.trim() || "Where you spotted it";
       $("editorPreviewRarity").innerHTML = rarity
-        ? `<div class="rarity-badge-wrap"><img class="rarity-badge" src="${rarity}.png" alt="${escapeHtml(rarityLabel(rarity))} badge" /></div>`
+        ? `<div class="rarity-badge-wrap"><img class="rarity-badge" src="${rarityImg(rarity)}" alt="${escapeHtml(rarityLabel(rarity))} badge" /></div>`
         : "";
       // Collage: your post goes first, next to the latest two.
       const tiles = $("editorPreviewTiles");
@@ -4037,7 +4121,6 @@
     }
     function close(result) {
       backdrop.classList.remove("show");
-      document.documentElement.style.overflow = "";
       document.removeEventListener("keydown", onKey);
       if (resizeObserver) resizeObserver.disconnect(); else window.removeEventListener("resize", sizeCanvas);
       pointers.clear();
@@ -4080,7 +4163,6 @@
       openedWith = JSON.stringify(st);
       looksKey = "";
       backdrop.classList.add("show");
-      document.documentElement.style.overflow = "hidden";
       document.addEventListener("keydown", onKey);
       if (resizeObserver) resizeObserver.observe(stage); else window.addEventListener("resize", sizeCanvas);
       const result = new Promise((resolve) => { resolveOpen = resolve; });
@@ -4130,11 +4212,12 @@
     } else {
       if (!uploadedBy) { showError("Enter your name once (it will be remembered on this device)."); uploadedByInput.focus(); return; }
     }
+    if (!navigator.onLine) return showError("You're offline. Your photo and details are still here: save them once you're back in range.");
     uploadBtn.disabled = true;
     uploadBtn.textContent = "Uploading…";
     statusText.textContent = editedPhoto
-      ? "Saving your edited photo to the database…"
-      : "Downscaling image (for speed) and saving to the database…";
+      ? "Uploading your edited photo…"
+      : "Shrinking your photo and uploading it…";
     try {
       // The editor already produced a downscaled JPEG; don't re-encode it.
       const down = editedPhoto
@@ -4147,7 +4230,7 @@
       const fileId = `${Date.now()}_${Math.random().toString(16).slice(2)}.jpg`;
       const storagePath = `birdPhotos/${fileId}`;
       const imgRef = storageRef(storage, storagePath);
-      const fileMeta = { contentType: down.mime, ...(uid ? { customMetadata: { ownerUid: uid } } : {}) };
+      const fileMeta = { contentType: down.mime, cacheControl: PHOTO_CACHE, ...(uid ? { customMetadata: { ownerUid: uid } } : {}) };
       // A small copy for the gallery grid; the full photo is kept for full screen.
       const thumb = await makeThumbnail(down.blob);
       const thumbPath = thumb ? `birdPhotos/thumbs/${fileId}` : null;
@@ -4161,7 +4244,7 @@
       ]);
       // Allow for a camera clock that's a little fast; the rules allow up to a day.
       const takenAt = photoFacts?.takenAt && photoFacts.takenAt.getTime() < Date.now() + 12 * 3600e3 ? photoFacts.takenAt : null;
-      await addDoc(photosCol, {
+      const posted = await addDoc(photosCol, {
         birdName,
         location,
         uploadedBy: uploadedBy || null,
@@ -4177,15 +4260,17 @@
         ...(uid ? { ownerUid: uid } : {})
       });
       if (!storedUploader && uploadedBy) setStoredUploader(uploadedBy);
-      showSuccess("Sighting saved. Check the gallery on the right.");
+      showSuccess("Sighting saved. It's in the gallery.");
       if (isNewSpecies) {
         launchConfetti();
-        showToast(`✨ New to the flock! ${birdName} is species #${speciesNumber}.`, { duration: 6000 });
+        showToast(`✨ New to the flock! ${birdName} is species #${speciesNumber}.`, { duration: 6000, onClick: () => focusPhoto(posted.id) });
+      } else {
+        showToast(`📸 ${birdName} saved. Tap to see it.`, { onClick: () => focusPhoto(posted.id) });
       }
       resetForm();
     } catch (err) {
       console.error(err);
-      showError("Upload failed. Check Firebase config/rules, bucket name, or image decode.");
+      showError("That didn't upload. Check your connection and try again; your photo and details are still here.");
     } finally {
       uploadBtn.disabled = false;
       uploadBtn.innerHTML = "<span>↑</span>Save sighting";
@@ -4232,7 +4317,19 @@
 
   const qPhotos = query(photosCol, orderBy("createdAt", "desc"));
 
-  onSnapshot(qPhotos, (snapshot) => {
+  // True while the page still shows the copy saved on this phone, before the
+  // server has answered.
+  let showingSavedCopy = false;
+  onSnapshot(qPhotos, { includeMetadataChanges: true }, (snapshot) => {
+    const wasSavedCopy = showingSavedCopy;
+    showingSavedCopy = snapshot.metadata.fromCache;
+    // Nothing saved and no signal: that's not the same as an empty gallery.
+    if (snapshot.empty && showingSavedCopy && !initialSnapshotHandled) {
+      galleryCountLabel.textContent = "Can't reach the flock right now. Sightings will show up once you're back online.";
+      document.getElementById("daysSince").textContent = "You're offline";
+      return;
+    }
+    if (initialSnapshotHandled && !snapshot.docChanges().length) { if (wasSavedCopy !== showingSavedCopy) updateGalleryCount(); return; }
     const isFirstSnapshot = !initialSnapshotHandled;
     const docs = [];
     snapshot.forEach(docSnap => docs.push({ id: docSnap.id, data: docSnap.data() }));
@@ -4254,7 +4351,7 @@
         const data = change.doc.data();
         if (change.type === "added") {
           const isNew = isFirstOfSpecies(idx, change.doc.id, data?.birdName);
-          if (!ownsPost(data)) maybeShowLocalBirbAlert(change.doc.id, data, isNew);
+          if (!ownsPost(data) && !wasSavedCopy) maybeShowLocalBirbAlert(change.doc.id, data, isNew);
           if (isNew && !ownsPost(data) && !change.doc.metadata.hasPendingWrites && document.visibilityState === "visible") {
             const who = (data?.uploadedBy || "").trim();
             const photoId = change.doc.id;
@@ -4262,7 +4359,7 @@
               { onClick: () => focusPhoto(photoId), duration: 6000 });
           }
         } else if (change.type === "modified") {
-          if (!change.doc.metadata.hasPendingWrites) maybeAnnounceRating(change.doc.id, data);
+          if (!change.doc.metadata.hasPendingWrites && (!wasSavedCopy || document.visibilityState === "visible")) maybeAnnounceRating(change.doc.id, data);
         }
       });
     }
@@ -4311,7 +4408,7 @@
     }
   }, (err) => {
     console.error("Photos listener error:", err);
-    galleryCountLabel.textContent = "Couldn't load sightings. Check your connection or Firestore rules.";
+    galleryCountLabel.textContent = "Couldn't load the sightings. Check your connection and reopen the app.";
   });
 
   function getCreatedDate(data) {
@@ -4639,6 +4736,14 @@
 
   const NEW_TO_FLOCK_MS = 7 * 864e5;
 
+  function updateGalleryCount() {
+    const total = currentPhotos.length;
+    if (!total) return;
+    const from = currentPage * PAGE_SIZE + 1, to = Math.min(total, from + PAGE_SIZE - 1);
+    galleryCountLabel.textContent = (totalPages > 1 ? `${from}–${to} of ${total} sightings` : `${total} sighting${total > 1 ? "s" : ""}`)
+      + (showingSavedCopy && !navigator.onLine ? " · offline copy" : "");
+  }
+
   function renderGallery() {
     galleryGrid.innerHTML = "";
     galleryEmpty.style.display = "none";
@@ -4653,7 +4758,6 @@
       return;
     }
     totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
-    galleryCountLabel.textContent = `${total} sighting${total > 1 ? "s" : ""} · Showing ${PAGE_SIZE} per page`;
     const speciesCounts = {};
     currentPhotos.forEach(({ data }) => {
       const name = (data.birdName || "Unknown birb").trim();
@@ -4670,6 +4774,7 @@
     const pageDocs = docs.slice(start, start + PAGE_SIZE);
     pager.style.display = totalPages > 1 ? "flex" : "none";
     pageInfo.textContent = `Page ${currentPage + 1} of ${totalPages}`;
+    updateGalleryCount();
     prevPageBtn.disabled = currentPage <= 0;
     nextPageBtn.disabled = currentPage >= totalPages - 1;
     pageDocs.forEach(({ id, data }) => {
@@ -4704,10 +4809,10 @@
       }).join("");
       const rarity = getRarityForSpecies(birdName);
       const rarityText = rarity ? rarityLabel(rarity) : "";
-      const rarityHtml = rarity ? `<div class="rarity-badge-wrap" title="${escapeHtml(rarityText)}"><img class="rarity-badge" src="${rarity}.png" alt="${escapeHtml(rarityText)} badge" loading="lazy" decoding="async" /></div>` : "";
+      const rarityHtml = rarity ? `<div class="rarity-badge-wrap" title="${escapeHtml(rarityText)}"><img class="rarity-badge" src="${rarityImg(rarity)}" alt="${escapeHtml(rarityText)} badge" loading="lazy" decoding="async" /></div>` : "";
       const isOwner = ownsPost(data);
       const myRating = localRatings[id];
-      const rateLabel = myRating ? `You rated ${myRating}/10` : "Tap here to rate /10";
+      const rateLabel = myRating ? `You rated ${myRating}/10` : "Rate /10";
       // Firestore is world-writable, so escape everything that lands in markup —
       // including the image URL and doc id — to keep a crafted doc from injecting HTML.
       const safeId = escapeHtml(id);
@@ -4733,13 +4838,9 @@
             <div class="photo-location">${escapeHtml(location)}</div>
             ${repeatTagHtml}
           </div>
+          <div class="parrots" aria-hidden="true">${parrotsHtml}</div>
           <div class="photo-meta-row">
-            <div class="rating-wrapper">
-              <div class="parrots">${parrotsHtml}</div>
-              <div class="rating-text">
-                ${ratingCount === 0 ? "Not rated yet – be first." : `${rounded.toFixed(1)} / 10 · ${ratingCount} rating${ratingCount > 1 ? "s" : ""}`}
-              </div>
-            </div>
+            <div class="rating-text">${ratingCount === 0 ? "Not rated yet" : `${rounded.toFixed(1)} / 10 · ${ratingCount} rating${ratingCount > 1 ? "s" : ""}`}</div>
             <span class="time-tag"${takenTitle}>${timeAgo}</span>
           </div>
           <div class="card-footer-row">
@@ -4759,8 +4860,16 @@
     handlePendingOpen();
   }
 
-  prevPageBtn.addEventListener("click", () => { if (currentPage > 0) { currentPage -= 1; renderGallery(); } });
-  nextPageBtn.addEventListener("click", () => { if (currentPage < totalPages - 1) { currentPage += 1; renderGallery(); } });
+  // Turning the page starts you at its top, not where the old one ended.
+  function turnPage(by) {
+    const next = currentPage + by;
+    if (next < 0 || next > totalPages - 1) return;
+    currentPage = next;
+    renderGallery();
+    document.getElementById("galleryCard").scrollIntoView({ block: "start" });
+  }
+  prevPageBtn.addEventListener("click", () => turnPage(-1));
+  nextPageBtn.addEventListener("click", () => turnPage(1));
 
   // Show one birb: flip to the page it's on in the current sort, then scroll to
   // it and flash a highlight. Used by notification taps and the rating toast.
@@ -4791,6 +4900,7 @@
     ratingModalBackdrop.classList.add("show");
   }
   function closeRatingModal(){ ratingTargetPhotoId = null; ratingModalBackdrop.classList.remove("show"); }
+  document.getElementById("ratingModalCancel").addEventListener("click", closeRatingModal);
   ratingModalBackdrop.addEventListener("click", (e) => { if (e.target === ratingModalBackdrop) closeRatingModal(); });
 
   ratingOptionButtons.forEach(btn => {
@@ -4799,11 +4909,23 @@
       const value = parseInt(btn.dataset.value, 10);
       if (value === 10) launchConfetti();
       if (!value) return;
-      try { await ratePhoto(ratingTargetPhotoId, value); }
-      catch (err) { console.error(err); showToast("Could not save rating. Check your connection or Firebase rules.", { error: true }); }
-      finally { closeRatingModal(); }
+      const photoId = ratingTargetPhotoId;
+      closeRatingModal();
+      if (!navigator.onLine) showToast(QUEUED);
+      try { await ratePhoto(photoId, value); }
+      catch (err) { console.error(err); showToast("Couldn't save your rating. Check your connection and try again.", { error: true }); }
     });
   });
+
+  // Offline, Firestore keeps the change on the phone and sends it later; its
+  // promise doesn't settle until then, so don't leave anyone watching a spinner.
+  const QUEUED = "You're offline. That'll go through once you're back in range.";
+  function sentOrQueued(write, failedMsg) {
+    if (navigator.onLine) return write;
+    write.catch((err) => { console.error(err); showToast(failedMsg, { error: true }); });
+    showToast(QUEUED);
+    return Promise.resolve();
+  }
 
   async function ratePhoto(photoId, ratingValue) {
     const docRef = doc(db, "birdPhotos", photoId);
@@ -4905,7 +5027,7 @@
         el.innerHTML = `
           <div class="comment-meta">
             <div class="time">${escapeHtml(stamp)}</div>
-            ${canDelete ? `<button class="comment-del" title="Delete comment" aria-label="Delete comment" data-comment-id="${escapeHtml(item.id)}">×</button>` : ``}
+            ${canDelete ? `<button class="comment-del" title="Delete chirp" aria-label="Delete chirp" data-comment-id="${escapeHtml(item.id)}">×</button>` : ``}
           </div>
           <div class="comment-text">${escapeHtml(text)}</div>
         `;
@@ -4913,7 +5035,7 @@
       }
     }, (err) => {
       console.error("Comments listener error:", err);
-      commentsList.innerHTML = `<div class="comment-empty">Can't load comments (Firestore permissions). Check Firestore Rules.</div>`;
+      commentsList.innerHTML = `<div class="comment-empty">Couldn't load the chirps. Close this and try again.</div>`;
     });
   }
 
@@ -4946,12 +5068,12 @@
       batch.set(doc(collection(photoRef, "comments")),
         { text, createdAt: serverTimestamp(), ...(uid ? { uid } : { deviceId }) });
       batch.update(photoRef, { commentCount: increment(1) });
-      await batch.commit();
+      await sentOrQueued(batch.commit(), "Couldn't post your chirp. Try it again.");
       commentInput.value = "";
       commentInput.focus();
     } catch (err) {
       console.error(err);
-      showToast("Could not post Chirp. Check your connection or Firebase rules.", { error: true });
+      showToast("Couldn't post your chirp. Check your connection and try again.", { error: true });
     } finally {
       commentSend.disabled = false;
       commentSend.textContent = "Post Chirp";
@@ -4964,16 +5086,16 @@
     if (!commentsTargetPhotoId) return;
     const commentId = btn.dataset.commentId;
     if (!commentId) return;
-    if (!confirm("Delete this comment?")) return;
+    if (!confirm("Delete this chirp?")) return;
     try {
       const photoRef = doc(db, "birdPhotos", commentsTargetPhotoId);
       const batch = writeBatch(db);
       batch.delete(doc(photoRef, "comments", commentId));
       batch.update(photoRef, { commentCount: increment(-1) });
-      await batch.commit();
+      await sentOrQueued(batch.commit(), "Couldn't delete that chirp. Try it again.");
     } catch (err) {
       console.error(err);
-      showToast("Could not delete Chirp. Check your connection or Firebase rules.", { error: true });
+      showToast("Couldn't delete that chirp. Check your connection and try again.", { error: true });
     }
   });
 
@@ -4981,7 +5103,7 @@
     const fsBtn = e.target.closest(".fullscreen-btn");
     if (fsBtn) {
       const url = fsBtn.dataset.fullUrl;
-      if (url) openImageFullscreen(url);
+      if (url) openImageFullscreen(url, fsBtn.closest(".photo-card")?.dataset.species);
       return;
     }
     const callThumb = e.target.closest(".photo-thumb.has-call");
@@ -4993,9 +5115,10 @@
     if (deleteBtn) {
       const photoId = deleteBtn.dataset.photoId;
       if (!photoId) return;
+      if (!navigator.onLine) { showToast("You need to be online to delete a sighting.", { error: true }); return; }
       if (!window.confirm("Delete this sighting? This cannot be undone.")) return;
       try { await deletePhoto(photoId); }
-      catch (err) { console.error(err); showToast("Could not delete sighting. Check your connection or Firebase rules.", { error: true }); }
+      catch (err) { console.error(err); showToast("Couldn't delete that sighting. Check your connection and try again.", { error: true }); }
       return;
     }
     const rateBtn = e.target.closest(".rate-btn");
@@ -5079,7 +5202,7 @@
     if (speciesLoadError) {
       const err = document.createElement("div");
       err.className = "species-empty";
-      err.textContent = "Could not load species-au.json. Check the file exists in the same folder.";
+      err.textContent = "Couldn't load the bird list. Check your connection and reopen the app.";
       speciesListEl.appendChild(err);
       updateSpeciesTally();
       return;
@@ -5199,12 +5322,16 @@
   function setSortMode(mode) {
     sortMode = mode;
     sortModeLabel.textContent = SORT_LABELS[mode] || "Newest first";
-    sortMenu.classList.remove("show");
+    toggleSortMenu(false);
     currentPage = 0;
     renderGallery();
   }
 
-  sortModeBtn.addEventListener("click", (e) => { e.stopPropagation(); sortMenu.classList.toggle("show"); });
+  function toggleSortMenu(open) {
+    sortMenu.classList.toggle("show", open);
+    sortModeBtn.setAttribute("aria-expanded", String(sortMenu.classList.contains("show")));
+  }
+  sortModeBtn.addEventListener("click", (e) => { e.stopPropagation(); toggleSortMenu(); });
   sortMenu.addEventListener("click", (e) => {
     const btn = e.target.closest(".sort-option");
     if (!btn) return;
@@ -5216,8 +5343,86 @@
     if (!sortMenu.classList.contains("show")) return;
     const insideBtn = e.target === sortModeBtn || sortModeBtn.contains(e.target);
     const insideMenu = e.target === sortMenu || sortMenu.contains(e.target);
-    if (!insideBtn && !insideMenu) sortMenu.classList.remove("show");
+    if (!insideBtn && !insideMenu) toggleSortMenu(false);
   });
+
+  // ---------- Pop-ups ----------
+  // Every pop-up opens by adding "show" to its box. This watches for that, so
+  // they all behave the same: the newest is on top, the page behind can't be
+  // scrolled or tabbed into, focus goes in and comes back out, and Escape or the
+  // phone's Back button closes the top one (instead of leaving the app).
+  const POPUPS = Object.entries({
+    dexModalBackdrop: "dexClose", bountyModalBackdrop: "bountyClose", birdleModalBackdrop: "birdleClose",
+    wrappedModalBackdrop: "wrappedClose", trophyModalBackdrop: "trophyClose", rankingsModalBackdrop: "rankingsClose",
+    scoringModalBackdrop: "scoringClose", collageModalBackdrop: "collageCloseTop", ratingModalBackdrop: "ratingModalCancel",
+    commentsModalBackdrop: "commentsClose", speciesOverlay: "closeSpeciesOverlayBtn", editorBackdrop: "editorCancel",
+    imageFullscreenOverlay: "imageFullscreenClose", badgeReveal: "badgeRevealOk"
+  }).map(([id, closeId]) => {
+    const box = document.getElementById(id);
+    const panel = box.matches("[role=dialog]") ? box : box.querySelector("[role=dialog]");
+    panel.tabIndex = -1;
+    return { box, panel, closeBtn: document.getElementById(closeId), opener: null };
+  });
+  const appShell = document.querySelector(".app-shell");
+  const openPopups = [];
+
+  function syncPopups() {
+    const before = openPopups[openPopups.length - 1];
+    let lastClosed = null;
+    for (const p of POPUPS) {
+      const isOpen = p.box.classList.contains("show"), at = openPopups.indexOf(p);
+      if (isOpen && at < 0) { p.opener = document.activeElement; openPopups.push(p); }
+      if (!isOpen && at >= 0) { openPopups.splice(at, 1); lastClosed = p; }
+    }
+    const top = openPopups[openPopups.length - 1];
+    if (top && !document.documentElement.classList.contains("overlay-open")) {
+      document.documentElement.style.setProperty("--scrollbar-gap", `${window.innerWidth - document.documentElement.clientWidth}px`);
+    }
+    document.documentElement.classList.toggle("overlay-open", Boolean(top));
+    appShell.inert = Boolean(top);
+    for (const p of POPUPS) p.box.inert = openPopups.includes(p) && p !== top;
+    openPopups.forEach((p, i) => { if (p.box.matches(".modal-backdrop")) p.box.style.zIndex = 50 + i; });
+    if (top && top !== before && !top.panel.contains(document.activeElement)) top.panel.focus({ preventScroll: true });
+    else if (lastClosed && !top) returnFocus(lastClosed.opener);
+    syncBackEntry();
+  }
+  function returnFocus(from) {
+    // The gallery may have been redrawn since; find the same button on the new card.
+    const el = from?.isConnected ? from : from?.dataset?.photoId
+      && galleryGrid.querySelector(`.${from.classList[0]}[data-photo-id="${CSS.escape(from.dataset.photoId)}"]`);
+    if (el && el !== document.body) el.focus({ preventScroll: true });
+  }
+
+  // While anything is open there's one extra history entry for Back to use up.
+  let backEntry = Boolean(history.state?.hbPopup), leavingEntry = false;
+  function syncBackEntry() {
+    if (leavingEntry) return;
+    if (openPopups.length && !backEntry) {
+      history.pushState({ hbPopup: true }, "");
+      backEntry = true;
+    } else if (!openPopups.length && backEntry) {
+      backEntry = false;
+      leavingEntry = true;
+      history.back();
+      setTimeout(() => { if (leavingEntry) { leavingEntry = false; syncBackEntry(); } }, 600);
+    }
+  }
+  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+  window.addEventListener("popstate", () => {
+    if (leavingEntry) { leavingEntry = false; syncBackEntry(); return; }
+    backEntry = false;
+    openPopups[openPopups.length - 1]?.closeBtn.click();
+    setTimeout(syncBackEntry, 0); // still something open? Back should work again
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key !== "Escape" || e.defaultPrevented) return;
+    if (sortMenu.classList.contains("show")) { toggleSortMenu(false); sortModeBtn.focus(); return; }
+    const top = openPopups[openPopups.length - 1];
+    if (top && top.box.id !== "editorBackdrop") top.closeBtn.click(); // the editor has its own keys
+  });
+  const popupWatcher = new MutationObserver(syncPopups);
+  POPUPS.forEach((p) => popupWatcher.observe(p.box, { attributes: true, attributeFilter: ["class"] }));
+  syncPopups();
 
   function escapeHtml(str) {
     if (typeof str !== "string") return "";
@@ -5234,7 +5439,7 @@
     if (hours < 24) return `${hours} hr${hours === 1 ? "" : "s"} ago`;
     const days = Math.floor(hours / 24);
     if (days < 7) return `${days} day${days === 1 ? "" : "s"} ago`;
-    return date.toLocaleDateString();
+    return date.toLocaleDateString("en-AU", { day: "numeric", month: "short", ...(date.getFullYear() === now.getFullYear() ? {} : { year: "numeric" }) });
   }
 
   function toDDMMYY(d) {
@@ -5252,9 +5457,21 @@
     else if (hour >= 15 && hour < 19) theme = "afternoon";
     document.documentElement.setAttribute("data-theme", theme);
     document.body.setAttribute("data-theme", theme);
+    // Colours the phone's status bar to match.
+    document.querySelector('meta[name="theme-color"]').content = { dark: "#050816", morning: "#ffe0b3", day: "#b3e0ff", afternoon: "#ffcc99" }[theme];
   }
   setAdelaideTheme();
-  setInterval(setAdelaideTheme, 60000);
+  // Phones freeze a hidden app, so catch up when it's opened again too: a new day
+  // means a new Birdle, maybe a new bounty, and "yesterday" where it said "today".
+  let shownDay = today();
+  function keepUpWithTheClock() {
+    setAdelaideTheme();
+    if (today() === shownDay) return;
+    shownDay = today();
+    if (initialSnapshotHandled) { updateDaysSince(); renderGallery(); }
+  }
+  setInterval(keepUpWithTheClock, 60000);
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") keepUpWithTheClock(); });
 
   // === PARROT CONFETTI ON 10/10 ===
   const confettiCanvas = document.getElementById("confettiCanvas");
@@ -5289,6 +5506,7 @@
   }
 
   function launchConfetti() {
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     confettiCanvas.style.display = "block";
     confettiParticles = [];
     for (let i = 0; i < 140; i++) confettiParticles.push(new ParrotConfetti());
@@ -5307,8 +5525,6 @@
     animate();
   }
 
-  // Initial days-since
-  setTimeout(updateDaysSince, 1200);
 
   /* ===================================================================
    * PWA + NOTIFICATIONS
