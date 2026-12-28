@@ -24,7 +24,9 @@ const messaging = firebase.messaging();
 messaging.onBackgroundMessage((payload) => {
   const d = payload.data || {};
   const title = d.title || "New birb! 🦜";
-  self.registration.showNotification(title, {
+  // Returned so the browser keeps this worker awake until the alert is showing.
+  // Otherwise it can be shut down first, and the alert is lost.
+  return self.registration.showNotification(title, {
     body: d.body || "A new sighting was just added.",
     icon: d.icon || "icons/icon-192.png",
     badge: "icons/icon-192.png",
