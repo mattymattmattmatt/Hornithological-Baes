@@ -1031,7 +1031,7 @@
         <li>Common multiplier: <strong>4</strong></li>
         <li>Very common multiplier: <strong>1</strong></li>
         <li>If your post is a species already posted before → <strong>50%</strong> points (repeat penalty = 0.5)</li>
-        <li>Weekly bounty: first to add a photo of that week's bounty birb wins its points, <strong>10 to 30</strong> a week. Unclaimed points roll over into the next week (bounty photos stay in the bounty, not the post wall)</li>
+        <li>Weekly bounty: first to add a photo of that week's bounty birb wins its points, <strong>10 to 30</strong> a week. Unclaimed points roll over into the next week, up to <strong>100</strong> (bounty photos stay in the bounty, not the post wall)</li>
         <li>No ratings yet → that post contributes <strong>0</strong> points</li>
         <li>Total points = sum of all your post points</li>
       </ul>
@@ -1632,8 +1632,10 @@
   // Function weeklyBounty makes the same pick to send Monday's push.
   const BOUNTY_FIRST_MONDAY = keyToDay("2026-12-14");
   // Each week's own reward: 10 to 30 points in steps of 5 (the first week was
-  // announced as 10). Unclaimed weeks roll their points into the next one.
+  // announced as 10). Unclaimed weeks roll their points into the next one, up to
+  // BOUNTY_MAX in total.
   // Keep in step with bountyBase()/bountyWorth() in functions/flock.js.
+  const BOUNTY_MAX = 100;
   function bountyBase(monday) {
     const week = Math.round((monday - BOUNTY_FIRST_MONDAY) / 7);
     if (week < 0) return 0;
@@ -1732,8 +1734,9 @@
       const entries = bountyEntries.filter((e) => e.data.week === week);
       const base = bountyBase(m);
       const claim = entries[0] || null;
-      weeks.push({ monday: m, week, start: dayStartMs(m), end: dayStartMs(m + 7), ...b, entries, claim, base, carried: carry, worth: base + carry });
-      carry = claim ? 0 : base + carry;
+      const worth = Math.min(BOUNTY_MAX, base + carry);
+      weeks.push({ monday: m, week, start: dayStartMs(m), end: dayStartMs(m + 7), ...b, entries, claim, base, carried: worth - base, worth });
+      carry = claim ? 0 : worth;
     }
     bountyMemo = { key: memoKey, weeks };
     return weeks;
@@ -2516,7 +2519,7 @@
       ${draft}
       ${entries}
       ${fact ? `<div class="bounty-facts"><p><strong>Did you know?</strong> ${escapeHtml(fact[0])}</p><p><strong>Where to look:</strong> ${escapeHtml(fact[1])}</p></div>` : ""}
-      <p class="bounty-rule">First photo of the week wins <strong>+${b.worth} points</strong>${b.carried ? ` (${b.base} this week + ${b.carried} rolled over from unclaimed weeks 🔥)` : ""}. Nobody claims it? The points roll into next week.</p>
+      <p class="bounty-rule">First photo of the week wins <strong>+${b.worth} points</strong>${b.carried ? ` (${b.base} this week + ${b.carried} rolled over from unclaimed weeks 🔥)` : ""}. Nobody claims it? ${b.worth >= BOUNTY_MAX ? `It stays at ${BOUNTY_MAX}, the most a bounty can be worth.` : `The points roll into next week, up to ${BOUNTY_MAX}.`}</p>
       ${tally.length ? `<div class="bounty-history"><h4>Bounty winners</h4><div class="bounty-tally">${tally.map(([who, t]) => `<span>${t.wins === 1 ? "🎯" : "🏆"} ${escapeHtml(who)} × ${t.wins} · ${t.points} pts</span>`).join("")}</div></div>` : ""}
       ${past.length ? `<div class="bounty-history"><h4>Past bounties</h4><div class="bounty-past-list">${past.map((w) => w.claim ? `
         <button type="button" class="bounty-past" data-full="${escapeHtml(w.claim.data.imageUrl || "")}"><span>${escapeHtml(w.name)}</span><span>${escapeHtml(entryName(w.claim))} ✓ +${w.worth} · ${escapeHtml(shortDate(w.start))}</span></button>` : `
@@ -5550,6 +5553,11 @@
   let messaging = null;
   let pushToken = null;       // this device's FCM token, once registered
   let foregroundHandlerSet = false;
+  let pushFailed = false;     // allowed, but this device couldn't register for push
+  // Remembers that alerts were on, so if the phone or browser takes the
+  // permission away we can say so instead of looking like they were never on.
+  const ALERTS_KEY = "hb_alerts_were_on";
+  const alertsWereOn = () => { try { return localStorage.getItem(ALERTS_KEY) === "1"; } catch { return false; } };
 
   // --- Register the app-shell service worker (offline + installable) ---
   if ("serviceWorker" in navigator) {
@@ -5587,7 +5595,18 @@
     // If the user already granted permission, quietly re-arm the full-push
     // token so it stays fresh (and gets registered if it never was).
     if (Notification.permission === "granted") {
-      await setupFullPush().catch((e) => console.warn("Push re-arm failed:", e));
+      await armPush();
+      updateNotifyBtn();
+    }
+  }
+
+  async function armPush() {
+    try {
+      await setupFullPush();
+      pushFailed = false;
+    } catch (e) {
+      pushFailed = navigator.onLine; // no signal isn't a fault: it re-arms next time
+      console.warn("Push setup failed (lite layer still works):", e);
     }
   }
 
@@ -5597,6 +5616,11 @@
     notifyBtn.title = "";
     const perm = ("Notification" in window) ? Notification.permission : "denied";
     if (perm === "granted") {
+      try { localStorage.setItem(ALERTS_KEY, "1"); } catch {}
+      if (pushFailed) {
+        notifyBtn.textContent = "🔔 Alerts didn't connect · tap to retry";
+        return;
+      }
       notifyBtn.classList.add("is-on");
       if (storedUploader) {
         notifyBtn.textContent = "🔔 Alerts on";
@@ -5611,7 +5635,7 @@
       notifyBtn.classList.add("is-blocked");
       notifyBtn.title = "Notifications are blocked. Enable them for this site in your browser settings.";
     } else {
-      notifyBtn.textContent = "🔔 Get birb alerts";
+      notifyBtn.textContent = alertsWereOn() ? "🔔 Your phone turned alerts off · tap to turn on" : "🔔 Get birb alerts";
     }
   }
 
@@ -5631,7 +5655,7 @@
     }
     if (perm === "granted") {
       if (!storedUploader) askForUploaderName();
-      await setupFullPush().catch((e) => console.warn("Full push setup failed (lite layer still works):", e));
+      await armPush();
       // Friendly confirmation so they know it worked.
       if (!wasAlreadyOn) {
         try {

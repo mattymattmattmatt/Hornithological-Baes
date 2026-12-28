@@ -112,11 +112,12 @@ function bountyBase(monday) {
   return 10 + 5 * (hashString(`bounty-points:${week}`) % 5);
 }
 // What a week is worth: its own reward plus everything that went unclaimed
-// in the weeks straight before it. claimedWeeks: Set of week keys (YYYY-MM-DD).
+// in the weeks straight before it, up to BOUNTY_MAX (same in index.html). claimedWeeks: Set of week keys (YYYY-MM-DD).
+const BOUNTY_MAX = 100;
 function bountyWorth(monday, claimedWeeks) {
   let worth = 0;
   for (let m = BOUNTY_FIRST_MONDAY; m <= monday; m += 7) {
-    worth = bountyBase(m) + worth;
+    worth = Math.min(BOUNTY_MAX, bountyBase(m) + worth);
     if (m < monday && claimedWeeks.has(dayKey(m))) worth = 0;
   }
   return worth;

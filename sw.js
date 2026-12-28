@@ -4,7 +4,7 @@
  *
  * Bump CACHE_VERSION whenever you ship changes so clients refresh.
  */
-const CACHE_VERSION = "hb-v3";
+const CACHE_VERSION = "hb-v4";
 const APP_SHELL = [
   "./",
   "./index.html",
